@@ -1,5 +1,43 @@
 [
  {
+  "id": "6a1fc9493af2",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2026年11月29日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/cd6dbdb20a23d8237f9c092d1077aa26_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/cd6dbdb20a23d8237f9c092d1077aa26_64k.mp3",
+  "date": "2026-11-29T03:10:00.000Z",
+  "minutes": 10,
+  "summary": "▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2026-11-29T03:19:30.382Z"
+ },
+ {
+  "id": "cc2b4f4f6139",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年11月29日午前11時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/55d088bd9511b088bd0f545f530671ca_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/55d088bd9511b088bd0f545f530671ca_64k.mp3",
+  "date": "2026-11-29T02:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-11-29T03:19:30.382Z"
+ },
+ {
   "id": "fedc7aaad46a",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
