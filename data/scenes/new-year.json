@@ -1,0 +1,180 @@
+{
+  "id": "new-year",
+  "title": "お{正月|しょうがつ}",
+  "titleEn": "New Year in Tokyo",
+  "situation": "Landing in Tokyo just before New Year: checking which shops are closed, the greetings before and after January 1, and a first shrine visit of the year (初詣).",
+  "when": "2026-12-20",
+  "register": [
+    "Before January 1 people part with よいお年を (have a good New Year). From January 1, for about the first week, it's あけましておめでとうございます.",
+    "今年もよろしくお願いします is for people you already know. With someone new, あけましておめでとうございます alone is plenty.",
+    "Many small shops and restaurants close from December 31 to January 3. Convenience stores, big stations and department stores mostly stay open."
+  ],
+  "vocab": [
+    {
+      "id": "yoi-otoshi-wo",
+      "ja": "よいお{年|とし}を",
+      "en": "have a good New Year",
+      "note": "Said only before January 1, as a goodbye."
+    },
+    {
+      "id": "akemashite",
+      "ja": "あけましておめでとうございます",
+      "en": "Happy New Year",
+      "note": "Said from January 1 on. Never before."
+    },
+    {
+      "id": "hatsumoude",
+      "ja": "{初詣|はつもうで}",
+      "en": "first shrine or temple visit of the year"
+    },
+    {
+      "id": "jinja",
+      "ja": "{神社|じんじゃ}",
+      "en": "(Shinto) shrine",
+      "note": "お寺 is a Buddhist temple. Both get New Year crowds."
+    },
+    {
+      "id": "omikuji",
+      "ja": "おみくじ",
+      "en": "paper fortune",
+      "note": "大吉 (daikichi) is the best one. A bad one gets tied to a rack and left behind."
+    },
+    {
+      "id": "oomisoka",
+      "ja": "{大|おお}みそか",
+      "en": "New Year's Eve"
+    },
+    {
+      "id": "tsuitachi",
+      "ja": "{一日|ついたち}",
+      "en": "the 1st (of the month)",
+      "note": "You know 一日 as いちにち (one day). As a date, it's ついたち."
+    },
+    {
+      "id": "daikichi",
+      "ja": "{大吉|だいきち}",
+      "en": "best possible fortune"
+    },
+    {
+      "id": "narabu",
+      "ja": "{並|なら}ぶ",
+      "en": "to line up, queue"
+    }
+  ],
+  "tiers": {
+    "survival": {
+      "requires": [],
+      "dialogue": [
+        {
+          "who": "me",
+          "ja": "すみません、お{正月|しょうがつ}は{休|やす}みですか。",
+          "en": "Excuse me, are you closed over New Year?"
+        },
+        {
+          "who": "them",
+          "ja": "はい、{一日|ついたち}から{三日|みっか}まで{休|やす}みです。",
+          "en": "Yes, we're closed from the 1st to the 3rd."
+        },
+        {
+          "who": "me",
+          "ja": "そうですか。じゃあ、{四日|よっか}に{来|き}ます。",
+          "en": "I see. Then I'll come on the 4th."
+        },
+        {
+          "who": "them",
+          "ja": "ありがとうございます。よいお{年|とし}を。",
+          "en": "Thank you. Have a good New Year."
+        },
+        {
+          "who": "me",
+          "ja": "よいお{年|とし}を。",
+          "en": "You too, have a good New Year.",
+          "note": "You just say it back."
+        },
+        {
+          "who": "me",
+          "ja": "あけましておめでとうございます。",
+          "en": "Happy New Year.",
+          "note": "From January 1 on. A small bow with it."
+        },
+        {
+          "who": "them",
+          "ja": "おめでとうございます。{今年|ことし}もよろしくお{願|ねが}いします。",
+          "en": "Happy New Year. I look forward to another year with you."
+        },
+        {
+          "who": "me",
+          "ja": "こちらこそ、よろしくお{願|ねが}いします。",
+          "en": "Likewise, I look forward to it too."
+        },
+        {
+          "who": "me",
+          "ja": "すみません、おみくじはどこですか。",
+          "en": "Excuse me, where are the fortunes?"
+        },
+        {
+          "who": "them",
+          "ja": "あちらです。",
+          "en": "Over there."
+        }
+      ]
+    },
+    "natural": {
+      "requires": [
+        "01-wa-ga",
+        "02-ni-de",
+        "03-te-iru"
+      ],
+      "dialogue": [
+        {
+          "who": "me",
+          "ja": "すみません、{今日|きょう}はどの{店|みせ}が{開|あ}いていますか。",
+          "en": "Excuse me, which shops are open today?",
+          "note": "A question word takes が (Lesson 1). 開いています is the state: it's open (Lesson 3)."
+        },
+        {
+          "who": "them",
+          "ja": "{今日|きょう}はコンビニぐらいですね。でも、{駅|えき}の{中|なか}のお{店|みせ}は{開|あ}いていますよ。",
+          "en": "Today it's pretty much just convenience stores. But the shops inside the station are open."
+        },
+        {
+          "who": "me",
+          "ja": "そうなんですね。じゃあ、{駅|えき}で{何|なに}か{食|た}べます。",
+          "en": "Oh, I see. Then I'll eat something at the station.",
+          "note": "Eating happens at the station: で (Lesson 2)."
+        },
+        {
+          "who": "them",
+          "ja": "{明日|あした}は{初詣|はつもうで}に{行|い}きますか。",
+          "en": "Are you going for a New Year shrine visit tomorrow?"
+        },
+        {
+          "who": "me",
+          "ja": "はい。{朝|あさ}、{友達|ともだち}と{神社|じんじゃ}で{会|あ}います。",
+          "en": "Yes. I'm meeting a friend at the shrine in the morning."
+        },
+        {
+          "who": "them",
+          "ja": "いいですね。でも、{人|ひと}がたくさん{並|なら}んでいますよ。",
+          "en": "Nice. But there'll be lots of people lined up."
+        },
+        {
+          "who": "me",
+          "ja": "{大丈夫|だいじょうぶ}です。カメラとレコーダーを{持|も}っています。",
+          "en": "That's fine. I'll have my camera and recorder with me.",
+          "note": "持っています: you have it with you (Lesson 3). The queue is a good place to record."
+        },
+        {
+          "who": "them",
+          "ja": "おみくじ、どうでしたか。",
+          "en": "How was your fortune?"
+        },
+        {
+          "who": "me",
+          "ja": "えっと…{大吉|だいきち}です！{今年|ことし}はいい{年|とし}ですね。",
+          "en": "Um… 大吉, the best one! This is going to be a good year."
+        }
+      ]
+    }
+  }
+}

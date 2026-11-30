@@ -1155,6 +1155,44 @@
       ],
       "listen": "Episode titles of Japanese with Teppei and Noriko are full of it (〜とか〜とか), and it's in nearly every casual conversation.",
       "note": "Softening an invitation with とか makes it easier for the other person to say no, which is why it sounds friendly."
+    },
+    {
+      "id": "tashika",
+      "ja": "たしか",
+      "family": "soft",
+      "does": "Hedges your memory: \"if I remember right…\" Lets you say something you're fairly but not completely sure of.",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«たしか»、{駅|えき}の{北口|きたぐち}にコンビニがありました。",
+          "en": "If I remember right, there was a convenience store at the north exit."
+        },
+        {
+          "ja": "コンサートは、«たしか»{七時|しちじ}からですよね。",
+          "en": "The concert starts at seven, if I'm not mistaken, right?"
+        }
+      ],
+      "listen": "Podcast hosts telling a story from memory (たしか三年前に…), and anyone giving directions they're not quite sure of.",
+      "note": "Written 確か. As an adjective, 確かです means \"it's certain\". At the start of a sentence it does the opposite: it softens."
+    },
+    {
+      "id": "ieie",
+      "ja": "いえいえ",
+      "family": "react",
+      "does": "Brushes off a compliment or thanks: \"oh no, not at all.\" The polite way to accept praise without agreeing with it.",
+      "register": "polite",
+      "examples": [
+        {
+          "ja": "「{日本語|にほんご}、{上手|じょうず}ですね。」「«いえいえ»、まだまだです。」",
+          "en": "\"Your Japanese is good.\" \"Oh no, I've still got a long way to go.\""
+        },
+        {
+          "ja": "「{手伝|てつだ}ってくれて、ありがとうございます。」「«いえいえ»。」",
+          "en": "\"Thanks for helping.\" \"Not at all.\""
+        }
+      ],
+      "listen": "Every time someone compliments your Japanese. You'll hear it from them too, when you thank them.",
+      "note": "まだまだです (still a long way to go) is the classic follow-up. Saying ありがとうございます to a compliment is fine too, but いえいえ sounds more Japanese."
     }
   ]
 }

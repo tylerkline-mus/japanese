@@ -1,6 +1,241 @@
 {
   "weeks": [
     {
+      "week": "2026-11-30",
+      "note": "Going home before going: a short story about liking a city, a bath, a flight to Japan, and how Japanese conversation works.",
+      "picks": [
+        {
+          "id": "w2026-11-30-1",
+          "title": "ブリュッセルの好きなところと嫌いなところ（１）",
+          "url": "https://podcasters.spotify.com/pod/show/nihongo-shortstory/episodes/ep-e2sfrvm",
+          "type": "listen",
+          "source": "Nihongo Short Story by Noriko",
+          "minutes": 3,
+          "level": 1,
+          "why": "Noriko's stories are the one thing you've finished end to end, and this one is three minutes. What she likes and doesn't like about her city is the same talk you'll have about Louisville at a bar.",
+          "connection": "Likes and dislikes are は/が territory (Lesson 1, the one you've done): 〜が好きです, and は when one thing is set against another.",
+          "listenFor": "Every 好き or 嫌い: what comes right before it, and is it marked が? When you hear は, is she contrasting one thing with another?",
+          "prep": [
+            {
+              "ja": "{好|す}き",
+              "en": "like"
+            },
+            {
+              "ja": "{嫌|きら}い",
+              "en": "dislike"
+            },
+            {
+              "ja": "{所|ところ}",
+              "en": "place; point, aspect"
+            },
+            {
+              "ja": "{住|す}む",
+              "en": "to live (somewhere)"
+            },
+            {
+              "ja": "{町|まち}",
+              "en": "town"
+            },
+            {
+              "ja": "{天気|てんき}",
+              "en": "weather"
+            },
+            {
+              "ja": "{古|ふる}い",
+              "en": "old (things)"
+            }
+          ],
+          "tags": [
+            "story",
+            "daily life",
+            "short"
+          ],
+          "fromArchive": "31b947788300"
+        },
+        {
+          "id": "w2026-11-30-2",
+          "title": "#1622「お風呂について！」",
+          "url": "http://nihongoconteppei.com/2026/11/28/1622%e3%80%8c%e3%81%8a%e9%a2%a8%e5%91%82%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "This week's newest Teppei, on baths: a big part of every inn and minshuku on your solo leg, and of a Japanese winter.",
+          "connection": "Inns: the Inn check-in scene has お風呂は二階にあります, and baths are a clean に-vs-で case (Lesson 2): the bath is にあります, you relax で.",
+          "listenFor": "Each time you hear お風呂, catch the particle after it: に (going in, or where it is) or で (something done there)?",
+          "prep": [
+            {
+              "ja": "お{風呂|ふろ}",
+              "en": "bath"
+            },
+            {
+              "ja": "{入|はい}る",
+              "en": "to get in (a bath)"
+            },
+            {
+              "ja": "{温泉|おんせん}",
+              "en": "hot spring"
+            },
+            {
+              "ja": "{毎日|まいにち}",
+              "en": "every day"
+            },
+            {
+              "ja": "{夜|よる}",
+              "en": "night"
+            },
+            {
+              "ja": "{朝|あさ}",
+              "en": "morning"
+            },
+            {
+              "ja": "{温|あたた}かい",
+              "en": "warm"
+            }
+          ],
+          "tags": [
+            "inns",
+            "daily life"
+          ],
+          "fromArchive": "93097e65e0a8"
+        },
+        {
+          "id": "w2026-11-30-3",
+          "title": "Vol.507 【フリートーク】ただいま！日本までのフライト🛫で起こった事件 (Japanese Radio for Listening practice)",
+          "url": "https://podcasters.spotify.com/pod/show/yuyunihongo/episodes/Vol-507--Japanese-Radio-for-Listening-practice-e3std7f",
+          "type": "listen",
+          "source": "YUYUの日本語Podcast",
+          "minutes": 50,
+          "level": 2,
+          "why": "YUYU just flew home to Japan and tells what happened on the way. You fly the same direction in four weeks. The first 15 minutes are plenty.",
+          "connection": "Your own trip: a long flight into Japan at the end of December, and arriving (着く + に, Lesson 2).",
+          "listenFor": "Listen for 着きました or 着いた and the place right before it: where did she land? Then count place words followed by で: what happened there?",
+          "prep": [
+            {
+              "ja": "{飛行機|ひこうき}",
+              "en": "airplane"
+            },
+            {
+              "ja": "{空港|くうこう}",
+              "en": "airport"
+            },
+            {
+              "ja": "{着|つ}く",
+              "en": "to arrive"
+            },
+            {
+              "ja": "{席|せき}",
+              "en": "seat"
+            },
+            {
+              "ja": "{事件|じけん}",
+              "en": "incident"
+            },
+            {
+              "ja": "ただいま",
+              "en": "I'm home!"
+            },
+            {
+              "ja": "{時間|じかん}",
+              "en": "time; hours"
+            }
+          ],
+          "tags": [
+            "travel",
+            "flights",
+            "free talk"
+          ],
+          "fromArchive": "4824f8c37aab"
+        },
+        {
+          "id": "w2026-11-30-4",
+          "title": "#116 Cultural Gaps in Japanese Communication: Real Stories",
+          "url": "https://podcasters.spotify.com/pod/show/imari1/episodes/116-Cultural-Gaps-in-Japanese-Communication-Real-Stories-e3efono",
+          "type": "listen",
+          "source": "Japanese Real Conversation (Imari Radio)",
+          "minutes": 14,
+          "level": 3,
+          "why": "Natural-speed conversation about how Japanese people talk to each other: what gets left unsaid, how people react. That's half of sitting at a bar and just talking.",
+          "connection": "Your March goal: knowing what a Japanese conversation expects makes the person on the next stool much easier to follow (At the bar scene).",
+          "listenFor": "For one minute, ignore the content and count the あいづち: うん, そうそう, へえ, なるほど. Then try nodding along in the same places.",
+          "prep": [
+            {
+              "ja": "{会話|かいわ}",
+              "en": "conversation"
+            },
+            {
+              "ja": "{文化|ぶんか}",
+              "en": "culture"
+            },
+            {
+              "ja": "{違|ちが}う",
+              "en": "to differ"
+            },
+            {
+              "ja": "{外国|がいこく}",
+              "en": "foreign country"
+            },
+            {
+              "ja": "{気持|きも}ち",
+              "en": "feeling"
+            },
+            {
+              "ja": "{話|はなし}",
+              "en": "story; talk"
+            }
+          ],
+          "tags": [
+            "conversation",
+            "culture",
+            "native"
+          ],
+          "fromArchive": "d681a7832326"
+        },
+        {
+          "id": "w2026-11-30-5",
+          "title": "作曲家・武満徹とは何者だったのか? 水野蒼生×畠中実が語る、ジャンルを飛び越え創作に向き合った表現者の多面性",
+          "url": "https://bijutsutecho.com/magazine/interview/promotion/33099",
+          "type": "read",
+          "source": "美術手帖",
+          "level": 4,
+          "why": "No recent 現代の音楽 episode page turned up this week, so here's a conversation about Takemitsu instead: a composer whose music you know, talked about by a conductor and a curator. Read the headings and the first exchange only.",
+          "listenFor": "Find every で after a noun on the first page: is it the place where something happens, or the means (in, by, with)?",
+          "prep": [
+            {
+              "ja": "{作曲家|さっきょくか}",
+              "en": "composer"
+            },
+            {
+              "ja": "{音楽|おんがく}",
+              "en": "music"
+            },
+            {
+              "ja": "{映画|えいが}",
+              "en": "film"
+            },
+            {
+              "ja": "{作品|さくひん}",
+              "en": "work (of art)"
+            },
+            {
+              "ja": "{現代音楽|げんだいおんがく}",
+              "en": "contemporary classical music"
+            },
+            {
+              "ja": "{表現|ひょうげん}",
+              "en": "expression"
+            }
+          ],
+          "tags": [
+            "music",
+            "composers",
+            "native",
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-11-23",
       "note": "Short and finishable again: two Noriko stories (moving, and sushi), Teppei on the cold, one natural-speed chat, and NHK-FM for your own field.",
       "picks": [

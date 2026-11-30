@@ -86,6 +86,17 @@
         "en": "I got off at the station."
       },
       "why": "Same station, different question. 着く is arriving, ending up at a point → に. 降りる (get off) is something you do, and the station is where you do it → で."
+    },
+    {
+      "a": {
+        "ja": "{東京|とうきょう}に{住|す}んでいます。",
+        "en": "I live in Tokyo."
+      },
+      "b": {
+        "ja": "{東京|とうきょう}で{働|はたら}いています。",
+        "en": "I work in Tokyo."
+      },
+      "why": "Both are ている about a place, but the verbs are different kinds. **住む is about being located somewhere** (where you live is where you are), so it takes に, like いる and ある. **働く is an activity**, and the city is where it happens, so で. It's the line in a self-introduction where people mix them up most."
     }
   ],
   "exercises": [

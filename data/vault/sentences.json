@@ -1421,6 +1421,174 @@
         "ja": "«{一時|いちじ}»に{駅|えき}の{前|まえ}で{会|あ}いましょう。",
         "en": "Let's meet in front of the station at one."
       }
+    ],
+    "年内": [
+      {
+        "ja": "«{年内|ねんない}»に、{新|あたら}しい{曲|きょく}を{書|か}き{終|お}わります。",
+        "en": "I'll finish writing the new piece before the year is out."
+      }
+    ],
+    "月末": [
+      {
+        "ja": "«{月末|げつまつ}»に{日本|にほん}に{行|い}きます。",
+        "en": "I'm going to Japan at the end of the month."
+      }
+    ],
+    "外国": [
+      {
+        "ja": "ラジオでは、«{外国|がいこく}»の{音楽|おんがく}もかけます。",
+        "en": "On the radio, I play music from abroad too."
+      }
+    ],
+    "空": [
+      {
+        "ja": "{飛行機|ひこうき}の{窓|まど}から、«{空|そら}»の{写真|しゃしん}を{撮|と}りました。",
+        "en": "I took photos of the sky from the plane window."
+      }
+    ],
+    "雨": [
+      {
+        "ja": "{昨日|きのう}は、«{雨|あめ}»の{音|おと}を{録音|ろくおん}しました。",
+        "en": "Yesterday I recorded the sound of rain."
+      }
+    ],
+    "花": [
+      {
+        "ja": "{駅|えき}の{前|まえ}に、きれいな«{花|はな}»がありました。",
+        "en": "There were beautiful flowers in front of the station."
+      }
+    ],
+    "足": [
+      {
+        "ja": "{今日|きょう}はたくさん{歩|ある}きました。«{足|あし}»がいたいです。",
+        "en": "I walked a lot today. My feet hurt."
+      }
+    ],
+    "肉": [
+      {
+        "ja": "この{店|みせ}は、«{肉|にく}»も{魚|さかな}もおいしいです。",
+        "en": "At this place, both the meat and the fish are good."
+      }
+    ],
+    "豚": [
+      {
+        "ja": "{鹿児島|かごしま}は、«{豚|ぶた}»が{有名|ゆうめい}です。",
+        "en": "Kagoshima is famous for its pork."
+      }
+    ],
+    "黄色": [
+      {
+        "ja": "«{黄色|きいろ}»の{電車|でんしゃ}が{来|き}ました。",
+        "en": "A yellow train came."
+      }
+    ],
+    "水色": [
+      {
+        "ja": "{北|きた}の{海|うみ}は、きれいな«{水色|みずいろ}»でした。",
+        "en": "The northern sea was a beautiful pale blue."
+      }
+    ],
+    "南": [
+      {
+        "ja": "«{南|みなみ}»の{方|ほう}は、あまり{寒|さむ}くないです。",
+        "en": "It's not so cold down south."
+      }
+    ],
+    "北": [
+      {
+        "ja": "«{北|きた}»の{町|まち}から、{家|いえ}に{帰|かえ}りました。",
+        "en": "I came home from a town up north."
+      }
+    ],
+    "学校": [
+      {
+        "ja": "{町|まち}の«{学校|がっこう}»から、{子|こ}どもの{声|こえ}が{聞|き}こえました。",
+        "en": "I could hear children's voices from the town school."
+      }
+    ],
+    "町": [
+      {
+        "ja": "{小|ちい}さい«{町|まち}»の、{古|ふる}い{宿|やど}に{泊|と}まります。",
+        "en": "I'll stay at an old inn in a small town."
+      }
+    ],
+    "国": [
+      {
+        "ja": "どこの«{国|くに}»から{来|き}ましたか。",
+        "en": "What country did you come from?"
+      }
+    ],
+    "今すぐ": [
+      {
+        "ja": "{電車|でんしゃ}が{来|き}ます！«{今|いま}すぐ»{行|い}きましょう。",
+        "en": "The train's coming! Let's go right now."
+      }
+    ],
+    "失礼": [
+      {
+        "ja": "お{先|さき}に«{失礼|しつれい}»します。",
+        "en": "Excuse me for leaving first."
+      }
+    ],
+    "上手い": [
+      {
+        "ja": "{友達|ともだち}は{料理|りょうり}が«{上手|うま}い»です。",
+        "en": "My friend is good at cooking."
+      }
+    ],
+    "思う": [
+      {
+        "ja": "この{曲|きょく}は、とてもいいと«{思|おも}い»ます。",
+        "en": "I think this piece is really good."
+      }
+    ],
+    "考え": [
+      {
+        "ja": "それは、いい«{考|かんが}え»ですね！",
+        "en": "That's a good idea!"
+      }
+    ],
+    "同時": [
+      {
+        "ja": "{二|ふた}つの{音|おと}が«{同時|どうじ}»に{鳴|な}ります。",
+        "en": "The two sounds ring out at the same time."
+      }
+    ],
+    "形": [
+      {
+        "ja": "この{石|いし}は、おもしろい«{形|かたち}»ですね。",
+        "en": "This stone has an interesting shape, doesn't it."
+      }
+    ],
+    "大作": [
+      {
+        "ja": "これは{四十分|よんじっぷん}の«{大作|たいさく}»です。",
+        "en": "This is a major forty-minute work."
+      }
+    ],
+    "毎回": [
+      {
+        "ja": "この{店|みせ}では、«{毎回|まいかい}»{魚|さかな}を{食|た}べます。",
+        "en": "At this place, I have the fish every time."
+      }
+    ],
+    "お金": [
+      {
+        "ja": "«お{金|かね}»は、ここに{入|い}れてください。",
+        "en": "Please put the money in here."
+      }
+    ],
+    "いつ": [
+      {
+        "ja": "«いつ»{日本|にほん}に{来|き}ましたか。",
+        "en": "When did you come to Japan?"
+      }
+    ],
+    "何人": [
+      {
+        "ja": "「«{何人|なんにん}»ですか。」「{二人|ふたり}です。」",
+        "en": "\"How many people?\" \"Two.\""
+      }
     ]
   }
 }

@@ -667,6 +667,79 @@
         ]
       ],
       "why": "出かける is you heading out for the day. 出す would need something you're putting out (を). 海に is the destination; 一人で is how: on your own."
+    },
+    {
+      "id": "it29",
+      "type": "choice",
+      "scene": "A cold room at the inn.",
+      "prompt": "{寒|さむ}いですね。{窓|まど}を＿＿ください。",
+      "en": "It's cold, isn't it. Please close the window.",
+      "options": [
+        {
+          "text": "{閉|し}めて",
+          "verdict": "right",
+          "why": "閉める is transitive: someone closes something. The window is marked with を, and you ask a person to do it."
+        },
+        {
+          "text": "{閉|し}まって",
+          "verdict": "wrong",
+          "why": "閉まる is intransitive: the window closes by itself. It can't take を, and you can't ask a window to close."
+        },
+        {
+          "text": "{開|あ}けて",
+          "verdict": "different",
+          "why": "Grammatical: \"Please open the window.\" Odd right after 寒いですね, but it's the transitive verb with the opposite meaning."
+        }
+      ]
+    },
+    {
+      "id": "it30",
+      "type": "choice",
+      "scene": "Evening at the studio.",
+      "prompt": "{暗|くら}いですね。{電気|でんき}を＿＿か。",
+      "en": "It's dark, isn't it. Shall I turn on the light?",
+      "options": [
+        {
+          "text": "{点|つ}けましょう",
+          "verdict": "right",
+          "why": "点ける (you know it from WaniKani) is the transitive one: you turn the light on. を + 〜ましょうか = \"Shall I…?\""
+        },
+        {
+          "text": "つきましょう",
+          "verdict": "wrong",
+          "why": "つく is the intransitive partner: the light comes on. It can't take を, and you can't offer to do something a light does by itself."
+        },
+        {
+          "text": "{点|つ}いています",
+          "verdict": "wrong",
+          "why": "\"Is (it) on?\": a state. With が it works (電気が点いていますか). With を it's broken."
+        }
+      ]
+    },
+    {
+      "id": "it31",
+      "type": "build",
+      "scene": "Telling someone about your exhibition.",
+      "en": "The exhibition starts on January 23.",
+      "tiles": [
+        "{展示|てんじ}",
+        "は",
+        "を",
+        "{一月|いちがつ}{二十三日|にじゅうさんにち}",
+        "に",
+        "{始|はじ}まります",
+        "{始|はじ}めます"
+      ],
+      "answers": [
+        [
+          "{展示|てんじ}",
+          "は",
+          "{一月|いちがつ}{二十三日|にじゅうさんにち}",
+          "に",
+          "{始|はじ}まります"
+        ]
+      ],
+      "why": "The exhibition starts by itself as an event, so the intransitive 始まります. 始めます needs a person starting something: 展示を始めます. A date takes に."
     }
   ]
 }

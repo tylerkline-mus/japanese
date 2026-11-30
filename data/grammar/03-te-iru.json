@@ -619,6 +619,87 @@
         ]
       ],
       "why": "The piece takes weeks and you're in the middle of it → 書いています. 書きます would be a plan or a habit. The town is where the work happens → で."
+    },
+    {
+      "id": "ti29",
+      "type": "choice",
+      "scene": "December 30, at a small restaurant's door.",
+      "prompt": "すみません、{明日|あした}も＿＿か。",
+      "en": "Excuse me, are you open tomorrow too?",
+      "options": [
+        {
+          "text": "{開|あ}いています",
+          "verdict": "right",
+          "why": "開く + ている: it opened and stays open. That's the state you want to know about for the whole day."
+        },
+        {
+          "text": "{閉|し}まっています",
+          "verdict": "different",
+          "why": "Grammatical, but it asks \"Are you closed tomorrow too?\" Fine if the shop is closed today and you're checking, but it's the opposite question."
+        },
+        {
+          "text": "{開|あ}けています",
+          "verdict": "different",
+          "why": "開ける is the transitive \"open (something)\". 開けています means someone is keeping something open: staff might say 店を開けています. It's not how you ask about the shop itself."
+        }
+      ]
+    },
+    {
+      "id": "ti30",
+      "type": "choice",
+      "scene": "Calling your pickup from the station.",
+      "prompt": "もしもし、タイラーです。{今|いま}、{南口|みなみぐち}で＿＿。",
+      "en": "Hello, this is Tyler. I'm waiting at the south exit now.",
+      "options": [
+        {
+          "text": "{待|ま}っています",
+          "verdict": "right",
+          "why": "An action going on right now: ている. 今 makes it clear."
+        },
+        {
+          "text": "{待|ま}ちます",
+          "verdict": "different",
+          "why": "\"I'll wait\": a promise about what you'll do next. Natural after 分かりました, but not a description of right now."
+        },
+        {
+          "text": "{待|ま}っていました",
+          "verdict": "different",
+          "why": "\"I was waiting\": past. Useful when they finally arrive, not on the phone while you're still standing there."
+        }
+      ]
+    },
+    {
+      "id": "ti31",
+      "type": "build",
+      "scene": "Someone asks how your Japanese is going.",
+      "en": "Lately I've been thinking in Japanese.",
+      "tiles": [
+        "{最近|さいきん}",
+        "は",
+        "{日本語|にほんご}",
+        "で",
+        "に",
+        "{考|かんが}えて",
+        "います"
+      ],
+      "answers": [
+        [
+          "{最近|さいきん}",
+          "{日本語|にほんご}",
+          "で",
+          "{考|かんが}えて",
+          "います"
+        ],
+        [
+          "{最近|さいきん}",
+          "は",
+          "{日本語|にほんご}",
+          "で",
+          "{考|かんが}えて",
+          "います"
+        ]
+      ],
+      "why": "で marks the means: in Japanese, like 日本語で話してください. With 最近, ている is a habit that's going on these days, not one action. (最近は just makes \"lately\" the topic, and both work.)"
     }
   ]
 }

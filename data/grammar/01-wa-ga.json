@@ -738,6 +738,55 @@
         ]
       ],
       "why": "今日は sets the frame: as for today. 私が picks you out of everyone at the table: I'm the one paying. 私は would only say \"as for me, I'll pay\", which misses the point of claiming the bill."
+    },
+    {
+      "id": "wg36",
+      "type": "choice",
+      "scene": "December 31 in Tokyo. Half the street is shuttered.",
+      "prompt": "すみません、{今日|きょう}はどの{店|みせ}＿{開|あ}いていますか。",
+      "en": "Excuse me, which shops are open today?",
+      "options": [
+        {
+          "text": "が",
+          "verdict": "right",
+          "why": "A question word (どの店, 誰, 何) is the new information you're asking for, so it takes が. You can't make it the topic, because a topic is something already known."
+        },
+        {
+          "text": "は",
+          "verdict": "wrong",
+          "why": "は sets up something both people already know, then comments on it. どの店 is exactly what you don't know yet, so は can't sit after it. (今日は already holds the topic slot.)"
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "開く is the intransitive \"(something) is open\" (Lesson 4): no one is opening anything, so there's nothing for を to mark."
+        }
+      ]
+    },
+    {
+      "id": "wg37",
+      "type": "build",
+      "scene": "A friend asks about your plans over the holidays.",
+      "en": "Over New Year, I'll be in Tokyo.",
+      "tiles": [
+        "お{正月|しょうがつ}",
+        "は",
+        "{東京|とうきょう}",
+        "に",
+        "います",
+        "が",
+        "で"
+      ],
+      "answers": [
+        [
+          "お{正月|しょうがつ}",
+          "は",
+          "{東京|とうきょう}",
+          "に",
+          "います"
+        ]
+      ],
+      "why": "お正月は makes the time the topic: \"as for New Year…\", then the comment. が would make New Year the thing that exists in Tokyo. います is being somewhere, so the place takes に, not で (Lesson 2)."
     }
   ]
 }

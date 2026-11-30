@@ -771,6 +771,82 @@
         ]
       ],
       "why": "The trap: あります usually takes に (スタンプはあそこにあります). But an exhibition isn't an object sitting somewhere; it's an event that takes place. Events take で even with あります, like コンサートは東京であります."
+    },
+    {
+      "id": "nd37",
+      "type": "choice",
+      "scene": "Telling a friend in Japan when you land.",
+      "prompt": "{二十九日|にじゅうくにち}に、{東京|とうきょう}＿{着|つ}きます。",
+      "en": "I arrive in Tokyo on the 29th.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "着く is arriving: you end up at a point, and に marks that point. Same as 駅に着きました."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で marks where an action takes place. Arriving isn't something you do inside Tokyo; Tokyo is where you end up."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を with a place marks a route you move through (公園を歩きます). 着く has no route, only an end point."
+        }
+      ]
+    },
+    {
+      "id": "nd38",
+      "type": "choice",
+      "scene": "New Year's Eve plans.",
+      "prompt": "{大|おお}みそかは、{友達|ともだち}の{家|いえ}＿そばを{食|た}べます。",
+      "en": "On New Year's Eve, I'll eat soba at a friend's place.",
+      "options": [
+        {
+          "text": "で",
+          "verdict": "right",
+          "why": "Eating is an action, and the friend's house is where it happens, so で. (Soba on the 31st is a New Year's Eve custom: 年越しそば.)"
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "に would treat the house as a destination or a place where something simply is. With an action verb like 食べる, the stage takes で."
+        },
+        {
+          "text": "へ",
+          "verdict": "wrong",
+          "why": "へ points a direction, like 家へ帰ります. You can't eat toward a house."
+        }
+      ]
+    },
+    {
+      "id": "nd39",
+      "type": "build",
+      "scene": "Someone asks where you'll be in January.",
+      "en": "In January, I'll be at a studio in Itoshima.",
+      "tiles": [
+        "{一月|いちがつ}",
+        "は",
+        "{糸島|いとしま}",
+        "の",
+        "スタジオ",
+        "に",
+        "で",
+        "います"
+      ],
+      "answers": [
+        [
+          "{一月|いちがつ}",
+          "は",
+          "{糸島|いとしま}",
+          "の",
+          "スタジオ",
+          "に",
+          "います"
+        ]
+      ],
+      "why": "います is just being somewhere, so the place takes に. で would need an action: 糸島のスタジオで曲を書きます. 一月は sets the time as the topic."
     }
   ]
 }

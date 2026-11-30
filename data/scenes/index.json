@@ -35,6 +35,10 @@
     {
       "id": "bar-talk",
       "file": "bar-talk.json"
+    },
+    {
+      "id": "new-year",
+      "file": "new-year.json"
     }
   ]
 }

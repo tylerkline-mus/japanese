@@ -621,6 +621,91 @@
         ]
       ],
       "why": "The question you'll get is 飲めますか? (can you drink?), so answer in the same form: 飲む → 飲めます. 飲みます would just say you drink some. は makes sake the topic; を usually drops away with the potential."
+    },
+    {
+      "id": "pt27",
+      "type": "choice",
+      "scene": "At a ticket window in Kyushu.",
+      "prompt": "すみません、この{切符|きっぷ}で、{熊本|くまもと}まで＿＿か。",
+      "en": "Excuse me, can I get to Kumamoto on this ticket?",
+      "options": [
+        {
+          "text": "{行|い}けます",
+          "verdict": "right",
+          "why": "行く → 行ける: \"can go\". You're asking whether the ticket makes it possible."
+        },
+        {
+          "text": "{行|い}きます",
+          "verdict": "different",
+          "why": "\"Will (I/it) go to Kumamoto?\" It asks about a plan or a route, not whether this ticket lets you."
+        },
+        {
+          "text": "{行|い}かれます",
+          "verdict": "wrong",
+          "why": "That's the respectful form for someone else (先生が行かれます), or a passive. It isn't how you say \"can I go\" about yourself."
+        }
+      ]
+    },
+    {
+      "id": "pt28",
+      "type": "choice",
+      "scene": "Telling someone about your radio show.",
+      "prompt": "この{番組|ばんぐみ}は、{日本|にほん}でもインターネットで＿＿よ。",
+      "en": "You can listen to this program online in Japan too.",
+      "options": [
+        {
+          "text": "{聞|き}けます",
+          "verdict": "right",
+          "why": "聞く → 聞ける: it's possible to listen, because the show is available. That's the potential."
+        },
+        {
+          "text": "{聞|き}こえます",
+          "verdict": "wrong",
+          "why": "聞こえる is sound reaching your ears by itself (波の音が聞こえます). It isn't about whether a program is available."
+        },
+        {
+          "text": "{聞|き}きます",
+          "verdict": "different",
+          "why": "\"(People) listen to it\": a habit, not a possibility. Grammatical, but it says something else."
+        }
+      ]
+    },
+    {
+      "id": "pt29",
+      "type": "build",
+      "scene": "Asking how to get to the ferry.",
+      "en": "You can get to the port by bus from here.",
+      "tiles": [
+        "ここ",
+        "から",
+        "バス",
+        "で",
+        "に",
+        "{港|みなと}",
+        "{行|い}けます",
+        "{行|い}きます"
+      ],
+      "answers": [
+        [
+          "ここ",
+          "から",
+          "バス",
+          "で",
+          "{港|みなと}",
+          "に",
+          "{行|い}けます"
+        ],
+        [
+          "バス",
+          "で",
+          "ここ",
+          "から",
+          "{港|みなと}",
+          "に",
+          "{行|い}けます"
+        ]
+      ],
+      "why": "行けます says it's possible. 行きます would be \"I'm going\", a plan. バスで is the means and 港に is the destination (Lesson 2)."
     }
   ]
 }

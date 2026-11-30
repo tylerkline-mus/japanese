@@ -1,6 +1,357 @@
 {
   "weeks": [
     {
+      "week": "2026-11-30",
+      "readings": [
+        {
+          "id": "r025-going-home",
+          "title": "{家|いえ}に{帰|かえ}る{日|ひ}",
+          "titleEn": "The day I go home",
+          "kind": "Diary",
+          "tiers": [
+            "burned"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{今日|きょう}、{北|きた}の{国|くに}の{小|ちい}さい{町|まち}から{家|いえ}に{帰|かえ}ります。{朝|あさ}の{空|そら}は、きれいな{水色|みずいろ}でした。",
+              "en": "Today I head home from a small town in a northern country. The morning sky was a lovely pale blue."
+            },
+            {
+              "ja": "この{町|まち}で、{五週間|ごしゅうかん}{曲|きょく}を{書|か}きました。{雨|あめ}の{日|ひ}も{雪|ゆき}の{日|ひ}も、{窓|まど}から{海|うみ}を{見|み}ました。",
+              "en": "I wrote music in this town for five weeks. On rainy days and snowy days, I looked at the sea from the window."
+            },
+            {
+              "ja": "{昨日|きのう}の{夜|よる}、{友人|ゆうじん}と{港|みなと}の{前|まえ}の{店|みせ}で{魚|さかな}を{食|た}べました。やっぱり、この{町|まち}の{魚|さかな}が{一番|いちばん}です。",
+              "en": "Last night I ate fish with a friend at a place in front of the harbor. The fish in this town really is the best."
+            },
+            {
+              "ja": "「じゃあ、また{来|き}てくださいね。」「はい、{必|かなら}ず{来|き}ます。」",
+              "en": "\"Well then, come back again, OK?\" \"Yes, I definitely will.\""
+            },
+            {
+              "ja": "{空港|くうこう}までの{道|みち}は{長|なが}かったです。{車|くるま}から、{白|しろ}い{山|やま}と{黒|くろ}い{海|うみ}を{見|み}ました。",
+              "en": "The road to the airport was long. From the car, I watched white mountains and a black sea."
+            },
+            {
+              "ja": "{明日|あした}から、{家|いえ}で{少|すこ}し{休|やす}みます。そして、{十二月|じゅうにがつ}の{終|お}わりに{東京|とうきょう}に{行|い}きます。{来年|らいねん}は{日本|にほん}で{曲|きょく}を{書|か}きます。",
+              "en": "From tomorrow I'll rest a little at home. Then at the end of December I go to Tokyo. Next year I'll write music in Japan."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "この{人|ひと}は{今日|きょう}、どこから{帰|かえ}りますか。",
+              "en": "Where is this person heading home from today?",
+              "options": [
+                {
+                  "text": "{北|きた}の{国|くに}の{小|ちい}さい{町|まち}",
+                  "verdict": "right",
+                  "why": "「{北|きた}の{国|くに}の{小|ちい}さい{町|まち}から{家|いえ}に{帰|かえ}ります」, the first line."
+                },
+                {
+                  "text": "{東京|とうきょう}",
+                  "verdict": "different",
+                  "why": "Tokyo is where they go at the end of December, not where they're leaving from today."
+                },
+                {
+                  "text": "{港|みなと}の{前|まえ}の{店|みせ}",
+                  "verdict": "wrong",
+                  "why": "That's where they ate fish last night."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{朝|あさ}の{空|そら}は{何色|なにいろ}でしたか。",
+              "en": "What color was the morning sky?",
+              "options": [
+                {
+                  "text": "{水色|みずいろ}",
+                  "verdict": "right",
+                  "why": "「{朝|あさ}の{空|そら}は、きれいな{水色|みずいろ}でした」."
+                },
+                {
+                  "text": "{白|しろ}",
+                  "verdict": "different",
+                  "why": "White was the mountains seen from the car, not the sky."
+                },
+                {
+                  "text": "{黄色|きいろ}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{昨日|きのう}の{夜|よる}、{何|なに}をしましたか。",
+              "en": "What did they do last night?",
+              "options": [
+                {
+                  "text": "{友人|ゆうじん}と{魚|さかな}を{食|た}べました",
+                  "verdict": "right",
+                  "why": "「{昨日|きのう}の{夜|よる}、{友人|ゆうじん}と…{魚|さかな}を{食|た}べました」."
+                },
+                {
+                  "text": "{曲|きょく}を{書|か}きました",
+                  "verdict": "different",
+                  "why": "They wrote music for five weeks, but last night was dinner with a friend."
+                },
+                {
+                  "text": "{空港|くうこう}に{行|い}きました",
+                  "verdict": "wrong",
+                  "why": "The airport is today, after the long drive."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "{十二月|じゅうにがつ}の{終|お}わりに、どこに{行|い}きますか。",
+              "en": "Where are they going at the end of December?",
+              "options": [
+                {
+                  "text": "{東京|とうきょう}",
+                  "verdict": "right",
+                  "why": "「{十二月|じゅうにがつ}の{終|お}わりに{東京|とうきょう}に{行|い}きます」."
+                },
+                {
+                  "text": "{家|いえ}",
+                  "verdict": "different",
+                  "why": "Home comes first, from tomorrow. Tokyo is at the end of the month."
+                },
+                {
+                  "text": "{北|きた}の{町|まち}",
+                  "verdict": "wrong",
+                  "why": "That's the town they're leaving."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r026-new-year-call",
+          "title": "お{正月|しょうがつ}の{電話|でんわ}",
+          "titleEn": "A call about New Year",
+          "kind": "Short dialogue",
+          "tiers": [
+            "enlightened"
+          ],
+          "paragraphs": [
+            {
+              "ja": "「もしもし、タイラーさん？お{元気|げんき}ですか。」「はい、{元気|げんき}です！お{電話|でんわ}、ありがとうございます。」",
+              "en": "\"Hello, Tyler? How are you?\" \"I'm well! Thanks for calling.\""
+            },
+            {
+              "ja": "「{日本|にほん}にはいつ{来|き}ますか。」「{二十九日|にじゅうくにち}です。{夜|よる}、{東京|とうきょう}に{着|つ}きます。」",
+              "en": "\"When are you coming to Japan?\" \"The 29th. I arrive in Tokyo at night.\""
+            },
+            {
+              "ja": "「じゃあ、お{正月|しょうがつ}は{一緒|いっしょ}に{神社|じんじゃ}に{行|い}きましょう。{海|うみ}の{近|ちか}くの{神社|じんじゃ}です。{朝日|あさひ}がきれいですよ。」",
+              "en": "\"Then let's go to a shrine together at New Year. It's a shrine near the sea. The morning sun is beautiful there.\""
+            },
+            {
+              "ja": "「へえ、{楽|たの}しみです！どこで{会|あ}いますか。」「{駅|えき}の{北口|きたぐち}の{交番|こうばん}の{前|まえ}はどうですか。」",
+              "en": "\"Oh, I can't wait! Where shall we meet?\" \"How about in front of the police box at the station's north exit?\""
+            },
+            {
+              "ja": "「{分|わ}かりました。{住所|じゅうしょ}と{電話番号|でんわばんごう}も、メールで{送|おく}ってください。」「はい、{今日|きょう}{送|おく}ります。」",
+              "en": "\"Got it. Please send me the address and your phone number by email too.\" \"Sure, I'll send them today.\""
+            },
+            {
+              "ja": "「お{正月|しょうがつ}も{電車|でんしゃ}はありますか。」「ありますよ。{安心|あんしん}してください。じゃあ、{気|き}を{付|つ}けて！」「はい、よいお{年|とし}を！」",
+              "en": "\"Are there trains at New Year too?\" \"There are. Don't worry. Well then, take care!\" \"Yes, have a good New Year!\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "タイラーさんは、いつ{東京|とうきょう}に{着|つ}きますか。",
+              "en": "When does Tyler arrive in Tokyo?",
+              "options": [
+                {
+                  "text": "{二十九日|にじゅうくにち}の{夜|よる}",
+                  "verdict": "right",
+                  "why": "「{二十九日|にじゅうくにち}です。{夜|よる}、{東京|とうきょう}に{着|つ}きます」."
+                },
+                {
+                  "text": "{二十九日|にじゅうくにち}の{朝|あさ}",
+                  "verdict": "wrong",
+                  "why": "Right day, wrong time: 夜, night."
+                },
+                {
+                  "text": "お{正月|しょうがつ}",
+                  "verdict": "different",
+                  "why": "New Year is when they'll go to the shrine together, not when he lands."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "どこで{会|あ}いますか。",
+              "en": "Where will they meet?",
+              "options": [
+                {
+                  "text": "{北口|きたぐち}の{交番|こうばん}の{前|まえ}",
+                  "verdict": "right",
+                  "why": "「{駅|えき}の{北口|きたぐち}の{交番|こうばん}の{前|まえ}はどうですか」, and he says 分かりました."
+                },
+                {
+                  "text": "{海|うみ}の{近|ちか}くの{神社|じんじゃ}",
+                  "verdict": "different",
+                  "why": "That's where they're going, not where they meet first."
+                },
+                {
+                  "text": "{南口|みなみぐち}",
+                  "verdict": "wrong",
+                  "why": "The friend said the north exit, 北口."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "メールで{何|なに}を{送|おく}りますか。",
+              "en": "What's being sent by email?",
+              "options": [
+                {
+                  "text": "{住所|じゅうしょ}と{電話番号|でんわばんごう}",
+                  "verdict": "right",
+                  "why": "「{住所|じゅうしょ}と{電話番号|でんわばんごう}も、メールで{送|おく}ってください」."
+                },
+                {
+                  "text": "{電車|でんしゃ}の{切符|きっぷ}",
+                  "verdict": "wrong",
+                  "why": "Trains come up, but only to ask whether they run at New Year."
+                },
+                {
+                  "text": "{神社|じんじゃ}の{写真|しゃしん}",
+                  "verdict": "wrong",
+                  "why": "No photos are mentioned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r027-new-year-hours",
+          "title": "{年末年始|ねんまつねんし}のお{知|し}らせ",
+          "titleEn": "Year-end and New Year opening hours",
+          "kind": "Notice",
+          "tiers": [
+            "master",
+            "guru"
+          ],
+          "paragraphs": [
+            {
+              "ja": "いつもありがとうございます。{和食|わしょく}の{店|みせ}「うみかぜ」から、{年末年始|ねんまつねんし}のお{知|し}らせです。",
+              "en": "Thank you as always. Here are the year-end and New Year hours for Umikaze, a Japanese restaurant."
+            },
+            {
+              "ja": "{十二月|じゅうにがつ}{三十日|さんじゅうにち}まで：いつもと{同|おな}じです。お{昼|ひる}は{十一時|じゅういちじ}から、{夕方|ゆうがた}は{五時|ごじ}からです。",
+              "en": "Until December 30: same as usual. Lunch from 11, evenings from 5."
+            },
+            {
+              "ja": "{大|おお}みそか（{三十一日|さんじゅういちにち}）から{一月|いちがつ}{三日|みっか}まで：お{休|やす}みです。",
+              "en": "From New Year's Eve (the 31st) to January 3: closed."
+            },
+            {
+              "ja": "{一月|いちがつ}{四日|よっか}から、またお{店|みせ}を{開|あ}けます。{四日|よっか}は{名物|めいぶつ}の「{魚|さかな}の{朝|あさ}ごはん」の{日|ひ}です。{朝|あさ}{八時|はちじ}からです。",
+              "en": "We open again from January 4. The 4th is the day for our specialty, the fish breakfast. From 8 a.m."
+            },
+            {
+              "ja": "{前回|ぜんかい}のお{正月|しょうがつ}は、{十時|じゅうじ}に{朝|あさ}ごはんが{全部|ぜんぶ}なくなりました。お{食事|しょくじ}の{予約|よやく}は、お{電話|でんわ}でお{願|ねが}いします。",
+              "en": "Last New Year, the breakfasts were all gone by ten. Please book your meal by phone."
+            },
+            {
+              "ja": "{付近|ふきん}の{魚屋|さかなや}（{駅|えき}の{北口|きたぐち}の{前|まえ}）は、{三十一日|さんじゅういちにち}の{夜|よる}までお{店|みせ}を{開|あ}けます。",
+              "en": "The fish shop nearby (in front of the station's north exit) stays open until the night of the 31st."
+            },
+            {
+              "ja": "「えっと、{四日|よっか}の{朝|あさ}ですね。じゃあ、{七時半|しちじはん}に{行|い}きましょう。」「やっぱり{早|はや}いですね！」",
+              "en": "\"Um, so the morning of the 4th. Then let's go at seven-thirty.\" \"Early, just as I thought!\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{一月|いちがつ}{二日|ふつか}、この{店|みせ}はどうですか。",
+              "en": "What about this restaurant on January 2?",
+              "options": [
+                {
+                  "text": "お{休|やす}みです",
+                  "verdict": "right",
+                  "why": "Closed from 大みそか (the 31st) through 一月三日."
+                },
+                {
+                  "text": "{朝|あさ}{八時|はちじ}から{開|あ}きます",
+                  "verdict": "different",
+                  "why": "That's the 4th, the fish-breakfast day."
+                },
+                {
+                  "text": "{十一時|じゅういちじ}から{開|あ}きます",
+                  "verdict": "wrong",
+                  "why": "Usual hours only run until the 30th."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{名物|めいぶつ}の{朝|あさ}ごはんは、{何時|なんじ}からですか。",
+              "en": "What time does the specialty breakfast start?",
+              "options": [
+                {
+                  "text": "{八時|はちじ}",
+                  "verdict": "right",
+                  "why": "「{朝|あさ}{八時|はちじ}からです」."
+                },
+                {
+                  "text": "{十時|じゅうじ}",
+                  "verdict": "different",
+                  "why": "Ten is when it was all gone last time (前回), not when it starts."
+                },
+                {
+                  "text": "{五時|ごじ}",
+                  "verdict": "wrong",
+                  "why": "Five is when evenings start, until the 30th."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{三十一日|さんじゅういちにち}の{夜|よる}、{魚|さかな}はどこで{買|か}いますか。",
+              "en": "Where can you buy fish on the night of the 31st?",
+              "options": [
+                {
+                  "text": "{北口|きたぐち}の{前|まえ}の{魚屋|さかなや}",
+                  "verdict": "right",
+                  "why": "The nearby fish shop (付近の魚屋) stays open until the night of the 31st."
+                },
+                {
+                  "text": "「うみかぜ」",
+                  "verdict": "wrong",
+                  "why": "The restaurant is closed from the 31st."
+                },
+                {
+                  "text": "{駅|えき}の{中|なか}",
+                  "verdict": "wrong",
+                  "why": "The notice doesn't mention shops inside the station."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-11-23",
       "readings": [
         {
