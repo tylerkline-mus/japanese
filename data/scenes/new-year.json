@@ -155,14 +155,14 @@
         },
         {
           "who": "them",
-          "ja": "いいですね。でも、{人|ひと}がたくさん{並|なら}んでいますよ。",
-          "en": "Nice. But there'll be lots of people lined up."
+          "ja": "いいですね。でも、{人|ひと}がたくさん{並|なら}びますよ。",
+          "en": "Nice. But lots of people line up."
         },
         {
           "who": "me",
-          "ja": "{大丈夫|だいじょうぶ}です。カメラとレコーダーを{持|も}っています。",
-          "en": "That's fine. I'll have my camera and recorder with me.",
-          "note": "持っています: you have it with you (Lesson 3). The queue is a good place to record."
+          "ja": "{大丈夫|だいじょうぶ}です。カメラとレコーダーを{持|も}って{行|い}きます。",
+          "en": "That's fine. I'll take my camera and recorder.",
+          "note": "持って行きます: take something along. Waiting in the queue is a good time to record."
         },
         {
           "who": "them",
