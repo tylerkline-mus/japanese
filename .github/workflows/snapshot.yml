@@ -26,6 +26,7 @@ jobs:
         id: gate
         run: node scripts/should-snapshot.mjs
       - name: Record today's WaniKani numbers
+        id: snap
         if: steps.gate.outputs.go == 'true'
         env:
           WANIKANI_TOKEN: ${{ secrets.WANIKANI_TOKEN }}
@@ -42,7 +43,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/history.json data/wk-state.json data/wk-vocab.json
           [ -f data/grammar-progress.json ] && git add data/grammar-progress.json
+          [ -f data/snapshot-status.json ] && git add data/snapshot-status.json
           git add data/immersion
           git diff --cached --quiet && echo "No change" && exit 0
           git commit -m "Snapshot $(date -u +%F)"
           git push
+      - name: Report WaniKani failure (once a day)
+        if: steps.snap.outputs.notify == 'true'
+        run: |
+          echo "::error::WaniKani didn't answer. Grammar progress and podcasts still synced. See data/snapshot-status.json for the error. Further failures today won't be reported."
+          exit 1
