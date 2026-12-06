@@ -1,5 +1,79 @@
 [
  {
+  "id": "42f4ed77122e",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月07日午前03時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/6b5732eb5d76c9380914b7adf8b4c926_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/6b5732eb5d76c9380914b7adf8b4c926_64k.mp3",
+  "date": "2026-12-06T18:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-06T18:18:33.627Z"
+ },
+ {
+  "id": "589ceec76139",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月07日午前02時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/9865aff02da6e782ca6942801c5c5e5a_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/9865aff02da6e782ca6942801c5c5e5a_64k.mp3",
+  "date": "2026-12-06T17:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-06T18:18:33.627Z"
+ },
+ {
+  "id": "9949e8e3317f",
+  "source": "yuyu",
+  "sourceName": "YUYUの日本語Podcast",
+  "type": "listen",
+  "level": 2,
+  "tags": [
+   "learner",
+   "culture"
+  ],
+  "title": "Vol.510 日本人とカニ🦀 (Japanese Radio for Listening practice)",
+  "url": "https://podcasters.spotify.com/pod/show/yuyunihongo/episodes/Vol-510--Japanese-Radio-for-Listening-practice-e3tlggq",
+  "audio": "https://anchor.fm/s/cda85d4/podcast/play/130777050/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fc40afa0c-ac54-8121-c567-c6321656b294.mp3",
+  "date": "2026-12-06T09:36:02.000Z",
+  "minutes": 48,
+  "summary": "💰Patreonのサポート(人´∀`)ｱﾘｶﾞﾄｰ♪ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠…",
+  "added": "2026-12-06T18:18:31.939Z"
+ },
+ {
+  "id": "69d35df2688d",
+  "source": "teppei-beginner",
+  "sourceName": "Nihongo con Teppei (beginner)",
+  "type": "listen",
+  "level": 1,
+  "tags": [
+   "learner",
+   "monologue"
+  ],
+  "title": "#1626「僕が若かった頃について！」",
+  "url": "http://nihongoconteppei.com/2026/12/06/1626%e3%80%8c%e5%83%95%e3%81%8c%e8%8b%a5%e3%81%8b%e3%81%a3%e3%81%9f%e9%a0%83%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+  "audio": "http://media.blubrry.com/nihongo_con_teppei/nihongoconteppei.com/wp-content/uploads/2026/12/Beginners-con-Teppei1626.mp3",
+  "date": "2026-12-06T09:34:35.000Z",
+  "minutes": null,
+  "summary": "",
+  "added": "2026-12-06T18:18:31.735Z"
+ },
+ {
   "id": "102b337ed91f",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
