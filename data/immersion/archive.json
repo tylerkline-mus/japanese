@@ -1,5 +1,62 @@
 [
  {
+  "id": "36fc28fc13ff",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月07日午後01時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/76c58684db6ca74c1b4dcca86ea23fb5_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/76c58684db6ca74c1b4dcca86ea23fb5_64k.mp3",
+  "date": "2026-12-07T04:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-07T09:02:53.497Z"
+ },
+ {
+  "id": "d33b17cc5d3c",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2026年12月7日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/172ace5809405f5b13d79691f04ed3a6_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/172ace5809405f5b13d79691f04ed3a6_64k.mp3",
+  "date": "2026-12-07T03:15:00.000Z",
+  "minutes": 15,
+  "summary": "【主なニュース】 ▽前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を ▽福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕 ▽イスラエル野党党首が政権樹立で信任投票へ 首相側 阻止の構え ▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2026-12-07T09:02:53.497Z"
+ },
+ {
+  "id": "f38ef039788c",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261207 「韓国でＡＩカンニングが相次いで発覚 対策の行方」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/35b627ee3d8db16b7dc200f73025e9a5_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/35b627ee3d8db16b7dc200f73025e9a5_64k.mp3",
+  "date": "2026-12-07T03:00:00.000Z",
+  "minutes": 4,
+  "summary": "リポート：カン・ナヨン（ソウル支局） キャスター：上野 速人",
+  "added": "2026-12-07T09:02:53.339Z"
+ },
+ {
   "id": "fc0f1d82a046",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
