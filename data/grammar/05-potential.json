@@ -706,6 +706,79 @@
         ]
       ],
       "why": "行けます says it's possible. 行きます would be \"I'm going\", a plan. バスで is the means and 港に is the destination (Lesson 2)."
+    },
+    {
+      "id": "pt30",
+      "type": "choice",
+      "scene": "A guest likes one of the prints.",
+      "prompt": "すみません、この{写真|しゃしん}は＿＿か。",
+      "en": "Excuse me, can I buy this photo?",
+      "options": [
+        {
+          "text": "{買|か}えます",
+          "verdict": "right",
+          "why": "買う → 買える: u-verbs change the last sound to the え-row + る. \"Is this photo buyable?\""
+        },
+        {
+          "text": "{買|か}われます",
+          "verdict": "wrong",
+          "why": "That's the passive (\"to be bought\") — a different form that looks similar. The potential of 買う is 買える."
+        },
+        {
+          "text": "{買|か}います",
+          "verdict": "different",
+          "why": "Grammatical: \"Will (you) buy this photo?\" — you'd be asking the guest whether they're buying. Fine for you to say to them, not for them to say to you."
+        }
+      ]
+    },
+    {
+      "id": "pt31",
+      "type": "choice",
+      "scene": "Late at the studio, the lights are low.",
+      "prompt": "{暗|くら}いです。{楽譜|がくふ}がよく＿＿。",
+      "en": "It's dark. I can't really read the score.",
+      "options": [
+        {
+          "text": "{読|よ}めません",
+          "verdict": "right",
+          "why": "Being unable is the potential: 読む → 読める → 読めません. The thing you can't read takes が, as with most potentials."
+        },
+        {
+          "text": "{読|よ}みません",
+          "verdict": "different",
+          "why": "Grammatical: \"I don't read the score (much)\" — a choice or habit, not an ability problem caused by the dark."
+        },
+        {
+          "text": "{見|み}せません",
+          "verdict": "wrong",
+          "why": "\"I won't show (it)\" — the transitive show verb, and it needs を. Nothing about the dark."
+        }
+      ]
+    },
+    {
+      "id": "pt32",
+      "type": "build",
+      "scene": "Telling guests about the exhibition hours.",
+      "en": "You can see the photos until six.",
+      "tiles": [
+        "{写真|しゃしん}",
+        "は",
+        "{六時|ろくじ}",
+        "まで",
+        "に",
+        "{見|み}られます",
+        "{見|み}せます"
+      ],
+      "answers": [
+        [
+          "{写真|しゃしん}",
+          "は",
+          "{六時|ろくじ}",
+          "まで",
+          "{見|み}られます"
+        ]
+      ],
+      "why": "見る is a ru-verb, so its potential is 見られる (in casual speech you'll hear 見れる). まで = until. 見せます would be \"I'll show the photos until six\" — also possible, but the English says what guests can do."
     }
   ]
 }

@@ -1589,6 +1589,168 @@
         "ja": "「«{何人|なんにん}»ですか。」「{二人|ふたり}です。」",
         "en": "\"How many people?\" \"Two.\""
       }
+    ],
+    "友人": [
+      {
+        "ja": "{大学|だいがく}の«{友人|ゆうじん}»が、{東京|とうきょう}に{住|す}んでいます。",
+        "en": "A friend from university lives in Tokyo."
+      }
+    ],
+    "休み": [
+      {
+        "ja": "{明日|あした}はスタジオが«{休|やす}み»です。{海|うみ}に{行|い}きましょう。",
+        "en": "The studio's closed tomorrow. Let's go to the sea."
+      }
+    ],
+    "仕方": [
+      {
+        "ja": "{日本|にほん}の{挨拶|あいさつ}の«{仕方|しかた}»は、{少|すこ}し{難|むずか}しいです。",
+        "en": "The way people greet each other in Japan is a little tricky."
+      }
+    ],
+    "他の人": [
+      {
+        "ja": "この{席|せき}は«{他|ほか}の{人|ひと}»のです。すみません。",
+        "en": "This seat is someone else's. Sorry."
+      }
+    ],
+    "先ず": [
+      {
+        "ja": "«{先|ま}ず»、ビールを{二|ふた}つお{願|ねが}いします。",
+        "en": "To start, two beers, please."
+      }
+    ],
+    "下がる": [
+      {
+        "ja": "{夜|よる}は{気温|きおん}が«{下|さ}がります»。",
+        "en": "The temperature drops at night."
+      }
+    ],
+    "平ら": [
+      {
+        "ja": "この{辺|へん}の{道|みち}は«{平|たい}ら»です。{自転車|じてんしゃ}が{楽|らく}ですよ。",
+        "en": "The roads around here are flat. Easy on a bike."
+      }
+    ],
+    "大した": [
+      {
+        "ja": "「{日本語|にほんご}、すごいですね。」「いえいえ、«{大|たい}した»ことないです。」",
+        "en": "\"Your Japanese is amazing.\" \"Oh no, it's nothing special.\""
+      }
+    ],
+    "半": [
+      {
+        "ja": "{明日|あした}の{朝|あさ}、{七時|しちじ}«{半|はん}»に{駅|えき}で{会|あ}いましょう。",
+        "en": "Let's meet at the station at 7:30 tomorrow morning."
+      }
+    ],
+    "月見": [
+      {
+        "ja": "{今夜|こんや}は«{月見|つきみ}»をしましょう。{月|つき}がきれいですよ。",
+        "en": "Let's do some moon-viewing tonight. The moon is beautiful."
+      }
+    ],
+    "竹の子": [
+      {
+        "ja": "{春|はる}の«{竹|たけ}の{子|こ}»は、とてもおいしいです。",
+        "en": "Bamboo shoots in spring are really good."
+      }
+    ],
+    "字": [
+      {
+        "ja": "{楽譜|がくふ}の«{字|じ}»が{小|ちい}さいですね。",
+        "en": "The writing on the score is small, isn't it."
+      }
+    ],
+    "火山": [
+      {
+        "ja": "{窓|まど}から«{火山|かざん}»の{煙|けむり}が{見|み}えます。",
+        "en": "You can see smoke from the volcano out the window."
+      }
+    ],
+    "谷": [
+      {
+        "ja": "{電車|でんしゃ}の{窓|まど}から、{深|ふか}い«{谷|たに}»が{見|み}えました。",
+        "en": "From the train window I could see a deep valley."
+      }
+    ],
+    "麦": [
+      {
+        "ja": "バーボンは、とうもろこしと«{麦|むぎ}»から{作|つく}ります。",
+        "en": "Bourbon is made from corn and other grains like wheat and rye."
+      }
+    ],
+    "両手": [
+      {
+        "ja": "«{両手|りょうて}»に{石|いし}を{一|ひと}つずつ{持|も}ちます。",
+        "en": "I hold one stone in each hand."
+      }
+    ],
+    "土地": [
+      {
+        "ja": "この«{土地|とち}»の{水|みず}は、とてもきれいです。",
+        "en": "The water in this area is very clean."
+      }
+    ],
+    "広がる": [
+      {
+        "ja": "{窓|まど}の{外|そと}に、{青|あお}い{海|うみ}が«{広|ひろ}がります»。",
+        "en": "Outside the window, the blue sea stretches out."
+      }
+    ],
+    "方向": [
+      {
+        "ja": "すみません、{港|みなと}はどっちの«{方向|ほうこう}»ですか。",
+        "en": "Excuse me, which direction is the harbor?"
+      }
+    ],
+    "大空": [
+      {
+        "ja": "{北|きた}の{国|くに}の«{大空|おおぞら}»は、とても{広|ひろ}かったです。",
+        "en": "The open sky up north was enormous."
+      }
+    ],
+    "時代": [
+      {
+        "ja": "この{民宿|みんしゅく}は、{江戸|えど}«{時代|じだい}»からあります。",
+        "en": "This inn has been here since the Edo period."
+      }
+    ],
+    "支える": [
+      {
+        "ja": "{楽譜|がくふ}を{手|て}で«{支|ささ}えて»ください。",
+        "en": "Please hold the score up with your hand."
+      }
+    ],
+    "長さ": [
+      {
+        "ja": "この{曲|きょく}の«{長|なが}さ»は、{大体|だいたい}{十分|じゅっぷん}です。",
+        "en": "This piece is about ten minutes long."
+      }
+    ],
+    "月光": [
+      {
+        "ja": "{海|うみ}の{上|うえ}の«{月光|げっこう}»が、とてもきれいでした。",
+        "en": "The moonlight on the sea was beautiful."
+      }
+    ],
+    "州": [
+      {
+        "ja": "ケンタッキー«{州|しゅう}»は、バーボンで{有名|ゆうめい}です。",
+        "en": "The state of Kentucky is famous for bourbon."
+      }
+    ],
+    "本州": [
+      {
+        "ja": "{九州|きゅうしゅう}から«{本州|ほんしゅう}»まで、{電車|でんしゃ}ですぐです。",
+        "en": "From Kyushu to Honshu is a short train ride."
+      }
+    ],
+    "当たり": [
+      {
+        "ja": "このお{店|みせ}は«{当|あ}たり»でした！また{来|き}ましょう。",
+        "en": "This place was a real find! Let's come back."
+      }
     ]
   }
 }

@@ -787,6 +787,80 @@
         ]
       ],
       "why": "お正月は makes the time the topic: \"as for New Year…\", then the comment. が would make New Year the thing that exists in Tokyo. います is being somewhere, so the place takes に, not で (Lesson 2)."
+    },
+    {
+      "id": "wg38",
+      "type": "choice",
+      "scene": "At your exhibition, a guest looks along the wall of photos.",
+      "prompt": "「{写真|しゃしん}は{全部|ぜんぶ}、タイラーさんが{撮|と}りましたか。」「はい、{全部|ぜんぶ}{私|わたし}＿{撮|と}りました。」",
+      "en": "\"Did you take all the photos yourself?\" \"Yes, I took all of them.\"",
+      "options": [
+        {
+          "text": "が",
+          "verdict": "right",
+          "why": "The question is really \"who took them?\", and the answer to who is new information → が. 私が = \"I'm the one who took them.\""
+        },
+        {
+          "text": "は",
+          "verdict": "different",
+          "why": "Grammatical, but は makes 私 a contrast: \"as for me, I took them all\" — it hints that someone else did something different. Nobody else was mentioned, so it sounds slightly off."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を would make you the thing that got photographed: \"(someone) photographed me.\" You're the one doing the taking."
+        }
+      ]
+    },
+    {
+      "id": "wg39",
+      "type": "choice",
+      "scene": "A guest at the exhibition, checking the time.",
+      "prompt": "すみません、{展示|てんじ}＿{何時|なんじ}までですか。",
+      "en": "Excuse me, until what time is the exhibition open?",
+      "options": [
+        {
+          "text": "は",
+          "verdict": "right",
+          "why": "You're raising a topic — the exhibition — and asking something about it. Topic + question about it → は. The question word (何時) comes after は, where the new information goes."
+        },
+        {
+          "text": "が",
+          "verdict": "wrong",
+          "why": "が would make 展示 the new, picked-out piece of information, as if the question were \"*which thing* is until what time?\". The new information here is the time, not the exhibition."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "に marks a point in time or a destination. 展示 isn't a time or place you're going to; it's what the question is about."
+        }
+      ]
+    },
+    {
+      "id": "wg40",
+      "type": "build",
+      "scene": "A guest asks what the black-and-white photos are.",
+      "en": "These are photos of Itoshima.",
+      "tiles": [
+        "これ",
+        "は",
+        "が",
+        "{糸島|いとしま}",
+        "の",
+        "{写真|しゃしん}",
+        "です"
+      ],
+      "answers": [
+        [
+          "これ",
+          "は",
+          "{糸島|いとしま}",
+          "の",
+          "{写真|しゃしん}",
+          "です"
+        ]
+      ],
+      "why": "They asked what these are, so これ is the topic (は) and the new information comes after it. これが would answer a different question: \"Which ones are the Itoshima photos?\" → \"*These* are.\""
     }
   ]
 }

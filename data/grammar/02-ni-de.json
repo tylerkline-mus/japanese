@@ -847,6 +847,81 @@
         ]
       ],
       "why": "います is just being somewhere, so the place takes に. で would need an action: 糸島のスタジオで曲を書きます. 一月は sets the time as the topic."
+    },
+    {
+      "id": "nd40",
+      "type": "choice",
+      "scene": "Telling a friend about the exhibition days.",
+      "prompt": "{二十三日|にじゅうさんにち}と{二十四日|にじゅうよっか}は、{一日|いちにち}{中|じゅう}スタジオ＿います。",
+      "en": "On the 23rd and 24th I'll be at the studio all day.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "います is just being somewhere, so the studio is a point you're at → に. Nothing is being done in this sentence."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で needs an action happening at the place: スタジオで写真を見せます. With います alone there's no action for で to set a stage for."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を with a place marks somewhere you move through or leave (スタジオを出ます). You're staying put."
+        }
+      ]
+    },
+    {
+      "id": "nd41",
+      "type": "choice",
+      "scene": "A guest asks about one of the photos.",
+      "prompt": "この{写真|しゃしん}は、{夜明|よあ}けに{港|みなと}＿{撮|と}りました。",
+      "en": "I took this photo at the harbor at dawn.",
+      "options": [
+        {
+          "text": "で",
+          "verdict": "right",
+          "why": "Taking a photo is an action, and the harbor is where it happened → で. 夜明けに is the point in time (に)."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "に would treat the harbor as a destination or a place something exists. 撮る is something you do there, so it needs a stage: で."
+        },
+        {
+          "text": "から",
+          "verdict": "different",
+          "why": "Grammatical: \"I took it *from* the harbor\" — you stood at the harbor and shot something elsewhere (the sea, a boat). Possible, but it says where the camera was pointing from, not where it happened."
+        }
+      ]
+    },
+    {
+      "id": "nd42",
+      "type": "build",
+      "scene": "A guest asks if the manuscripts were written on a computer.",
+      "en": "I wrote this piece by hand.",
+      "tiles": [
+        "この",
+        "{曲|きょく}",
+        "は",
+        "{手|て}",
+        "で",
+        "に",
+        "を",
+        "{書|か}きました"
+      ],
+      "answers": [
+        [
+          "この",
+          "{曲|きょく}",
+          "は",
+          "{手|て}",
+          "で",
+          "{書|か}きました"
+        ]
+      ],
+      "why": "で marks the means — what you did it with: 手で (by hand), 電車で (by train), 日本語で (in Japanese). 手に would put something *into* your hand; 手を書きました means you wrote (or drew) a hand."
     }
   ]
 }

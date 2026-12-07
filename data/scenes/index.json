@@ -39,6 +39,10 @@
     {
       "id": "new-year",
       "file": "new-year.json"
+    },
+    {
+      "id": "exhibition",
+      "file": "exhibition.json"
     }
   ]
 }

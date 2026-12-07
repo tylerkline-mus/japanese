@@ -700,6 +700,92 @@
         ]
       ],
       "why": "で marks the means: in Japanese, like 日本語で話してください. With 最近, ている is a habit that's going on these days, not one action. (最近は just makes \"lately\" the topic, and both work.)"
+    },
+    {
+      "id": "ti32",
+      "type": "choice",
+      "scene": "A guest points at a photo and laughs.",
+      "prompt": "「あ、{猫|ねこ}！」「はい、この{写真|しゃしん}には{猫|ねこ}が＿＿。」",
+      "en": "\"Oh, a cat!\" \"Yes, there's a cat in this photo.\"",
+      "options": [
+        {
+          "text": "{写|うつ}っています",
+          "verdict": "right",
+          "why": "写る (you know it from WaniKani) = to appear in a photo. It's a change that happened once (the cat got into the picture) and the result lasts → 〜ている is the lasting state: \"is in the photo.\""
+        },
+        {
+          "text": "{写|うつ}ります",
+          "verdict": "different",
+          "why": "Grammatical, but it's about what will happen or what generally happens: \"a cat will show up in this photo.\" The photo already exists."
+        },
+        {
+          "text": "{写|うつ}しています",
+          "verdict": "wrong",
+          "why": "写す is the transitive partner: someone photographs or copies something. With 猫が, it says the cat is taking the picture."
+        }
+      ]
+    },
+    {
+      "id": "ti33",
+      "type": "choice",
+      "scene": "A guest asks about a piece on the manuscript paper.",
+      "prompt": "「この{曲|きょく}は、もう{終|お}わりましたか。」「いいえ、まだ＿＿。」",
+      "en": "\"Is this piece finished?\" \"No, I'm still writing it.\"",
+      "options": [
+        {
+          "text": "{書|か}いています",
+          "verdict": "right",
+          "why": "まだ + 〜ている = still in the middle of it. Writing is an action, so 〜ている here means it's ongoing."
+        },
+        {
+          "text": "{書|か}きました",
+          "verdict": "wrong",
+          "why": "\"I wrote it\" — finished. That contradicts いいえ and まだ."
+        },
+        {
+          "text": "{書|か}きます",
+          "verdict": "different",
+          "why": "Grammatical, but まだ書きます means \"I'll still write (more)\" — about the future, not about being in the middle of it. A listener would wait for the rest of the sentence."
+        }
+      ]
+    },
+    {
+      "id": "ti34",
+      "type": "build",
+      "scene": "Someone asks what you're doing in Itoshima.",
+      "en": "These days I'm taking photos of Itoshima every day.",
+      "tiles": [
+        "{最近|さいきん}",
+        "{毎日|まいにち}",
+        "{糸島|いとしま}",
+        "の",
+        "{写真|しゃしん}",
+        "を",
+        "が",
+        "{撮|と}っています",
+        "{撮|と}りました"
+      ],
+      "answers": [
+        [
+          "{最近|さいきん}",
+          "{毎日|まいにち}",
+          "{糸島|いとしま}",
+          "の",
+          "{写真|しゃしん}",
+          "を",
+          "{撮|と}っています"
+        ],
+        [
+          "{最近|さいきん}",
+          "{糸島|いとしま}",
+          "の",
+          "{写真|しゃしん}",
+          "を",
+          "{毎日|まいにち}",
+          "{撮|と}っています"
+        ]
+      ],
+      "why": "A habit that belongs to this period of your life (最近, 毎日) is 〜ている: it's going on these days. 撮りました would be one finished event. The photos are what you take → を."
     }
   ]
 }

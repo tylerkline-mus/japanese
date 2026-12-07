@@ -1,6 +1,235 @@
 {
   "weeks": [
     {
+      "week": "2026-12-07",
+      "note": "Getting ready for the room: a short one on museums, Noriko's Christmas story, a talk about blank space, winter small talk, and December's 現代の音楽.",
+      "picks": [
+        {
+          "title": "#1623「美術館、そして博物館について！」",
+          "url": "http://nihongoconteppei.com/2026/11/30/1623%e3%80%8c%e7%be%8e%e8%a1%93%e9%a4%a8%e3%80%81%e3%81%9d%e3%81%97%e3%81%a6%e5%8d%9a%e7%89%a9%e9%a4%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "A few slow minutes on art museums and museums — the vocabulary of the room you'll be standing in on January 23.",
+          "connection": "Ties to this week's new scene, 展示で (At your exhibition): looking at things, showing things, what's on the walls.",
+          "listenFor": "Every time you hear a 見 verb, sort it: 見る (someone looks), 見える (it's visible), or 見せる (someone shows). Say the one you heard out loud.",
+          "prep": [
+            {
+              "ja": "{美術館|びじゅつかん}",
+              "en": "art museum"
+            },
+            {
+              "ja": "{博物館|はくぶつかん}",
+              "en": "museum (history, science)"
+            },
+            {
+              "ja": "{絵|え}",
+              "en": "picture, painting"
+            },
+            {
+              "ja": "{見|み}せる",
+              "en": "to show"
+            },
+            {
+              "ja": "{作品|さくひん}",
+              "en": "work (of art)"
+            },
+            {
+              "ja": "{入場|にゅうじょう}",
+              "en": "admission, entry"
+            }
+          ],
+          "tags": [
+            "art",
+            "exhibition",
+            "learner"
+          ],
+          "fromArchive": "df051ac0286e",
+          "id": "w2026-12-07-1"
+        },
+        {
+          "title": "もうすぐクリスマスです",
+          "url": "https://podcasters.spotify.com/pod/show/nihongo-shortstory/episodes/ep-e1se991",
+          "type": "listen",
+          "source": "Nihongo Short Story by Noriko",
+          "minutes": 10,
+          "level": 1,
+          "why": "Seasonal and short. Noriko's stories are the one source you've actually finished; this is the December one.",
+          "listenFor": "Catch every 〜ている and ask: is something happening right now, or is it a state that's already in place (開いている, 住んでいる)?",
+          "prep": [
+            {
+              "ja": "クリスマス",
+              "en": "Christmas"
+            },
+            {
+              "ja": "{町|まち}",
+              "en": "town"
+            },
+            {
+              "ja": "{買|か}い{物|もの}",
+              "en": "shopping"
+            },
+            {
+              "ja": "{寒|さむ}い",
+              "en": "cold"
+            },
+            {
+              "ja": "{楽|たの}しみ",
+              "en": "something to look forward to"
+            },
+            {
+              "ja": "{飾|かざ}る",
+              "en": "to decorate"
+            }
+          ],
+          "tags": [
+            "seasonal",
+            "story",
+            "learner"
+          ],
+          "fromArchive": "517db0445061",
+          "id": "w2026-12-07-2"
+        },
+        {
+          "title": "Vol.508 余白の文化と余白のコミュニケーション (Japanese Radio for Listening practice)",
+          "url": "https://podcasters.spotify.com/pod/show/yuyunihongo/episodes/Vol-508--Japanese-Radio-for-Listening-practice-e3t38kk",
+          "type": "listen",
+          "source": "YUYUの日本語Podcast",
+          "minutes": 44,
+          "level": 2,
+          "why": "余白 — blank space, what's left unsaid — is a composer's subject as much as a cultural one. Worth hearing how a Japanese speaker talks about it before you talk about your own decisions at the show.",
+          "connection": "Ties to the exhibition and the talk you might give about how you make compositional decisions: space, silence, what you leave out.",
+          "listenFor": "Take just the first 10 minutes. Each time you hear 〜られる or 〜える at the end of a verb (分かる doesn't count), note whether it's 'can do'. Aim for three.",
+          "prep": [
+            {
+              "ja": "{余白|よはく}",
+              "en": "blank space, margin"
+            },
+            {
+              "ja": "{文化|ぶんか}",
+              "en": "culture"
+            },
+            {
+              "ja": "{空間|くうかん}",
+              "en": "space"
+            },
+            {
+              "ja": "{会話|かいわ}",
+              "en": "conversation"
+            },
+            {
+              "ja": "{言|い}い{方|かた}",
+              "en": "way of saying"
+            },
+            {
+              "ja": "{表|あらわ}す",
+              "en": "to express"
+            },
+            {
+              "ja": "{間|ま}",
+              "en": "pause, interval"
+            }
+          ],
+          "tags": [
+            "culture",
+            "music",
+            "silence",
+            "learner"
+          ],
+          "fromArchive": "a8cbbcea29cc",
+          "id": "w2026-12-07-3"
+        },
+        {
+          "title": "#651「寒さ対策とか、JLPTの話とか！」",
+          "url": "https://teppeinorikojapanese.com/2026/11/26/651%e3%80%8c%e5%af%92%e3%81%95%e5%af%be%e7%ad%96%e3%81%a8%e3%81%8b%e3%80%81jlpt%e3%81%ae%e8%a9%b1%e3%81%a8%e3%81%8b%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Japanese with Teppei and Noriko",
+          "minutes": 25,
+          "level": 2,
+          "why": "Two people chatting at natural speed about staying warm in winter — exactly the small talk of a January bar or an unheated minshuku.",
+          "connection": "Ties to the trip: you land in a Japanese winter, and Kyushu inns in January are colder inside than you'd expect.",
+          "listenFor": "Listen for the glue: count the そうそう, へえ and なるほど, and notice which one comes after a surprise versus after agreement. Try one of them back at the speaker, out loud.",
+          "prep": [
+            {
+              "ja": "{寒|さむ}さ",
+              "en": "the cold"
+            },
+            {
+              "ja": "{対策|たいさく}",
+              "en": "measures, ways to deal with"
+            },
+            {
+              "ja": "{冬|ふゆ}",
+              "en": "winter"
+            },
+            {
+              "ja": "{試験|しけん}",
+              "en": "exam"
+            },
+            {
+              "ja": "{暖|あたた}かい",
+              "en": "warm"
+            },
+            {
+              "ja": "{部屋|へや}",
+              "en": "room"
+            }
+          ],
+          "tags": [
+            "conversation",
+            "winter",
+            "natural-speed"
+          ],
+          "fromArchive": "0f08850bbeb2",
+          "id": "w2026-12-07-4"
+        },
+        {
+          "title": "12月のTV&FMクラシック音楽番組情報一覧",
+          "url": "https://ebravo.jp/archives/217783",
+          "type": "read",
+          "source": "NHK-FM 現代の音楽",
+          "minutes": 10,
+          "level": 4,
+          "why": "December's classical listings, including the 現代の音楽 Sunday slots. Find this month's composer guests, then try one episode on NHK らじる★らじる (it may be region-limited until you're in Japan).",
+          "listenFor": "Scan only the 現代の音楽 lines. For each, find the 作曲家 named and one verb; if you play an episode, listen for the host's opening: 〜をお送りします (we bring you…).",
+          "prep": [
+            {
+              "ja": "{現代|げんだい}の{音楽|おんがく}",
+              "en": "contemporary music (the program)"
+            },
+            {
+              "ja": "{作曲家|さっきょくか}",
+              "en": "composer"
+            },
+            {
+              "ja": "{番組|ばんぐみ}",
+              "en": "program, show"
+            },
+            {
+              "ja": "{初演|しょえん}",
+              "en": "premiere"
+            },
+            {
+              "ja": "{作品|さくひん}",
+              "en": "work, piece"
+            },
+            {
+              "ja": "{放送|ほうそう}",
+              "en": "broadcast"
+            }
+          ],
+          "tags": [
+            "music",
+            "composers",
+            "native",
+            "NHK"
+          ],
+          "id": "w2026-12-07-5"
+        }
+      ]
+    },
+    {
       "week": "2026-11-30",
       "note": "Going home before going: a short story about liking a city, a bath, a flight to Japan, and how Japanese conversation works.",
       "picks": [

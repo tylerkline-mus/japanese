@@ -740,6 +740,99 @@
         ]
       ],
       "why": "The exhibition starts by itself as an event, so the intransitive 始まります. 始めます needs a person starting something: 展示を始めます. A date takes に."
+    },
+    {
+      "id": "it32",
+      "type": "choice",
+      "scene": "Telling a friend what's in the exhibition.",
+      "prompt": "{展示|てんじ}では、{写真|しゃしん}と{一緒|いっしょ}に{楽譜|がくふ}も＿＿。",
+      "en": "At the exhibition I'm showing the manuscripts along with the photos.",
+      "options": [
+        {
+          "text": "{見|み}せます",
+          "verdict": "right",
+          "why": "見せる = to make someone see = to show. You're doing it to the audience, so it's the transitive one. (It's on your leech list — this is the pair: 見る you do with your eyes; 見せる you do for someone else's eyes.)"
+        },
+        {
+          "text": "{見|み}ます",
+          "verdict": "different",
+          "why": "Grammatical: \"I'll look at the manuscripts too.\" That's you looking, not you showing them."
+        },
+        {
+          "text": "{見|み}えます",
+          "verdict": "different",
+          "why": "Grammatical-ish: \"the manuscripts can be seen too\" — they're visible. It describes what's there, not what you're doing."
+        }
+      ]
+    },
+    {
+      "id": "it33",
+      "type": "choice",
+      "scene": "A friend asks if the new piece has a title yet.",
+      "prompt": "{曲|きょく}の{名前|なまえ}が、やっと＿＿。",
+      "en": "The piece finally has a title.",
+      "options": [
+        {
+          "text": "{決|き}まりました",
+          "verdict": "right",
+          "why": "決まる = to get decided, to be settled. With が, the title is what became settled — no person in the sentence. Japanese often reports decisions this way; it sounds natural and a little modest. (決まる is a new word; you know 決 from WaniKani.)"
+        },
+        {
+          "text": "{決|き}めました",
+          "verdict": "wrong",
+          "why": "決める = to decide something, so it needs を: 名前を決めました (\"I decided on the title\"). With が, the title becomes the one doing the deciding."
+        },
+        {
+          "text": "{決|き}まっています",
+          "verdict": "different",
+          "why": "Grammatical: \"the title is (already) decided\" — a lasting state. Fine on its own, but やっと (finally) points at the moment it happened, so the past fits better."
+        }
+      ]
+    },
+    {
+      "id": "it34",
+      "type": "choice",
+      "scene": "Explaining the percussion piece.",
+      "prompt": "この{曲|きょく}では、{石|いし}と{紙|かみ}で{音|おと}を＿＿。",
+      "en": "In this piece I make sounds with stones and paper.",
+      "options": [
+        {
+          "text": "{出|だ}します",
+          "verdict": "right",
+          "why": "出す = to put out, to produce. 音を出す is the everyday way to say \"make a sound\": you do it, and the sound is the object (を)."
+        },
+        {
+          "text": "{出|で}ます",
+          "verdict": "wrong",
+          "why": "出る is intransitive: the sound comes out by itself (音が出ます). It can't take を."
+        },
+        {
+          "text": "{出|で}かけます",
+          "verdict": "wrong",
+          "why": "出かける (another leech) means to go out somewhere. It's about you leaving, not about sound."
+        }
+      ]
+    },
+    {
+      "id": "it35",
+      "type": "build",
+      "scene": "A guest is curious about the music on the wall.",
+      "en": "Shall I show you the score?",
+      "tiles": [
+        "{楽譜|がくふ}",
+        "を",
+        "が",
+        "{見|み}せましょうか",
+        "{見|み}ましょうか"
+      ],
+      "answers": [
+        [
+          "{楽譜|がくふ}",
+          "を",
+          "{見|み}せましょうか"
+        ]
+      ],
+      "why": "You're offering to let *them* see it, so 見せる (show). 見ましょうか would be \"Shall we look at the score?\" — a different offer. 〜ましょうか = \"Shall I…?\""
     }
   ]
 }

@@ -115,6 +115,17 @@
         "en": "We'll start the concert."
       },
       "why": "が + 始まる: it begins, and you're just reporting that. を + 始める: someone begins it. Backstage, the organizer says 始めます. In the audience, you say 始まります."
+    },
+    {
+      "a": {
+        "ja": "{曲|きょく}の{名前|なまえ}が{決|き}まりました。",
+        "en": "The piece's title has been settled."
+      },
+      "b": {
+        "ja": "{曲|きょく}の{名前|なまえ}を{決|き}めました。",
+        "en": "I decided on the piece's title."
+      },
+      "why": "Same fact, two angles. **決める (を) puts you in the sentence as the one who chose.** **決まる (が) just reports that it got settled**, with nobody in the frame. Japanese leans toward 決まる for news and announcements (コンサートの日が決まりました), because it sounds less like \"look what I did.\" When someone asks how you choose your notes, though, you're the one choosing: どうやって音を決めますか → 〜で決めます."
     }
   ],
   "exercises": [

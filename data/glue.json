@@ -1193,6 +1193,63 @@
       ],
       "listen": "Every time someone compliments your Japanese. You'll hear it from them too, when you thank them.",
       "note": "まだまだです (still a long way to go) is the classic follow-up. Saying ありがとうございます to a compliment is fine too, but いえいえ sounds more Japanese."
+    },
+    {
+      "id": "sorosoro",
+      "ja": "そろそろ",
+      "family": "soft",
+      "does": "Signals that it's nearly time to move on — to leave, to start, to wrap up — without saying it bluntly. Everyone hears the hint.",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«そろそろ»{帰|かえ}ります。{今日|きょう}はありがとうございました。",
+          "en": "I should be heading home. Thank you for today."
+        },
+        {
+          "ja": "«そろそろ»{始|はじ}めましょうか。",
+          "en": "Shall we get started?"
+        }
+      ],
+      "listen": "At the end of a dinner or a bar visit (そろそろ…), and at rehearsals when someone wants to begin. Often the sentence just trails off after it.",
+      "note": "そろそろ alone, with a glance at the door, is a complete sentence. It's the polite way out of a long conversation."
+    },
+    {
+      "id": "masaka",
+      "ja": "まさか",
+      "family": "react",
+      "does": "Disbelief: \"no way\" / \"you're kidding.\" Something you didn't think could happen just did, or might.",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«まさか»、{同|おな}じ{電車|でんしゃ}ですか！",
+          "en": "No way, you're on the same train?"
+        },
+        {
+          "ja": "「{私|わたし}もケンタッキー{出身|しゅっしん}です。」「«まさか»！」",
+          "en": "\"I'm from Kentucky too.\" \"You're kidding!\""
+        }
+      ],
+      "listen": "Dramas and anime use it constantly at plot twists (まさか…!). In real talk it's lighter: a happy surprise.",
+      "note": "本当？ asks if it's true; まさか says you'd have bet it wasn't."
+    },
+    {
+      "id": "tonikaku",
+      "ja": "とにかく",
+      "family": "link",
+      "does": "Cuts through the details to the point that matters: \"anyway\" / \"in any case\" / \"the main thing is.\"",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "{道|みち}は{分|わ}かりません。«とにかく»、{駅|えき}に{行|い}きましょう。",
+          "en": "I don't know the way. Anyway, let's get to the station."
+        },
+        {
+          "ja": "«とにかく»、おいしかったです！",
+          "en": "Anyway — it was delicious!"
+        }
+      ],
+      "listen": "When someone gives up explaining and jumps to the conclusion, or after a long story: とにかく、すごかったです.",
+      "note": "ところで changes the subject; とにかく stays on it and skips to the bottom line. A good word when your Japanese runs out mid-story."
     }
   ]
 }

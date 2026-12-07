@@ -1,0 +1,67 @@
+{
+  "id": "exhibition",
+  "title": "{展示|てんじ}で",
+  "titleEn": "At your exhibition",
+  "situation": "Your two-day show at the studio: photographs and music manuscripts on the walls. Guests walk around, ask what they're looking at, where a photo was taken, and whether they can buy one.",
+  "when": "2027-01-10",
+  "register": [
+    "Polite です/ます all the way. Guests will often be more formal with you (ご覧ください, 〜ですか) than you need to be with them.",
+    "You don't need long answers. One short sentence and a question back (〜はお好きですか) keeps people talking at the wall.",
+    "When someone praises the work, a simple ありがとうございます is right. You don't have to argue it down the way you do with 日本語、上手ですね.",
+    "The spoken intro for the opening lives in the About me scene (onstage tier). This scene is for the hours after it."
+  ],
+  "tiers": {
+    "survival": {
+      "requires": [],
+      "dialogue": [
+        { "who": "me", "ja": "いらっしゃいませ。どうぞ、ゆっくり{見|み}てください。", "en": "Welcome. Please take your time and look around.", "note": "いらっしゃいませ is what shops say; at your own show it's warm and fine." },
+        { "who": "them", "ja": "これは{全部|ぜんぶ}、{写真|しゃしん}ですか。", "en": "Are these all photographs?" },
+        { "who": "me", "ja": "はい、フィルムの{写真|しゃしん}です。こちらは{楽譜|がくふ}です。", "en": "Yes, film photographs. These over here are music manuscripts." },
+        { "who": "them", "ja": "どこの{写真|しゃしん}ですか。", "en": "Where are the photos from?" },
+        { "who": "me", "ja": "{糸島|いとしま}です。{海|うみ}と{山|やま}と{町|まち}です。", "en": "Itoshima. The sea, the mountains and the town." },
+        { "who": "them", "ja": "きれいですね。", "en": "They're beautiful." },
+        { "who": "me", "ja": "ありがとうございます。うれしいです。", "en": "Thank you. That makes me happy." }
+      ],
+      "phrases": [
+        { "ja": "{写真|しゃしん}を{撮|と}ってもいいですよ。", "en": "You're welcome to take photos.", "note": "Say this before people ask; many won't." },
+        { "ja": "{展示|てんじ}は{六時|ろくじ}までです。", "en": "The exhibition is open until six." },
+        { "ja": "{日本語|にほんご}が{分|わ}からない{時|とき}は、{英語|えいご}でも{大丈夫|だいじょうぶ}です。", "en": "If my Japanese doesn't get through, English is fine too." },
+        { "ja": "{来|き}てくださって、ありがとうございます。", "en": "Thank you for coming." }
+      ]
+    },
+    "natural": {
+      "requires": ["02-ni-de", "03-te-iru", "04-in-transitive", "05-potential"],
+      "dialogue": [
+        { "who": "them", "ja": "この{写真|しゃしん}は、どこで{撮|と}ったんですか。", "en": "Where did you take this one?" },
+        { "who": "me", "ja": "えっと、{近|ちか}くの{港|みなと}で{撮|と}りました。{夜明|よあ}けです。", "en": "Um, I took it at the harbor nearby. At dawn.", "note": "Taking a photo is an action, so the harbor is a stage: で (Lesson 2). 夜明け is one of your WaniKani words." },
+        { "who": "them", "ja": "あ、{猫|ねこ}がいますね。", "en": "Oh, there's a cat in it." },
+        { "who": "me", "ja": "はい、{毎朝|まいあさ}そこで{寝|ね}ています。", "en": "Yes, it sleeps there every morning.", "note": "〜ている for a habit that's going on these days (Lesson 3)." },
+        { "who": "them", "ja": "この{楽譜|がくふ}は、{手|て}で{書|か}いたんですか。", "en": "Did you write these manuscripts by hand?" },
+        { "who": "me", "ja": "はい、{全部|ぜんぶ}{手|て}で{書|か}きました。この{曲|きょく}は、まだ{書|か}いています。", "en": "Yes, all by hand. This piece I'm still writing.", "note": "手で: で for the means (Lesson 2). まだ書いています: still in the middle of it (Lesson 3)." },
+        { "who": "them", "ja": "どんな{曲|きょく}ですか。", "en": "What kind of piece is it?" },
+        { "who": "me", "ja": "パーカッションのソロです。{石|いし}や{紙|かみ}で{音|おと}を{出|だ}します。", "en": "It's for solo percussion. You make the sounds with stones and paper.", "note": "音を出す: you produce the sound, so the transitive 出す with を (Lesson 4)." },
+        { "who": "them", "ja": "へえ、{面白|おもしろ}いですね。", "en": "Huh, interesting." },
+        { "who": "me", "ja": "{楽譜|がくふ}、{見|み}せましょうか。", "en": "Shall I show you the score?", "note": "見せる: you let them see (Lesson 4). One of your leeches, in the place you'll actually use it." },
+        { "who": "them", "ja": "ぜひ、お{願|ねが}いします。", "en": "Yes, I'd love that.", "note": "ぜひ: \"by all means\" — eager yes." },
+        { "who": "them", "ja": "この{写真|しゃしん}、{買|か}えますか。", "en": "Can I buy this photo?" },
+        { "who": "me", "ja": "すみません、{今日|きょう}は{買|か}えません。でも、{後|あと}で{送|おく}れますよ。", "en": "Sorry, they're not for sale today. But I can send you one later.", "note": "買える / 送れる: potentials (Lesson 5). 送る is a recent WaniKani word." },
+        { "who": "them", "ja": "じゃあ、お{願|ねが}いします。", "en": "Then yes, please." }
+      ],
+      "phrases": [
+        { "ja": "{展示|てんじ}は{明日|あした}も{開|あ}いています。", "en": "The exhibition is open tomorrow too.", "note": "開く is intransitive, and 〜ている makes it the state: it's open (Lessons 3 and 4)." },
+        { "ja": "この{写真|しゃしん}は、{音|おと}を{録音|ろくおん}した{場所|ばしょ}です。", "en": "This photo is of a place where I made a recording.", "note": "Ahead of your grammar (録音した modifies 場所), but worth having ready: it links the photos to the music." },
+        { "ja": "{曲|きょく}の{名前|なまえ}は、まだ{決|き}まっていません。", "en": "The piece doesn't have a title yet.", "note": "決まる: it gets settled, no person in the sentence (Lesson 4)." },
+        { "ja": "{部屋|へや}が{暗|くら}くて、すみません。{写真|しゃしん}、よく{見|み}えますか。", "en": "Sorry the room's dark. Can you see the photos all right?", "note": "見える: things are visible, not something you do on purpose." }
+      ]
+    }
+  },
+  "vocab": [
+    { "id": "tenji", "ja": "{展示|てんじ}", "en": "exhibition, display", "note": "展覧会 is a bigger, more formal word. For your show, 展示 is right." },
+    { "id": "gakufu", "ja": "{楽譜|がくふ}", "en": "score, sheet music", "note": "Manuscript paper itself is {五線紙|ごせんし}." },
+    { "id": "shashin", "ja": "{写真|しゃしん}", "en": "photograph" },
+    { "id": "toru", "ja": "{撮|と}る", "en": "to take (a photo)", "note": "A different kanji from 取る (to take, grab). Same sound." },
+    { "id": "minato", "ja": "{港|みなと}", "en": "harbor, port" },
+    { "id": "kimaru", "ja": "{決|き}まる", "en": "to be decided, settled", "note": "The intransitive partner of 決める (to decide)." },
+    { "id": "ureshii", "ja": "うれしい", "en": "happy, glad", "note": "Your own feeling right now. For other people's feelings Japanese adds そう: うれしそう." }
+  ]
+}

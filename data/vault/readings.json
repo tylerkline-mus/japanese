@@ -1,6 +1,399 @@
 {
   "weeks": [
     {
+      "week": "2026-12-07",
+      "readings": [
+        {
+          "id": "r028-aso-note",
+          "title": "{阿蘇|あそ}に{行|い}ってください",
+          "titleEn": "Go to Aso",
+          "kind": "Note from a friend",
+          "tiers": [
+            "burned"
+          ],
+          "paragraphs": [
+            {
+              "ja": "タイラーさん、こんにちは。{九州|きゅうしゅう}の{旅行|りょこう}、{楽|たの}しみですね。{友人|ゆうじん}から{一|ひと}つだけ。{先|ま}ず、{阿蘇|あそ}に{行|い}ってください。",
+              "en": "Hi Tyler. Your trip around Kyushu sounds great. Just one thing from a friend: first of all, go to Aso."
+            },
+            {
+              "ja": "{阿蘇|あそ}は{大|おお}きい{火山|かざん}です。でも、{山|やま}の{中|なか}は{平|たい}らです。{町|まち}も{田|た}んぼもあります。",
+              "en": "Aso is a huge volcano. But inside the mountain, it's flat. There are towns and rice fields."
+            },
+            {
+              "ja": "{大空|おおぞら}の{下|した}に、{草地|くさち}がどこまでも{広|ひろ}がります。{馬|うま}もいますよ。こんな{土地|とち}は、{日本|にほん}でもあまりありません。",
+              "en": "Under the wide sky, grassland spreads out as far as you can see. There are horses, too. There aren't many places like it even in Japan."
+            },
+            {
+              "ja": "{熊本|くまもと}から{電車|でんしゃ}で{一時間半|いちじかんはん}ぐらいです。{窓|まど}から、{谷|たに}と{川|かわ}がよく{見|み}えます。",
+              "en": "It's about an hour and a half by train from Kumamoto. From the window you get a good view of valleys and rivers."
+            },
+            {
+              "ja": "{夜|よる}は{月光|げっこう}がきれいです。でも、{冬|ふゆ}の{夜|よる}はとても{寒|さむ}いです。{気|き}を{付|つ}けてくださいね。",
+              "en": "The moonlight is beautiful at night. But winter nights are very cold. Take care, OK?"
+            },
+            {
+              "ja": "{阿蘇|あそ}の{後|あと}は、{東|ひがし}の{方向|ほうこう}の{臼杵|うすき}もいいですよ。じゃあ、いい{旅行|りょこう}を！やっぱり{九州|きゅうしゅう}が{一番|いちばん}です。",
+              "en": "After Aso, Usuki, off to the east, is good too. Well then, have a good trip! Kyushu really is the best."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{阿蘇|あそ}は{何|なん}ですか。",
+              "en": "What is Aso?",
+              "options": [
+                {
+                  "text": "{大|おお}きい{火山|かざん}",
+                  "verdict": "right",
+                  "why": "「{阿蘇|あそ}は{大|おお}きい{火山|かざん}です」, the second paragraph."
+                },
+                {
+                  "text": "{小|ちい}さい{町|まち}",
+                  "verdict": "different",
+                  "why": "There are towns *inside* Aso, but Aso itself is the volcano."
+                },
+                {
+                  "text": "{大|おお}きい{川|かわ}",
+                  "verdict": "wrong",
+                  "why": "Rivers are what you see from the train window."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{熊本|くまもと}から{阿蘇|あそ}まで、{電車|でんしゃ}でどのぐらいですか。",
+              "en": "How long is it from Kumamoto to Aso by train?",
+              "options": [
+                {
+                  "text": "{一時間半|いちじかんはん}ぐらい",
+                  "verdict": "right",
+                  "why": "「{一時間半|いちじかんはん}ぐらいです」. 半 = half."
+                },
+                {
+                  "text": "{三十分|さんじゅっぷん}ぐらい",
+                  "verdict": "wrong",
+                  "why": "Not in the note. 一時間半 is an hour and a half."
+                },
+                {
+                  "text": "{一日|いちにち}",
+                  "verdict": "wrong",
+                  "why": "Not in the note. It's a short ride."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{冬|ふゆ}の{夜|よる}は、どうですか。",
+              "en": "What are winter nights like?",
+              "options": [
+                {
+                  "text": "とても{寒|さむ}い",
+                  "verdict": "right",
+                  "why": "「{冬|ふゆ}の{夜|よる}はとても{寒|さむ}いです」 — hence 気を付けてくださいね."
+                },
+                {
+                  "text": "{月光|げっこう}がきれい",
+                  "verdict": "different",
+                  "why": "True of nights at Aso, but the question is about what winter nights are like, and the note warns you: cold."
+                },
+                {
+                  "text": "{暑|あつ}い",
+                  "verdict": "wrong",
+                  "why": "The opposite of what the note says."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "「{先|ま}ず」は、ここでどういう{意味|いみ}ですか。",
+              "en": "What does 先ず mean here?",
+              "options": [
+                {
+                  "text": "first of all",
+                  "verdict": "right",
+                  "why": "先ず (まず) puts something first in a list or a plan: \"first, go to Aso.\""
+                },
+                {
+                  "text": "before (something)",
+                  "verdict": "different",
+                  "why": "That's 前に or 先に. 先ず is about order of priority, not time before an event."
+                },
+                {
+                  "text": "finally",
+                  "verdict": "wrong",
+                  "why": "The opposite: that's 最後に or やっと."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r029-first-guests",
+          "title": "{最初|さいしょ}のお{客|きゃく}さん",
+          "titleEn": "The first guests",
+          "kind": "Short dialogue",
+          "tiers": [
+            "enlightened"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{朝|あさ}{十時|じゅうじ}、スタジオで{展示|てんじ}が{始|はじ}まりました。{入場|にゅうじょう}はただです。{入|い}り{口|ぐち}で{人数|にんずう}を{数|かぞ}えます。",
+              "en": "At ten in the morning the exhibition opened at the studio. Entry is free. At the entrance, I count how many people come in."
+            },
+            {
+              "ja": "「おはようございます。{何人|なんにん}ですか。」「えっと、{二人|ふたり}です。」「ありがとうございます。どうぞ。」",
+              "en": "\"Good morning. How many of you?\" \"Um, two.\" \"Thank you. Come on in.\""
+            },
+            {
+              "ja": "「この{写真|しゃしん}、{雲|くも}がきれいですね。{朝日|あさひ}ですか。」「はい、{海|うみ}の{朝日|あさひ}です。{近|ちか}くの{通|とお}りから{撮|と}りました。」",
+              "en": "\"The clouds in this photo are beautiful. Is it the morning sun?\" \"Yes, sunrise over the sea. I took it from a street nearby.\""
+            },
+            {
+              "ja": "「{私|わたし}の{家|いえ}もこの{近|ちか}くです。{毎朝|まいあさ}、この{海|うみ}を{見|み}ます。」「そうなんですね！」",
+              "en": "\"My house is near here too. I see this sea every morning.\" \"Oh, really!\""
+            },
+            {
+              "ja": "「この{写真|しゃしん}は{売|う}り{物|もの}ですか。」「すみません、{売|う}り{物|もの}じゃありません。でも、{後|あと}で{送|おく}ります。{住所|じゅうしょ}を{教|おし}えてください。」",
+              "en": "\"Is this photo for sale?\" \"Sorry, it's not for sale. But I'll send you one later. Please tell me your address.\""
+            },
+            {
+              "ja": "「じゃあ、ここに{名前|なまえ}と{住所|じゅうしょ}と{電話|でんわ}{番号|ばんごう}を{書|か}きます。」「ありがとうございます。{安心|あんしん}してください。{必|かなら}ず{送|おく}ります。」",
+              "en": "\"Then I'll write my name, address and phone number here.\" \"Thank you. Don't worry, I'll definitely send it.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{展示|てんじ}は{何時|なんじ}に{始|はじ}まりましたか。",
+              "en": "What time did the exhibition open?",
+              "options": [
+                {
+                  "text": "{十時|じゅうじ}",
+                  "verdict": "right",
+                  "why": "「{朝|あさ}{十時|じゅうじ}、スタジオで{展示|てんじ}が{始|はじ}まりました」."
+                },
+                {
+                  "text": "{朝日|あさひ}の{時間|じかん}",
+                  "verdict": "different",
+                  "why": "Sunrise is when the photo was taken, not when the show opened."
+                },
+                {
+                  "text": "{二時|にじ}",
+                  "verdict": "wrong",
+                  "why": "Not in the dialogue."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{雲|くも}の{写真|しゃしん}は、どこから{撮|と}りましたか。",
+              "en": "Where was the photo with the clouds taken from?",
+              "options": [
+                {
+                  "text": "{近|ちか}くの{通|とお}り",
+                  "verdict": "right",
+                  "why": "「{近|ちか}くの{通|とお}りから{撮|と}りました」. から = from."
+                },
+                {
+                  "text": "{海|うみ}",
+                  "verdict": "different",
+                  "why": "The sea is what's in the photo, not where the camera was."
+                },
+                {
+                  "text": "お{客|きゃく}さんの{家|いえ}",
+                  "verdict": "wrong",
+                  "why": "The guest lives nearby, but the photo wasn't taken from their house."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "お{客|きゃく}さんは、{写真|しゃしん}をどうやってもらいますか。",
+              "en": "How will the guest get the photo?",
+              "options": [
+                {
+                  "text": "{後|あと}で{送|おく}ってもらいます",
+                  "verdict": "right",
+                  "why": "「{後|あと}で{送|おく}ります。{住所|じゅうしょ}を{教|おし}えてください」 — it'll be sent later."
+                },
+                {
+                  "text": "{今日|きょう}{買|か}います",
+                  "verdict": "wrong",
+                  "why": "It's not for sale: {売|う}り{物|もの}じゃありません."
+                },
+                {
+                  "text": "{自分|じぶん}で{撮|と}ります",
+                  "verdict": "wrong",
+                  "why": "Nobody suggests that."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "「そうなんですね」は、ここで{何|なに}をしていますか。",
+              "en": "What is そうなんですね doing here?",
+              "options": [
+                {
+                  "text": "Showing interest in what the guest just said",
+                  "verdict": "right",
+                  "why": "It's a listening sound (あいづち): \"oh, is that so!\" It keeps the conversation going without adding information."
+                },
+                {
+                  "text": "Disagreeing politely",
+                  "verdict": "wrong",
+                  "why": "Nothing is being disagreed with. For a soft disagreement you'd hear うーん or そうですか…"
+                },
+                {
+                  "text": "Asking the guest to repeat",
+                  "verdict": "wrong",
+                  "why": "That would be もう一度お願いします."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r030-old-inn",
+          "title": "{古|ふる}い{民宿|みんしゅく}",
+          "titleEn": "The old inn",
+          "kind": "Travel story",
+          "tiers": [
+            "master",
+            "guru"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{先日|せんじつ}、{海|うみ}の{近|ちか}くの{小|ちい}さい{町|まち}で、{古|ふる}い{民宿|みんしゅく}に{行|い}きました。{平日|へいじつ}でした。お{客|きゃく}さんは{私|わたし}だけでした。",
+              "en": "The other day I went to an old family-run inn in a small town by the sea. It was a weekday. I was the only guest."
+            },
+            {
+              "ja": "{部屋|へや}は{和室|わしつ}でした。{家具|かぐ}は{小|ちい}さいテーブルだけでした。{窓|まど}の{外|そと}は、すぐ{海|うみ}でした。",
+              "en": "The room was Japanese-style. The only furniture was a small table. Right outside the window was the sea."
+            },
+            {
+              "ja": "{夕方|ゆうがた}の{食事|しょくじ}は{和食|わしょく}でした。この{辺|あた}りの{名物|めいぶつ}は{海魚|うみざかな}です。{全部|ぜんぶ}おいしかったです。",
+              "en": "Dinner was Japanese food. The local specialty around here is sea fish. All of it was delicious."
+            },
+            {
+              "ja": "{民宿|みんしゅく}のおばあさんの{話|はなし}は{方言|ほうげん}でした。{早口|はやくち}でした。{実|じつ}は、{半分|はんぶん}ぐらい{分|わ}かりませんでした。",
+              "en": "The old woman who ran the inn spoke in dialect. And fast. To be honest, I understood about half."
+            },
+            {
+              "ja": "でも、{最後|さいご}におばあさんは{小声|こごえ}で{言|い}いました。「{明日|あした}の{夜明|よあ}け、{必|かなら}ず{見|み}てね。」なるほど、と{思|おも}いました。",
+              "en": "But at the end she said quietly: \"Tomorrow at dawn, make sure you look.\" I thought, ah, I see."
+            },
+            {
+              "ja": "{次|つぎ}の{朝|あさ}、{早|はや}く{起|お}きました。{空|そら}にはまだ{星|ほし}がありました。{鳥|とり}の{声|こえ}と{船|ふね}の{音|おと}を{録音|ろくおん}しました。やっぱり、{来|き}てよかったです。",
+              "en": "The next morning I got up early. There were still stars in the sky. I recorded the birds and the boats. I'm really glad I came."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{部屋|へや}はどんな{部屋|へや}でしたか。",
+              "en": "What kind of room was it?",
+              "options": [
+                {
+                  "text": "{和室|わしつ}",
+                  "verdict": "right",
+                  "why": "「{部屋|へや}は{和室|わしつ}でした」. 和室 = Japanese-style room (tatami)."
+                },
+                {
+                  "text": "{家具|かぐ}が{多|おお}い{部屋|へや}",
+                  "verdict": "wrong",
+                  "why": "The opposite: the only furniture was a small table."
+                },
+                {
+                  "text": "{山|やま}が{見|み}える{部屋|へや}",
+                  "verdict": "wrong",
+                  "why": "Outside the window was the sea, not mountains."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{話|はなし}が{半分|はんぶん}ぐらい{分|わ}かりませんでした。どうしてですか。",
+              "en": "Why did they understand only about half?",
+              "options": [
+                {
+                  "text": "{方言|ほうげん}で、{早口|はやくち}だったから",
+                  "verdict": "right",
+                  "why": "Dialect, and fast: the fourth paragraph says both."
+                },
+                {
+                  "text": "{小声|こごえ}だったから",
+                  "verdict": "different",
+                  "why": "She spoke quietly once, at the end, and that line was understood. It's not why half was lost."
+                },
+                {
+                  "text": "{英語|えいご}だったから",
+                  "verdict": "wrong",
+                  "why": "Nobody spoke English."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{次|つぎ}の{朝|あさ}、{何|なに}を{録音|ろくおん}しましたか。",
+              "en": "What did they record the next morning?",
+              "options": [
+                {
+                  "text": "{鳥|とり}の{声|こえ}と{船|ふね}の{音|おと}",
+                  "verdict": "right",
+                  "why": "「{鳥|とり}の{声|こえ}と{船|ふね}の{音|おと}を{録音|ろくおん}しました」."
+                },
+                {
+                  "text": "おばあさんの{話|はなし}",
+                  "verdict": "wrong",
+                  "why": "That was the evening before, and it wasn't recorded."
+                },
+                {
+                  "text": "{星|ほし}",
+                  "verdict": "different",
+                  "why": "The stars were still out, but you can see stars, not record them."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "「なるほど」は、ここでどんな{気持|きも}ちですか。",
+              "en": "What feeling is なるほど showing here?",
+              "options": [
+                {
+                  "text": "Something just made sense",
+                  "verdict": "right",
+                  "why": "なるほど = \"ah, I see\": the moment a reason clicks. Here: so *that's* why this inn is special — the dawn."
+                },
+                {
+                  "text": "Surprise that something is wrong",
+                  "verdict": "wrong",
+                  "why": "That's あれ？"
+                },
+                {
+                  "text": "Polite agreement with no real interest",
+                  "verdict": "different",
+                  "why": "なるほど can be used as a filler nod, but here the narrator is reacting to the advice, and the next morning proves it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-11-30",
       "readings": [
         {
