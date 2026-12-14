@@ -1250,6 +1250,63 @@
       ],
       "listen": "When someone gives up explaining and jumps to the conclusion, or after a long story: とにかく、すごかったです.",
       "note": "ところで changes the subject; とにかく stays on it and skips to the bottom line. A good word when your Japanese runs out mid-story."
+    },
+    {
+      "id": "a-souda",
+      "ja": "あ、そうだ",
+      "family": "link",
+      "does": "Flags a thought that just came to you, so the next line changes course: \"oh, that reminds me\" / \"oh, right.\"",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«あ、そうだ»。これ、お{土産|みやげ}です。",
+          "en": "Oh, right. This is a little gift for you."
+        },
+        {
+          "ja": "«あ、そうだ»、{明日|あした}は{何時|なんじ}に{出|で}ますか。",
+          "en": "Oh, that reminds me, what time are we leaving tomorrow?"
+        }
+      ],
+      "listen": "Mid-conversation, right before someone remembers an errand or a gift, often with a small lift in the voice.",
+      "note": "ところで changes the subject on purpose; あ、そうだ sounds like it just occurred to you. People use it even when they planned the gift, to make it feel casual."
+    },
+    {
+      "id": "iidesune",
+      "ja": "いいですね",
+      "family": "react",
+      "does": "Says yes to a suggestion with some warmth: \"sounds good,\" \"that'd be nice.\"",
+      "register": "polite",
+      "examples": [
+        {
+          "ja": "「{一緒|いっしょ}に{飲|の}みませんか。」「«いいですね»！」",
+          "en": "\"Want to get a drink together?\" \"Sounds great!\""
+        },
+        {
+          "ja": "「{明日|あした}、{海|うみ}に{行|い}きましょう。」「«いいですね»。{行|い}きましょう。」",
+          "en": "\"Let's go to the sea tomorrow.\" \"Sounds good. Let's.\""
+        }
+      ],
+      "listen": "Whenever plans are being made. It's the most common way to accept an invitation. Casual version: いいね.",
+      "note": "Careful: いいです on its own, without ね (often with a small wave of the hand), usually means \"no thanks, I'm fine.\" The ね is what turns it into a yes."
+    },
+    {
+      "id": "un",
+      "ja": "うん",
+      "family": "listen",
+      "does": "Casual \"yeah\" / \"mm-hm\": agreeing, or just showing you're following.",
+      "register": "casual",
+      "examples": [
+        {
+          "ja": "「{寒|さむ}いね。」「«うん»、{寒|さむ}い。」",
+          "en": "\"Cold, huh.\" \"Yeah, cold.\""
+        },
+        {
+          "ja": "「{明日|あした}、{来|く}る？」「«うん»、{行|い}く。」",
+          "en": "\"Coming tomorrow?\" \"Yeah, I'll be there.\""
+        }
+      ],
+      "listen": "Between friends and family all the time, often as a soft うんうん while someone else is talking.",
+      "note": "With people you've just met, use はい or ええ. Its opposite is ううん: two beats with a dip in the middle means \"no.\""
     }
   ]
 }

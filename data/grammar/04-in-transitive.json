@@ -833,6 +833,100 @@
         ]
       ],
       "why": "You're offering to let *them* see it, so 見せる (show). 見ましょうか would be \"Shall we look at the score?\" — a different offer. 〜ましょうか = \"Shall I…?\""
+    },
+    {
+      "id": "it36",
+      "type": "choice",
+      "scene": "Hunting for the station stamp.",
+      "prompt": "あ、スタンプが、やっと＿＿！",
+      "en": "Oh, I finally found the stamp!",
+      "options": [
+        {
+          "text": "{見付|みつ}かりました",
+          "verdict": "right",
+          "why": "見付かる = to be found, to turn up. With が, the stamp is what turned up: the intransitive half of the pair. 見付かる is new; you know 見付ける from WaniKani."
+        },
+        {
+          "text": "{見付|みつ}けました",
+          "verdict": "wrong",
+          "why": "見付ける = to find something, so it takes を: スタンプを見付けました. That's natural too, just not with が."
+        },
+        {
+          "text": "{見|み}えました",
+          "verdict": "different",
+          "why": "\"I could see the stamp\": it came into view. Grammatical, but it's about sight, not about the search ending."
+        }
+      ]
+    },
+    {
+      "id": "it37",
+      "type": "choice",
+      "scene": "Giving directions to a taxi driver.",
+      "prompt": "{次|つぎ}の{角|かど}を{右|みぎ}に＿＿ください。",
+      "en": "Please turn right at the next corner.",
+      "options": [
+        {
+          "text": "{曲|ま}がって",
+          "verdict": "right",
+          "why": "曲がる = to turn, to bend (by itself). The car turns; nothing gets bent. The corner takes を because it's a path you go around, like 道を歩く."
+        },
+        {
+          "text": "{曲|ま}げて",
+          "verdict": "wrong",
+          "why": "曲げる = to bend *something*: 手を曲げる (bend your arm). It needs an object to bend, and nobody is bending the corner."
+        },
+        {
+          "text": "{回|まわ}して",
+          "verdict": "wrong",
+          "why": "回す = to turn something round (a dial, a record). Another object verb, and the wrong kind of turn."
+        }
+      ]
+    },
+    {
+      "id": "it38",
+      "type": "choice",
+      "scene": "Asking a shopkeeper about New Year hours.",
+      "prompt": "すみません、お{正月|しょうがつ}は{何日|なんにち}から{店|みせ}が＿＿か。",
+      "en": "Excuse me, from what day does the shop open over New Year?",
+      "options": [
+        {
+          "text": "{開|あ}きます",
+          "verdict": "right",
+          "why": "開く = to open (by itself). The shop is the subject with が, so you want the intransitive half."
+        },
+        {
+          "text": "{開|あ}けます",
+          "verdict": "wrong",
+          "why": "開ける = to open something, so it needs を: 店を開けますか (\"do you open the shop?\"). That works if you're asking the owner, but not with が."
+        },
+        {
+          "text": "{開|あ}いています",
+          "verdict": "different",
+          "why": "\"Is the shop open?\" is the state right now. 何日から asks about the day it opens, so the plain form fits better."
+        }
+      ]
+    },
+    {
+      "id": "it39",
+      "type": "build",
+      "scene": "Asking a station attendant.",
+      "en": "Excuse me, I can't find the stamp.",
+      "tiles": [
+        "すみません、",
+        "スタンプ",
+        "が",
+        "を",
+        "{見付|みつ}かりません"
+      ],
+      "answers": [
+        [
+          "すみません、",
+          "スタンプ",
+          "が",
+          "{見付|みつ}かりません"
+        ]
+      ],
+      "why": "見付かる is intransitive, so the stamp takes が: \"the stamp isn't turning up.\" It's the everyday way to say you can't find something, and it doesn't put the blame on you."
     }
   ]
 }

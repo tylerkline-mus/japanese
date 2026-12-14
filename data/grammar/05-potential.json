@@ -779,6 +779,100 @@
         ]
       ],
       "why": "見る is a ru-verb, so its potential is 見られる (in casual speech you'll hear 見れる). まで = until. 見せます would be \"I'll show the photos until six\" — also possible, but the English says what guests can do."
+    },
+    {
+      "id": "pt33",
+      "type": "choice",
+      "scene": "Checking in at a small inn.",
+      "prompt": "お{風呂|ふろ}は{何時|なんじ}から＿＿か。",
+      "en": "From what time can I use the bath?",
+      "options": [
+        {
+          "text": "{入|はい}れます",
+          "verdict": "right",
+          "why": "入る (to enter) is godan: る → れる gives the potential 入れる, \"can get in.\" Watch out: 入れる read いれる is a separate verb, \"to put in.\" Same kanji, different reading; here it's はいれる."
+        },
+        {
+          "text": "{入|はい}ります",
+          "verdict": "different",
+          "why": "\"From what time do (you) get in the bath?\" asks about a schedule or habit, not about when it's available. People would understand, but the potential is the natural question."
+        },
+        {
+          "text": "{入|はい}られます",
+          "verdict": "wrong",
+          "why": "入る is godan, so its potential is 入れる. 入られる is the passive or honorific form, which is wrong here."
+        }
+      ]
+    },
+    {
+      "id": "pt34",
+      "type": "choice",
+      "scene": "Asking at a restaurant on New Year's Eve.",
+      "prompt": "すみません、{明日|あした}もここでごはんが＿＿か。",
+      "en": "Excuse me, can we eat here tomorrow too?",
+      "options": [
+        {
+          "text": "{食|た}べられます",
+          "verdict": "right",
+          "why": "食べる is ichidan: る → られる. This is the standard polite question."
+        },
+        {
+          "text": "{食|た}べれます",
+          "verdict": "wrong",
+          "why": "You'll hear 食べれる all the time in casual speech (\"ra-dropping\"). It's understood, but it isn't the standard form; use 食べられます when asking staff."
+        },
+        {
+          "text": "{食|た}べます",
+          "verdict": "different",
+          "why": "\"Will (you) eat here tomorrow?\" That asks what someone is going to do, not whether it's possible."
+        }
+      ]
+    },
+    {
+      "id": "pt35",
+      "type": "choice",
+      "scene": "Someone compliments your Japanese.",
+      "prompt": "「{日本語|にほんご}、{上手|じょうず}ですね。」「いいえ、まだ{少|すこ}ししか＿＿。」",
+      "en": "\"Your Japanese is good.\" \"No, I can still only speak a little.\"",
+      "options": [
+        {
+          "text": "{話|はな}せません",
+          "verdict": "right",
+          "why": "しか (only) always pairs with a negative verb: 少ししか話せません = \"can't speak anything but a little,\" so \"can only speak a little.\" 話す → 話せる → 話せません."
+        },
+        {
+          "text": "{話|はな}せます",
+          "verdict": "wrong",
+          "why": "しか needs a negative. For a positive, drop しか: 少し話せます."
+        },
+        {
+          "text": "{話|はな}しません",
+          "verdict": "different",
+          "why": "\"I only speak a little,\" as a choice, which sounds like you could speak more but don't. Grammatical, but odd as modesty."
+        }
+      ]
+    },
+    {
+      "id": "pt36",
+      "type": "build",
+      "scene": "Leaving the hotel, asking at the front desk.",
+      "en": "Can I walk to the station?",
+      "tiles": [
+        "{駅|えき}",
+        "まで",
+        "を",
+        "{歩|ある}いて",
+        "{行|い}けますか"
+      ],
+      "answers": [
+        [
+          "{駅|えき}",
+          "まで",
+          "{歩|ある}いて",
+          "{行|い}けますか"
+        ]
+      ],
+      "why": "行く → 行ける (can go). 歩いて = on foot; the te-form says how. まで = as far as: \"can I get as far as the station on foot?\" 駅を would be the space you walk through, not where you're going."
     }
   ]
 }

@@ -1,6 +1,232 @@
 {
   "weeks": [
     {
+      "week": "2026-12-14",
+      "note": "Warm-up for landing: two short ones on liking things and listening stamina, Teppei on music, a winter-food chat at natural speed, and four minutes of NHK on travel in Japan.",
+      "picks": [
+        {
+          "id": "w2026-12-14-1",
+          "title": "ブリュッセルの好きなところと嫌いなところ（２）",
+          "url": "https://podcasters.spotify.com/pod/show/nihongo-shortstory/episodes/ep-e2slmjd",
+          "type": "listen",
+          "source": "Nihongo Short Story by Noriko",
+          "minutes": 2,
+          "level": 1,
+          "why": "Two minutes, and the second half of a story you started on Nov 30: what she likes and dislikes about her city. Short enough to play twice in a row.",
+          "connection": "Ties to は/が, the one lesson you've done: the thing you like takes が (〜が好きです), while は sets the topic (この町は…).",
+          "listenFor": "Each time you hear 好き or 嫌い, catch the particle just before it: が or は? Say the whole phrase back once.",
+          "prep": [
+            {
+              "ja": "{好|す}き",
+              "en": "like"
+            },
+            {
+              "ja": "{嫌|きら}い",
+              "en": "dislike"
+            },
+            {
+              "ja": "{町|まち}",
+              "en": "town, city"
+            },
+            {
+              "ja": "{天気|てんき}",
+              "en": "weather"
+            },
+            {
+              "ja": "{雨|あめ}",
+              "en": "rain"
+            },
+            {
+              "ja": "{人|ひと}",
+              "en": "people"
+            }
+          ],
+          "tags": [
+            "stories",
+            "learner",
+            "short"
+          ],
+          "fromArchive": "31fec179aea5"
+        },
+        {
+          "id": "w2026-12-14-2",
+          "title": "#1627「日本語のスタミナについて！」",
+          "url": "http://nihongoconteppei.com/2026/12/08/1627%e3%80%8c%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%81%ae%e3%82%b9%e3%82%bf%e3%83%9f%e3%83%8a%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Teppei on \"stamina\" in Japanese: why listening wears you out and how that eases with practice. Right for two weeks before you need it all day.",
+          "connection": "Ties to the trip: in sixteen days you'll be listening all day, and this is about getting your ears in shape for it.",
+          "listenFor": "Count every で you hear. For each one, ask: is it a place where something happens, or the means (日本語で)? (Lesson 2.)",
+          "prep": [
+            {
+              "ja": "{日本語|にほんご}",
+              "en": "Japanese"
+            },
+            {
+              "ja": "{毎日|まいにち}",
+              "en": "every day"
+            },
+            {
+              "ja": "{疲|つか}れる",
+              "en": "to get tired"
+            },
+            {
+              "ja": "{聞|き}く",
+              "en": "to listen"
+            },
+            {
+              "ja": "{練習|れんしゅう}",
+              "en": "practice"
+            },
+            {
+              "ja": "{続|つづ}ける",
+              "en": "to keep going"
+            },
+            {
+              "ja": "{力|ちから}",
+              "en": "strength"
+            }
+          ],
+          "tags": [
+            "learning",
+            "learner"
+          ],
+          "fromArchive": "f1fb81404758"
+        },
+        {
+          "id": "w2026-12-14-3",
+          "title": "#1608「音楽シリーズ②」",
+          "url": "http://nihongoconteppei.com/2026/10/30/1608%e3%80%8c%e9%9f%b3%e6%a5%bd%e3%82%b7%e3%83%aa%e3%83%bc%e3%82%ba%e2%91%a1%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Part two of Teppei's music series (you had part one in November). Music talk at beginner speed, in words you'll use at rehearsals and at your show.",
+          "connection": "Ties to the rehearsal and exhibition scenes: 聞く and 聞こえる are the same kind of pair as 見る and 見える (Lesson 4).",
+          "listenFor": "Sort every 聞 verb: 聞く (someone listens), 聞こえる (it reaches your ears), or 聞ける (it can be listened to, the potential from Lesson 5).",
+          "prep": [
+            {
+              "ja": "{音楽|おんがく}",
+              "en": "music"
+            },
+            {
+              "ja": "{曲|きょく}",
+              "en": "piece, song"
+            },
+            {
+              "ja": "{歌|うた}",
+              "en": "song"
+            },
+            {
+              "ja": "{聞|き}こえる",
+              "en": "to be audible"
+            },
+            {
+              "ja": "{楽器|がっき}",
+              "en": "instrument"
+            },
+            {
+              "ja": "{好|す}き",
+              "en": "like"
+            }
+          ],
+          "tags": [
+            "music",
+            "learner"
+          ],
+          "fromArchive": "c0ee688c9387"
+        },
+        {
+          "id": "w2026-12-14-4",
+          "title": "#653「おでんとか、不倫サスペンスホラーとか」",
+          "url": "https://teppeinorikojapanese.com/2026/12/10/653%e3%80%8c%e3%81%8a%e3%81%a7%e3%82%93%e3%81%a8%e3%81%8b%e3%80%81%e4%b8%8d%e5%80%ab%e3%82%b5%e3%82%b9%e3%83%9a%e3%83%b3%e3%82%b9%e3%83%9b%e3%83%a9%e3%83%bc%e3%81%a8%e3%81%8b%e3%80%8d/",
+          "type": "listen",
+          "source": "Japanese with Teppei and Noriko",
+          "minutes": 25,
+          "level": 2,
+          "why": "Natural-speed chat between two hosts. おでん, the winter stew simmering at every convenience store counter when you land, is one of the topics; stop whenever it moves on.",
+          "listenFor": "Every time you hear 〜ている, decide: someone in the middle of doing it, or a state that's lasting (閉まっている, 入っている)? (Lesson 3.)",
+          "prep": [
+            {
+              "ja": "おでん",
+              "en": "oden (winter stew)"
+            },
+            {
+              "ja": "{大根|だいこん}",
+              "en": "daikon radish"
+            },
+            {
+              "ja": "{卵|たまご}",
+              "en": "egg"
+            },
+            {
+              "ja": "コンビニ",
+              "en": "convenience store"
+            },
+            {
+              "ja": "{寒|さむ}い",
+              "en": "cold"
+            },
+            {
+              "ja": "{味|あじ}",
+              "en": "flavor"
+            }
+          ],
+          "tags": [
+            "food",
+            "winter",
+            "natural"
+          ],
+          "fromArchive": "219b2cecd4c3"
+        },
+        {
+          "id": "w2026-12-14-5",
+          "title": "20261019 「中国の国慶節連休 日本旅行に変化」",
+          "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/8e7abd97f513e1068642c6aaa95a28b5_64k.mp3",
+          "type": "listen",
+          "source": "ワールドリポート（NHKラジオ マイあさ！）",
+          "minutes": 4,
+          "level": 4,
+          "why": "Four minutes of real NHK radio on how visitors from China are changing the way they travel in Japan. Native speed, but short, and about the thing you're about to do.",
+          "listenFor": "Don't chase the meaning. Listen once for place names, then once more for the particle after them: 日本に (going there) or 日本で (doing something there)?",
+          "prep": [
+            {
+              "ja": "{旅行|りょこう}",
+              "en": "travel, trip"
+            },
+            {
+              "ja": "{旅行者|りょこうしゃ}",
+              "en": "traveler"
+            },
+            {
+              "ja": "{中国|ちゅうごく}",
+              "en": "China"
+            },
+            {
+              "ja": "{連休|れんきゅう}",
+              "en": "string of holidays"
+            },
+            {
+              "ja": "{観光|かんこう}",
+              "en": "sightseeing"
+            },
+            {
+              "ja": "{増|ふ}える",
+              "en": "to increase"
+            }
+          ],
+          "tags": [
+            "news",
+            "travel",
+            "native"
+          ],
+          "fromArchive": "e53bf125ddb2"
+        }
+      ]
+    },
+    {
       "week": "2026-12-07",
       "note": "Getting ready for the room: a short one on museums, Noriko's Christmas story, a talk about blank space, winter small talk, and December's 現代の音楽.",
       "picks": [

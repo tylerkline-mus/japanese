@@ -861,6 +861,50 @@
         ]
       ],
       "why": "They asked what these are, so これ is the topic (は) and the new information comes after it. これが would answer a different question: \"Which ones are the Itoshima photos?\" → \"*These* are.\""
+    },
+    {
+      "id": "wg41",
+      "type": "choice",
+      "scene": "Talking about plans at a New Year dinner.",
+      "prompt": "{今年|ことし}＿{日本|にほん}で{新|あたら}しい{曲|きょく}を{書|か}きます。",
+      "en": "This year I'm writing a new piece in Japan.",
+      "options": [
+        {
+          "text": "は",
+          "verdict": "right",
+          "why": "今年 sets the frame for the whole sentence: \"as for this year…\". Time words like 今年, 今日, 明日 take は when they set the scene (or no particle at all)."
+        },
+        {
+          "text": "が",
+          "verdict": "wrong",
+          "why": "が would make 今年 the subject, the one doing the writing. A year can't write a piece."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "Relative time words (今年, 今日, 明日, 来月) don't take に. Dates and clock times do: 一月に, 七時に."
+        }
+      ]
+    },
+    {
+      "id": "wg42",
+      "type": "build",
+      "scene": "Someone at a bar asks if you've been to Kyushu before.",
+      "en": "This is my first time in Kyushu.",
+      "tiles": [
+        "{九州|きゅうしゅう}",
+        "は",
+        "が",
+        "{初|はじ}めてです"
+      ],
+      "answers": [
+        [
+          "{九州|きゅうしゅう}",
+          "は",
+          "{初|はじ}めてです"
+        ]
+      ],
+      "why": "九州は sets the topic: \"as for Kyushu, it's my first time.\" 九州が初めてです would single Kyushu out, as if answering \"Which place is new to you?\" 初めて (first time) is a new word worth having ready."
     }
   ]
 }

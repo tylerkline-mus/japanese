@@ -922,6 +922,109 @@
         ]
       ],
       "why": "で marks the means — what you did it with: 手で (by hand), 電車で (by train), 日本語で (in Japanese). 手に would put something *into* your hand; 手を書きました means you wrote (or drew) a hand."
+    },
+    {
+      "id": "nd43",
+      "type": "choice",
+      "scene": "A friend calls just after you land.",
+      "prompt": "「{今|いま}、どこですか。」「{空港|くうこう}＿います。{今|いま}、{着|つ}きました。」",
+      "en": "\"Where are you now?\" \"I'm at the airport. I just landed.\"",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "いる says where you *are*. Existence takes に: no action, just being there."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で marks the stage for an action. いる isn't an action, so 空港でいます sounds broken."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を marks what an action is done to, or a space you move through (空港を出ます, \"leave the airport\"). いる has no object."
+        }
+      ]
+    },
+    {
+      "id": "nd44",
+      "type": "choice",
+      "scene": "Plans for New Year's Eve.",
+      "prompt": "{大|おお}みそかの{夜|よる}は、{近|ちか}くの{神社|じんじゃ}＿{行|い}きます。",
+      "en": "On New Year's Eve I'm going to a shrine nearby.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "行く needs a destination, and に points at it. (へ works too.)"
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で would make the shrine the stage where the going happens, as if you set off from inside it. Going *to* somewhere is に."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "With movement verbs, を marks the space you pass through: 神社の中を歩きます (walk through the shrine grounds). 行く wants a destination, so 神社を行きます doesn't work."
+        }
+      ]
+    },
+    {
+      "id": "nd45",
+      "type": "choice",
+      "scene": "At a station, with your stamp notebook.",
+      "prompt": "{駅|えき}のスタンプを、ノート＿{押|お}します。",
+      "en": "I press the station stamp into my notebook.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "押す (to press, push) puts the stamp onto a surface. The notebook is where it lands, so に, just like 名前をここに書きます. 押す is a new word, and you'll use it at every station."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で would make the notebook a tool you press *with*, or a stage where the pressing happens. The stamp lands *on* it: に."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "The stamp already has を. ノートを押します would mean pressing the notebook itself."
+        }
+      ]
+    },
+    {
+      "id": "nd46",
+      "type": "build",
+      "scene": "At the airport, buying a ticket into the city.",
+      "en": "I'll buy a train ticket at the airport.",
+      "tiles": [
+        "{空港|くうこう}",
+        "で",
+        "に",
+        "{電車|でんしゃ}の{切符|きっぷ}",
+        "を",
+        "{買|か}います"
+      ],
+      "answers": [
+        [
+          "{空港|くうこう}",
+          "で",
+          "{電車|でんしゃ}の{切符|きっぷ}",
+          "を",
+          "{買|か}います"
+        ],
+        [
+          "{電車|でんしゃ}の{切符|きっぷ}",
+          "を",
+          "{空港|くうこう}",
+          "で",
+          "{買|か}います"
+        ]
+      ],
+      "why": "Buying is an action, so the airport is its stage: で. 空港に would point at the airport as a destination or as where something exists."
     }
   ]
 }

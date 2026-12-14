@@ -1,6 +1,399 @@
 {
   "weeks": [
     {
+      "week": "2026-12-14",
+      "readings": [
+        {
+          "id": "r031-arrived-tokyo",
+          "title": "{東京|とうきょう}に{着|つ}きました",
+          "titleEn": "I've arrived in Tokyo",
+          "kind": "Diary",
+          "tiers": [
+            "burned"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{十二月|じゅうにがつ}{二十九日|にじゅうくにち}。{夜|よる}の{七時|しちじ}に、{東京|とうきょう}に{着|つ}きました。{外|そと}はとても{寒|さむ}いです。",
+              "en": "December 29. I arrived in Tokyo at seven in the evening. It's very cold outside."
+            },
+            {
+              "ja": "{駅|えき}の{中|なか}は{人|ひと}が{多|おお}いです。{大|おお}きいカバンの{人|ひと}もたくさんいます。みんな、お{正月|しょうがつ}の{前|まえ}に{家|いえ}に{帰|かえ}ります。",
+              "en": "The station is packed with people. Lots of them have big bags. Everyone is heading home before New Year."
+            },
+            {
+              "ja": "{出口|でぐち}が{分|わ}かりませんでした。えっと、{右|みぎ}ですか、{左|ひだり}ですか。{駅|えき}の{人|ひと}に{聞|き}きました。「{左|ひだり}ですよ。」",
+              "en": "I couldn't work out where the exit was. Um, right or left? I asked someone from the station. \"It's on the left.\""
+            },
+            {
+              "ja": "{外|そと}に{出|で}ました。{空|そら}は{黒|くろ}いです。でも、{町|まち}はとても{明|あか}るいです。{赤|あか}い{光|ひかり}も{白|しろ}い{光|ひかり}もあります。",
+              "en": "I went outside. The sky is black. But the city is very bright. Red lights, white lights."
+            },
+            {
+              "ja": "{小|ちい}さい{店|みせ}でラーメンを{食|た}べました。{一人|ひとり}でも{大丈夫|だいじょうぶ}な{店|みせ}です。{日本語|にほんご}で{注文|ちゅうもん}しました。",
+              "en": "I had ramen at a small place. It's the kind of shop where it's fine to go alone. I ordered in Japanese."
+            },
+            {
+              "ja": "{今|いま}、ホテルの{部屋|へや}でこれを{書|か}いています。{少|すこ}し{疲|つか}れました。でも、やっぱり{日本|にほん}はいいです。",
+              "en": "I'm writing this in my hotel room now. I'm a little tired. But Japan really is good, just as I remembered."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{何時|なんじ}に{東京|とうきょう}に{着|つ}きましたか。",
+              "en": "What time did he arrive in Tokyo?",
+              "options": [
+                {
+                  "text": "{夜|よる}の{七時|しちじ}",
+                  "verdict": "right",
+                  "why": "「{夜|よる}の{七時|しちじ}に、{東京|とうきょう}に{着|つ}きました」, the first line."
+                },
+                {
+                  "text": "{朝|あさ}の{七時|しちじ}",
+                  "verdict": "wrong",
+                  "why": "Seven, yes, but 夜 (evening), not 朝 (morning)."
+                },
+                {
+                  "text": "{十二時|じゅうにじ}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary. 十二月 is the month, December."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{出口|でぐち}はどちらでしたか。",
+              "en": "Which way was the exit?",
+              "options": [
+                {
+                  "text": "{左|ひだり}",
+                  "verdict": "right",
+                  "why": "The station worker says 「{左|ひだり}ですよ」."
+                },
+                {
+                  "text": "{右|みぎ}",
+                  "verdict": "different",
+                  "why": "He wondered about the right (右ですか、左ですか), but the answer was left."
+                },
+                {
+                  "text": "{前|まえ}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「やっぱり」は、ここでどういう{意味|いみ}ですか。",
+              "en": "What does やっぱり mean here?",
+              "options": [
+                {
+                  "text": "after all, just as I thought",
+                  "verdict": "right",
+                  "why": "やっぱり confirms something you already believed: tired, but Japan is good, as expected."
+                },
+                {
+                  "text": "suddenly",
+                  "verdict": "wrong",
+                  "why": "That would be {急|きゅう}に. やっぱり looks back at what you expected."
+                },
+                {
+                  "text": "maybe",
+                  "verdict": "wrong",
+                  "why": "That would be たぶん or 〜かも. やっぱり is sure, not unsure."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "{晩|ばん}ごはんは{何|なん}でしたか。",
+              "en": "What was dinner?",
+              "options": [
+                {
+                  "text": "ラーメン",
+                  "verdict": "right",
+                  "why": "「{小|ちい}さい{店|みせ}でラーメンを{食|た}べました」."
+                },
+                {
+                  "text": "お{寿司|すし}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary."
+                },
+                {
+                  "text": "{何|なに}も{食|た}べませんでした",
+                  "verdict": "wrong",
+                  "why": "He did eat: ramen, ordered in Japanese."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r032-police-box",
+          "title": "{交番|こうばん}で",
+          "titleEn": "At the police box",
+          "kind": "Short dialogue",
+          "tiers": [
+            "enlightened"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{大|おお}みそかの{夜|よる}です。{東京|とうきょう}の{通|とお}りで、{道|みち}が{分|わ}かりませんでした。{近|ちか}くに{交番|こうばん}がありました。",
+              "en": "It's New Year's Eve. On a Tokyo street, I lost my way. There was a police box nearby."
+            },
+            {
+              "ja": "「すみません、この{住所|じゅうしょ}はどこですか。」「えっと、ちょっと{見|み}せてください。」",
+              "en": "\"Excuse me, where is this address?\" \"Um, let me have a look.\""
+            },
+            {
+              "ja": "「ああ、この{通|とお}りをまっすぐです。{二|ふた}つ{目|め}の{角|かど}を{右|みぎ}です。」",
+              "en": "\"Ah, straight along this street. Right at the second corner.\""
+            },
+            {
+              "ja": "「{遠|とお}いですか。」「いいえ、{歩|ある}いて{五分|ごふん}ぐらいです。でも、{今夜|こんや}は{人|ひと}が{多|おお}いです。{気|き}を{付|つ}けて。」",
+              "en": "\"Is it far?\" \"No, about five minutes on foot. But it's crowded tonight. Take care.\""
+            },
+            {
+              "ja": "「ありがとうございます。あ、この{辺|へん}の{名所|めいしょ}はどこですか。」「{名所|めいしょ}？じゃあ、あの{神社|じんじゃ}が{一番|いちばん}です。{十二時|じゅうにじ}に、みんなでお{参|まい}りします。」",
+              "en": "\"Thank you. Oh, what's the famous spot around here?\" \"A famous spot? Well, that shrine is the best. At midnight everyone goes to pray there together.\""
+            },
+            {
+              "ja": "「そうなんですね。じゃあ、{後|あと}で{行|い}きます。」「はい。よいお{年|とし}を！」",
+              "en": "\"I see. Then I'll go later.\" \"Great. Have a good New Year!\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{住所|じゅうしょ}の{場所|ばしょ}まで、{歩|ある}いてどのぐらいですか。",
+              "en": "How long does it take on foot to get to the address?",
+              "options": [
+                {
+                  "text": "{五分|ごふん}ぐらい",
+                  "verdict": "right",
+                  "why": "「{歩|ある}いて{五分|ごふん}ぐらいです」."
+                },
+                {
+                  "text": "{十五分|じゅうごふん}ぐらい",
+                  "verdict": "wrong",
+                  "why": "Not in the dialogue."
+                },
+                {
+                  "text": "{電車|でんしゃ}で{五分|ごふん}",
+                  "verdict": "different",
+                  "why": "Five minutes, yes, but on foot (歩いて), not by train."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{二|ふた}つ{目|め}の{角|かど}を、どちらに{行|い}きますか。",
+              "en": "At the second corner, which way do you go?",
+              "options": [
+                {
+                  "text": "{右|みぎ}",
+                  "verdict": "right",
+                  "why": "「{二|ふた}つ{目|め}の{角|かど}を{右|みぎ}です」."
+                },
+                {
+                  "text": "まっすぐ",
+                  "verdict": "different",
+                  "why": "まっすぐ is how you go along the street up to the corner. At the corner itself you turn right."
+                },
+                {
+                  "text": "{左|ひだり}",
+                  "verdict": "wrong",
+                  "why": "Not in the dialogue."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「よいお{年|とし}を」は、いつ{言|い}いますか。",
+              "en": "When do you say よいお年を?",
+              "options": [
+                {
+                  "text": "Before New Year, when saying goodbye",
+                  "verdict": "right",
+                  "why": "It means \"have a good New Year\" and is said in the last days of December. From January 1st, it's あけましておめでとうございます."
+                },
+                {
+                  "text": "On January 1st",
+                  "verdict": "wrong",
+                  "why": "On the day itself you say あけましておめでとうございます."
+                },
+                {
+                  "text": "On someone's birthday",
+                  "verdict": "wrong",
+                  "why": "That's お{誕生日|たんじょうび}おめでとうございます."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "この{辺|へん}の{名所|めいしょ}は{何|なん}ですか。",
+              "en": "What's the famous spot around here?",
+              "options": [
+                {
+                  "text": "{神社|じんじゃ}",
+                  "verdict": "right",
+                  "why": "「あの{神社|じんじゃ}が{一番|いちばん}です」."
+                },
+                {
+                  "text": "{交番|こうばん}",
+                  "verdict": "wrong",
+                  "why": "The police box is where the conversation happens."
+                },
+                {
+                  "text": "{駅|えき}",
+                  "verdict": "wrong",
+                  "why": "Not in the dialogue."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r033-small-station",
+          "title": "{小|ちい}さい{駅|えき}で",
+          "titleEn": "At a small station",
+          "kind": "Travel story",
+          "tiers": [
+            "master",
+            "guru"
+          ],
+          "paragraphs": [
+            {
+              "ja": "「{間|ま}もなく、{駅|えき}に{着|つ}きます。」{電車|でんしゃ}の{中|なか}で、この{声|こえ}が{聞|き}こえました。{平日|へいじつ}の{夕方|ゆうがた}でした。",
+              "en": "\"We will shortly be arriving at the station.\" I heard the announcement on the train. It was a weekday evening."
+            },
+            {
+              "ja": "{駅|えき}はとても{小|ちい}さかったです。{駅員|えきいん}さんもいません。{辺|あた}りに{店|みせ}もありません。",
+              "en": "The station was tiny. No staff, either. No shops around it."
+            },
+            {
+              "ja": "{電話|でんわ}をしました。「もしもし、{今|いま}、{駅|えき}に{着|つ}きました。」「はい、{十分|じゅっぷん}ぐらいで{行|い}けます。{駅|えき}の{前|まえ}で{待|ま}っていてください。」",
+              "en": "I made a call. \"Hello, I've just arrived at the station.\" \"OK, I can be there in about ten minutes. Please wait in front of the station.\""
+            },
+            {
+              "ja": "{駅|えき}の{前|まえ}で{待|ま}ちました。{西|にし}の{空|そら}に、{星|ほし}が{一|ひと}つ{光|ひか}っています。{後|うし}ろの{山|やま}から、{鳥|とり}の{声|こえ}が{聞|き}こえます。",
+              "en": "I waited in front of the station. In the western sky, one star is shining. From the hill behind me I can hear birds."
+            },
+            {
+              "ja": "カバンからレコーダーを{出|だ}しました。{道具|どうぐ}は{全部|ぜんぶ}カバンの{中|なか}です。{小声|こごえ}で「{録音|ろくおん}、{始|はじ}めます」と{言|い}いました。",
+              "en": "I took the recorder out of my bag. All my gear is in that bag. I said quietly, \"Starting the recording.\""
+            },
+            {
+              "ja": "{間|ま}もなく、{車|くるま}の{光|ひかり}が{見|み}えました。「お{待|ま}たせしました！」{初|はじ}めての{場所|ばしょ}です。でも、{必|かなら}ずいい{一月|いちがつ}になります。",
+              "en": "Soon I could see a car's headlights. \"Sorry to keep you waiting!\" It's a place I've never been. But this is going to be a good January, I'm sure."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{駅|えき}の{辺|あた}りに{何|なに}がありましたか。",
+              "en": "What was there around the station?",
+              "options": [
+                {
+                  "text": "{何|なに}もありませんでした",
+                  "verdict": "right",
+                  "why": "「{辺|あた}りに{店|みせ}もありません」. No shops, and 駅員さんもいません: no staff either."
+                },
+                {
+                  "text": "{店|みせ}",
+                  "verdict": "wrong",
+                  "why": "The story says there are no shops (店もありません)."
+                },
+                {
+                  "text": "{駅員|えきいん}さん",
+                  "verdict": "wrong",
+                  "why": "駅員さんもいません: there's nobody working there."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{迎|むか}えの{車|くるま}は、どのぐらいで{来|き}ますか。",
+              "en": "How soon will the car come for him?",
+              "options": [
+                {
+                  "text": "{十分|じゅっぷん}ぐらい",
+                  "verdict": "right",
+                  "why": "「{十分|じゅっぷん}ぐらいで{行|い}けます」 on the phone."
+                },
+                {
+                  "text": "{一時間|いちじかん}ぐらい",
+                  "verdict": "wrong",
+                  "why": "Not in the story."
+                },
+                {
+                  "text": "{間|ま}もなく",
+                  "verdict": "different",
+                  "why": "間もなく is how the story ends (the car came soon), but on the phone they said about ten minutes."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「{間|ま}もなく」はどういう{意味|いみ}ですか。",
+              "en": "What does 間もなく mean?",
+              "options": [
+                {
+                  "text": "shortly, any moment now",
+                  "verdict": "right",
+                  "why": "Literally \"without much interval\": something is about to happen. You'll hear it in every train announcement."
+                },
+                {
+                  "text": "there's no time left",
+                  "verdict": "different",
+                  "why": "Close to the literal parts (間 = interval, なく = without), but it doesn't mean you've run out of time. It means something is about to happen."
+                },
+                {
+                  "text": "very slowly",
+                  "verdict": "wrong",
+                  "why": "The opposite feeling: 間もなく is about soon."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "「{十分|じゅっぷん}ぐらいで{行|い}けます」の「{行|い}けます」は？",
+              "en": "In 十分ぐらいで行けます, what is 行けます?",
+              "options": [
+                {
+                  "text": "\"I can get there\": the potential of 行く",
+                  "verdict": "right",
+                  "why": "行く → 行ける → 行けます (Lesson 5). The person on the phone is saying they *can* be there in about ten minutes."
+                },
+                {
+                  "text": "\"I'll go\"",
+                  "verdict": "different",
+                  "why": "That would be 行きます. 行けます adds \"can\"."
+                },
+                {
+                  "text": "\"Please go\"",
+                  "verdict": "wrong",
+                  "why": "That would be 行ってください."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-12-07",
       "readings": [
         {

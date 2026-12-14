@@ -786,6 +786,109 @@
         ]
       ],
       "why": "A habit that belongs to this period of your life (最近, 毎日) is 〜ている: it's going on these days. 撮りました would be one finished event. The photos are what you take → を."
+    },
+    {
+      "id": "ti35",
+      "type": "choice",
+      "scene": "New Year's Day, walking down a quiet shopping street.",
+      "prompt": "お{正月|しょうがつ}なので、{店|みせ}がたくさん＿＿。",
+      "en": "It's New Year, so lots of shops are closed.",
+      "options": [
+        {
+          "text": "{閉|し}まっています",
+          "verdict": "right",
+          "why": "閉まる = to close (by itself). It's a change verb, so 〜ている gives the state the change left behind: the shops closed and are still shut. 閉まる is a new word."
+        },
+        {
+          "text": "{閉|し}まります",
+          "verdict": "different",
+          "why": "Grammatical, but it's the event: \"shops will close\" (or close as a habit). Today they're already shut, so you want the state."
+        },
+        {
+          "text": "{閉|し}めています",
+          "verdict": "wrong",
+          "why": "閉める is the transitive \"close it\", so it needs を and a person: 店を閉めています (\"they're keeping the shop shut\"). With が, the shops would be the ones closing something."
+        }
+      ]
+    },
+    {
+      "id": "ti36",
+      "type": "choice",
+      "scene": "A friend calls while you're riding into Tokyo.",
+      "prompt": "すみません、{今|いま}{電車|でんしゃ}に＿＿。{後|あと}で{電話|でんわ}します。",
+      "en": "Sorry, I'm on the train right now. I'll call you later.",
+      "options": [
+        {
+          "text": "{乗|の}っています",
+          "verdict": "right",
+          "why": "乗る is a change: getting on. 〜ている gives the state after it: you got on and you're still riding. This is how Japanese says \"I'm on the train.\""
+        },
+        {
+          "text": "{乗|の}ります",
+          "verdict": "different",
+          "why": "\"I'll get on the train\": the future event. Fine on the platform, not once you're aboard."
+        },
+        {
+          "text": "{乗|の}りました",
+          "verdict": "different",
+          "why": "\"I got on the train\": reports the moment of boarding. Not wrong, but 乗っています is what people say to explain why they can't talk."
+        }
+      ]
+    },
+    {
+      "id": "ti37",
+      "type": "choice",
+      "scene": "At dinner, someone asks where your wife is.",
+      "prompt": "「{奥|おく}さんは？」「{妻|つま}は{今|いま}、アメリカに＿＿。{後|あと}で{日本|にほん}に{来|き}ます。」",
+      "en": "\"And your wife?\" \"She's in America right now. She's coming to Japan later.\"",
+      "options": [
+        {
+          "text": "います",
+          "verdict": "right",
+          "why": "いる already describes a state (being somewhere), so it doesn't need 〜ている."
+        },
+        {
+          "text": "いています",
+          "verdict": "wrong",
+          "why": "Not a form you'll hear for this. いる is already a state; there's nothing for 〜ている to add."
+        },
+        {
+          "text": "{行|い}っています",
+          "verdict": "different",
+          "why": "\"She has gone to America (and is there now).\" 〜ている on 行く gives the state after going, which implies she normally lives somewhere else. Not the picture here."
+        }
+      ]
+    },
+    {
+      "id": "ti38",
+      "type": "build",
+      "scene": "Texting a friend the night you land.",
+      "en": "I've already arrived in Tokyo.",
+      "tiles": [
+        "もう",
+        "{東京|とうきょう}",
+        "に",
+        "で",
+        "{着|つ}いて",
+        "います"
+      ],
+      "answers": [
+        [
+          "もう",
+          "{東京|とうきょう}",
+          "に",
+          "{着|つ}いて",
+          "います"
+        ],
+        [
+          "{東京|とうきょう}",
+          "に",
+          "もう",
+          "{着|つ}いて",
+          "います"
+        ]
+      ],
+      "why": "着く is a change (arrive). 〜ている gives the result: you arrived and you're here now. Arriving is about a destination, so 東京に, not 東京で."
     }
   ]
 }

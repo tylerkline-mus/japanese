@@ -86,6 +86,17 @@
         "en": "(Someone) is opening the window / keeping it open."
       },
       "why": "This is where Lesson 3 meets Lesson 4. が + 開く (it opens) + ている = the state after the change: it's open. を + 開ける (open it) + ている = a person in the middle of doing it, or choosing to keep it that way."
+    },
+    {
+      "a": {
+        "ja": "{店|みせ}が{閉|し}まっています。",
+        "en": "The shop is closed."
+      },
+      "b": {
+        "ja": "{店|みせ}は{六時|ろくじ}に{閉|し}まります。",
+        "en": "The shop closes at six."
+      },
+      "why": "**Same verb, two different moments.** 閉まる is a change: open → shut. Plain 閉まります points at the change itself, the time it happens or will happen. 閉まっています is the state the change left behind: it's shut right now. Over New Year you'll mostly need the second: あ、閉まっていますね."
     }
   ],
   "exercises": [

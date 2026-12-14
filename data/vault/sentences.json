@@ -1751,6 +1751,168 @@
         "ja": "このお{店|みせ}は«{当|あ}たり»でした！また{来|き}ましょう。",
         "en": "This place was a real find! Let's come back."
       }
+    ],
+    "左": [
+      {
+        "ja": "{駅|えき}を{出|で}て、«{左|ひだり}»に{行|い}ってください。",
+        "en": "Leave the station and go left."
+      }
+    ],
+    "左手": [
+      {
+        "ja": "«{左手|ひだりて}»に{海|うみ}が{見|み}えます。",
+        "en": "You can see the sea on your left."
+      }
+    ],
+    "戸口": [
+      {
+        "ja": "{猫|ねこ}が«{戸口|とぐち}»で{待|ま}っています。",
+        "en": "The cat is waiting at the door."
+      }
+    ],
+    "方": [
+      {
+        "ja": "すみません、{駅|えき}はどちらの«{方|ほう}»ですか。",
+        "en": "Excuse me, which way is the station?"
+      }
+    ],
+    "用": [
+      {
+        "ja": "すみません、{今日|きょう}は{少|すこ}し«{用|よう}»があります。",
+        "en": "Sorry, I have something to take care of today."
+      }
+    ],
+    "気": [
+      {
+        "ja": "{道|みち}が{暗|くら}いです。«{気|き}»を{付|つ}けてください。",
+        "en": "The road is dark. Please be careful."
+      }
+    ],
+    "国宝": [
+      {
+        "ja": "この{古|ふる}い{絵|え}は«{国宝|こくほう}»です。",
+        "en": "This old painting is a national treasure."
+      }
+    ],
+    "宝": [
+      {
+        "ja": "この{写真|しゃしん}は、{私|わたし}の«{宝|たから}»です。",
+        "en": "This photo is my treasure."
+      }
+    ],
+    "氏名": [
+      {
+        "ja": "ここに«{氏名|しめい}»を{書|か}いてください。",
+        "en": "Please write your full name here."
+      }
+    ],
+    "赤": [
+      {
+        "ja": "{信号|しんごう}が«{赤|あか}»ですよ。{待|ま}ってください。",
+        "en": "The light's red. Wait."
+      }
+    ],
+    "他": [
+      {
+        "ja": "«{他|ほか}»に{何|なに}かありますか。",
+        "en": "Is there anything else?"
+      }
+    ],
+    "元": [
+      {
+        "ja": "この{店|みせ}は、«{元|もと}»は{本屋|ほんや}でした。",
+        "en": "This shop was originally a bookstore."
+      }
+    ],
+    "点": [
+      {
+        "ja": "{日本語|にほんご}のテストは、{七十|ななじゅう}«{点|てん}»でした。",
+        "en": "I got seventy points on the Japanese test."
+      }
+    ],
+    "全力": [
+      {
+        "ja": "«{全力|ぜんりょく}»で{走|はし}りました。{電車|でんしゃ}に{間|ま}に{合|あ}いました。",
+        "en": "I ran as fast as I could. I made the train."
+      }
+    ],
+    "〜時": [
+      {
+        "ja": "{電車|でんしゃ}は{七|しち}«{時|じ}»に{出|で}ます。",
+        "en": "The train leaves at seven."
+      }
+    ],
+    "〜回": [
+      {
+        "ja": "{一日|いちにち}に{三|さん}«{回|かい}»、{日本語|にほんご}で{話|はな}します。",
+        "en": "I speak Japanese three times a day."
+      }
+    ],
+    "〜人": [
+      {
+        "ja": "{予約|よやく}は{二|に}«{人|にん}»です。",
+        "en": "The reservation is for two."
+      }
+    ],
+    "両日": [
+      {
+        "ja": "{展示|てんじ}は«{両日|りょうじつ}»とも{十時|じゅうじ}からです。",
+        "en": "The exhibition opens at ten on both days."
+      }
+    ],
+    "林": [
+      {
+        "ja": "{駅|えき}の{後|うし}ろに、{小|ちい}さい«{林|はやし}»があります。",
+        "en": "There's a small wood behind the station."
+      }
+    ],
+    "太い": [
+      {
+        "ja": "この{木|き}はとても«{太|ふと}い»です。",
+        "en": "This tree is really thick."
+      }
+    ],
+    "羽": [
+      {
+        "ja": "{港|みなと}に{白|しろ}い«{羽|はね}»がありました。",
+        "en": "There was a white feather at the harbor."
+      }
+    ],
+    "海水魚": [
+      {
+        "ja": "«{海水魚|かいすいぎょ}»と{川|かわ}の{魚|さかな}、どちらが{好|す}きですか。",
+        "en": "Which do you like better, saltwater fish or river fish?"
+      }
+    ],
+    "近年": [
+      {
+        "ja": "«{近年|きんねん}»、{日本|にほん}に{来|く}る{人|ひと}が{多|おお}いです。",
+        "en": "In recent years, lots of people come to Japan."
+      }
+    ],
+    "二日": [
+      {
+        "ja": "{一月|いちがつ}«{二日|ふつか}»は、まだ{店|みせ}が{少|すく}ないです。",
+        "en": "On January 2nd, not many shops are open yet."
+      }
+    ],
+    "三日": [
+      {
+        "ja": "«{三日|みっか}»から、{店|みせ}が{開|あ}きます。",
+        "en": "Shops open from the 3rd."
+      }
+    ],
+    "早々": [
+      {
+        "ja": "{新年|しんねん}«{早々|そうそう}»、{雪|ゆき}が{降|ふ}りました。",
+        "en": "It snowed right at the start of the new year."
+      }
+    ],
+    "四角": [
+      {
+        "ja": "«{四角|しかく}»の{中|なか}に{名前|なまえ}を{書|か}いてください。",
+        "en": "Please write your name in the box."
+      }
     ]
   }
 }
