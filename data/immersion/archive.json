@@ -1,5 +1,61 @@
 [
  {
+  "id": "4541501c1a21",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月18日午前01時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/335370c67dce4bd3f9639599550763c8_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/335370c67dce4bd3f9639599550763c8_64k.mp3",
+  "date": "2026-12-17T16:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-17T16:58:13.408Z"
+ },
+ {
+  "id": "eed884ffb690",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月18日午前00時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/acb1f4def060d89b8031cd3cd89a247e_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/acb1f4def060d89b8031cd3cd89a247e_64k.mp3",
+  "date": "2026-12-17T15:10:00.000Z",
+  "minutes": 10,
+  "summary": "",
+  "added": "2026-12-17T16:58:13.408Z"
+ },
+ {
+  "id": "91f8001ac3ca",
+  "source": "teppei-noriko",
+  "sourceName": "Japanese with Teppei and Noriko",
+  "type": "listen",
+  "level": 2,
+  "tags": [
+   "learner",
+   "conversation"
+  ],
+  "title": "#654「今年最後！みなさん、今年もありがとうございました！！」",
+  "url": "https://teppeinorikojapanese.com/2026/12/17/654%e3%80%8c%e4%bb%8a%e5%b9%b4%e6%9c%80%e5%be%8c%ef%bc%81%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%80%81%e4%bb%8a%e5%b9%b4%e3%82%82%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96/",
+  "audio": "https://teppeinorikojapanese.com/wp-content/uploads/2026/12/Teppeinoriko654.mp3",
+  "date": "2026-12-17T11:27:10.000Z",
+  "minutes": null,
+  "summary": "",
+  "added": "2026-12-17T16:58:12.694Z"
+ },
+ {
   "id": "e2c711480a4f",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
