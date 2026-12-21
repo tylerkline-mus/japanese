@@ -1,5 +1,43 @@
 [
  {
+  "id": "325223317f1d",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月22日午前04時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/ce95fa05448c882b783cfa19311420c9_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/ce95fa05448c882b783cfa19311420c9_64k.mp3",
+  "date": "2026-12-21T19:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-21T19:34:08.702Z"
+ },
+ {
+  "id": "60bf8761f4c6",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月22日午前03時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/2c8f0e2e93f1ae9574cb56c1d36ff69d_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/2c8f0e2e93f1ae9574cb56c1d36ff69d_64k.mp3",
+  "date": "2026-12-21T18:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-21T19:34:08.702Z"
+ },
+ {
   "id": "9d6d811f8445",
   "source": "yuyu",
   "sourceName": "YUYUの日本語Podcast",
@@ -16,6 +54,25 @@
   "minutes": 50,
   "summary": "💰Patreonのサポート(人´∀`)ｱﾘｶﾞﾄｰ♪ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠…",
   "added": "2026-12-21T09:47:32.191Z"
+ },
+ {
+  "id": "a00405e70df8",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261222 「漫画大国日本の新たな戦略」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/1e1863d6767e318c0b1712c9a135a72b_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/1e1863d6767e318c0b1712c9a135a72b_64k.mp3",
+  "date": "2026-12-21T03:00:00.000Z",
+  "minutes": 5,
+  "summary": "リポート：味田村 太郎（アジア総局） キャスター：上野 速人",
+  "added": "2026-12-21T19:34:08.651Z"
  },
  {
   "id": "77d7296befd4",
