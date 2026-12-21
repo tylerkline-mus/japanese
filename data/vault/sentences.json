@@ -1913,6 +1913,162 @@
         "ja": "«{四角|しかく}»の{中|なか}に{名前|なまえ}を{書|か}いてください。",
         "en": "Please write your name in the box."
       }
+    ],
+    "行く": [
+      {
+        "ja": "{明日|あした}、{熊本|くまもと}に«{行|い}き»ます。",
+        "en": "I'm going to Kumamoto tomorrow."
+      }
+    ],
+    "私": [
+      {
+        "ja": "«{私|わたし}»は{作曲家|さっきょくか}です。",
+        "en": "I'm a composer."
+      }
+    ],
+    "東京": [
+      {
+        "ja": "{二月|にがつ}は«{東京|とうきょう}»でコンサートがあります。",
+        "en": "In February I have concerts in Tokyo."
+      }
+    ],
+    "前": [
+      {
+        "ja": "{駅|えき}の«{前|まえ}»で{待|ま}っています。",
+        "en": "I'm waiting in front of the station."
+      }
+    ],
+    "何": [
+      {
+        "ja": "これは«{何|なん}»ですか。",
+        "en": "What's this?"
+      }
+    ],
+    "今": [
+      {
+        "ja": "«{今|いま}»、{糸島|いとしま}にいます。",
+        "en": "I'm in Itoshima right now."
+      }
+    ],
+    "中": [
+      {
+        "ja": "カバンの«{中|なか}»に{楽譜|がくふ}があります。",
+        "en": "There's a score in my bag."
+      }
+    ],
+    "上": [
+      {
+        "ja": "テーブルの«{上|うえ}»にカメラがあります。",
+        "en": "There's a camera on the table."
+      }
+    ],
+    "下": [
+      {
+        "ja": "ベッドの«{下|した}»に{猫|ねこ}がいます。",
+        "en": "The cat is under the bed."
+      }
+    ],
+    "おはよう": [
+      {
+        "ja": "«おはよう»ございます。{今日|きょう}も{寒|さむ}いですね。",
+        "en": "Good morning. Cold again today, isn't it."
+      }
+    ],
+    "こんばんは": [
+      {
+        "ja": "«こんばんは»。{二人|ふたり}ですが、{入|はい}れますか。",
+        "en": "Good evening. There are two of us; can we get in?"
+      }
+    ],
+    "さようなら": [
+      {
+        "ja": "«さようなら»。また{来年|らいねん}！",
+        "en": "Goodbye. See you next year!"
+      }
+    ],
+    "一年生": [
+      {
+        "ja": "{友達|ともだち}の{子|こ}どもは、{小学校|しょうがっこう}の«{一年生|いちねんせい}»です。",
+        "en": "My friend's kid is in first grade."
+      }
+    ],
+    "五月": [
+      {
+        "ja": "«{五月|ごがつ}»の{日本|にほん}は、とても{気持|きも}ちがいいです。",
+        "en": "Japan in May is really pleasant."
+      }
+    ],
+    "カバン": [
+      {
+        "ja": "{大|おお}きい«カバン»は、{駅|えき}に{置|お}きました。",
+        "en": "I left my big bag at the station."
+      }
+    ],
+    "ノート": [
+      {
+        "ja": "スタンプは、この«ノート»に{押|お}します。",
+        "en": "I stamp the stamps into this notebook."
+      }
+    ],
+    "時": [
+      {
+        "ja": "{日本|にほん}にいる«{時|とき}»は、{日本語|にほんご}で{考|かんが}えます。",
+        "en": "When I'm in Japan, I think in Japanese."
+      }
+    ],
+    "年": [
+      {
+        "ja": "{今年|ことし}もありがとうございました。よいお«{年|とし}»を！",
+        "en": "Thank you for everything this year. Have a good New Year!"
+      }
+    ],
+    "その": [
+      {
+        "ja": "«その»{写真|しゃしん}、いいですね。",
+        "en": "That photo is nice."
+      }
+    ],
+    "どの": [
+      {
+        "ja": "«どの»{電車|でんしゃ}が{熊本|くまもと}に{行|い}きますか。",
+        "en": "Which train goes to Kumamoto?"
+      }
+    ],
+    "あれ": [
+      {
+        "ja": "«あれ»は{何|なん}の{山|やま}ですか。",
+        "en": "What mountain is that over there?"
+      }
+    ],
+    "五百": [
+      {
+        "ja": "コーヒーは«{五百|ごひゃく}»{円|えん}です。",
+        "en": "The coffee is five hundred yen."
+      }
+    ],
+    "四日": [
+      {
+        "ja": "{一月|いちがつ}«{四日|よっか}»に、{友達|ともだち}の{家|いえ}に{行|い}きます。",
+        "en": "I'm going to a friend's house on January 4."
+      }
+    ],
+    "七日": [
+      {
+        "ja": "お{正月|しょうがつ}の{休|やす}みは、«{七日|なのか}»までです。",
+        "en": "The New Year holiday runs until the 7th."
+      }
+    ],
+    "千": [
+      {
+        "ja": "このお{守|まも}りは«{千|せん}»{円|えん}です。",
+        "en": "This charm is a thousand yen."
+      }
+    ],
+    "大学": [
+      {
+        "ja": "{彼|かれ}は«{大学|だいがく}»で{音楽|おんがく}を{教|おし}えています。",
+        "en": "He teaches music at a university."
+      }
     ]
   }
 }

@@ -1,6 +1,330 @@
 {
   "weeks": [
     {
+      "week": "2026-12-21",
+      "readings": [
+        {
+          "id": "r034-studio-morning",
+          "title": "スタジオの{朝|あさ}",
+          "titleEn": "Morning at the studio",
+          "kind": "Diary",
+          "tiers": [
+            "enlightened"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{一月|いちがつ}{三日|みっか}。{朝|あさ}の{六時|ろくじ}です。{外|そと}はまだ{暗|くら}いです。{海|うみ}の{音|おと}がします。",
+              "en": "January 3. It's six in the morning. It's still dark outside. I can hear the sea."
+            },
+            {
+              "ja": "ここはスタジオの{二階|にかい}です。{部屋|へや}から{海|うみ}が{見|み}えます。{小|ちい}さい{船|ふね}も{見|み}えます。",
+              "en": "I'm on the second floor of the studio. I can see the sea from my room. I can see a small boat, too."
+            },
+            {
+              "ja": "{七時|しちじ}に{朝日|あさひ}が{出|で}ました。{雲|くも}も{空|そら}も{赤|あか}いです。すごい！{写真|しゃしん}を{撮|と}りました。",
+              "en": "At seven the morning sun came up. The clouds and the sky are red. Amazing! I took a photo."
+            },
+            {
+              "ja": "{八時|はちじ}に、スタジオの{人|ひと}から{電話|でんわ}がありました。「もしもし、おはようございます。{朝|あさ}ごはん、{一緒|いっしょ}にどうですか。」",
+              "en": "At eight, someone from the studio called. \"Hello, good morning. How about breakfast together?\""
+            },
+            {
+              "ja": "「はい、ぜひ！」{台所|だいどころ}で、{魚|さかな}とごはんを{食|た}べました。{日本語|にほんご}で{少|すこ}し{話|はな}しました。{楽|たの}しかったです。",
+              "en": "\"Yes, I'd love to!\" We ate fish and rice in the kitchen. I talked a little in Japanese. It was fun."
+            },
+            {
+              "ja": "{午後|ごご}は、{道|みち}を{歩|ある}いて{海|うみ}まで{行|い}きます。{北風|きたかぜ}が{強|つよ}いです。でも、{風|かぜ}の{音|おと}も{音楽|おんがく}です。",
+              "en": "This afternoon I'll walk down the road to the sea. The north wind is strong. But the sound of the wind is music, too."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{部屋|へや}から{何|なに}が{見|み}えますか。",
+              "en": "What can he see from his room?",
+              "options": [
+                {
+                  "text": "{海|うみ}と{小|ちい}さい{船|ふね}",
+                  "verdict": "right",
+                  "why": "「{部屋|へや}から{海|うみ}が{見|み}えます。{小|ちい}さい{船|ふね}も{見|み}えます」."
+                },
+                {
+                  "text": "{山|やま}",
+                  "verdict": "wrong",
+                  "why": "No mountain in the diary. From his room it's the sea."
+                },
+                {
+                  "text": "{駅|えき}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{朝|あさ}ごはんは、どこで{食|た}べましたか。",
+              "en": "Where did he eat breakfast?",
+              "options": [
+                {
+                  "text": "{台所|だいどころ}",
+                  "verdict": "right",
+                  "why": "「{台所|だいどころ}で、{魚|さかな}とごはんを{食|た}べました」."
+                },
+                {
+                  "text": "{部屋|へや}",
+                  "verdict": "wrong",
+                  "why": "He's in his room at the start, but breakfast was in the kitchen."
+                },
+                {
+                  "text": "{海|うみ}",
+                  "verdict": "wrong",
+                  "why": "He'll walk to the sea in the afternoon, not for breakfast."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「ぜひ！」は、ここでどういう{意味|いみ}ですか。",
+              "en": "What does ぜひ mean here?",
+              "options": [
+                {
+                  "text": "I'd love to!",
+                  "verdict": "right",
+                  "why": "ぜひ is a keen yes to an invitation: \"definitely, I'd love to.\""
+                },
+                {
+                  "text": "No, thank you.",
+                  "verdict": "wrong",
+                  "why": "He goes and eats breakfast with them, so it's a yes."
+                },
+                {
+                  "text": "Maybe later.",
+                  "verdict": "wrong",
+                  "why": "ぜひ is never vague. It's an eager yes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r035-new-year-card",
+          "title": "{友達|ともだち}からの{年賀状|ねんがじょう}",
+          "titleEn": "A New Year's card from a friend",
+          "kind": "Note from a friend",
+          "tiers": [
+            "burned"
+          ],
+          "paragraphs": [
+            {
+              "ja": "あけましておめでとうございます。{今年|ことし}もよろしくお{願|ねが}いします。",
+              "en": "Happy New Year. I hope we'll keep in touch this year, too."
+            },
+            {
+              "ja": "タイラーさん、{今|いま}は{東京|とうきょう}ですか。{私|わたし}たちは{元気|げんき}です。{女|おんな}の{子|こ}は{七才|ななさい}、{男|おとこ}の{子|こ}は{五才|ごさい}になりました。",
+              "en": "Tyler, are you in Tokyo now? We're all well. Our girl turned seven and our boy turned five."
+            },
+            {
+              "ja": "{子|こ}どもたちは、{毎日|まいにち}{言|い}います。「タイラーさんは、いつ{来|き}ますか。」",
+              "en": "The kids say it every day: \"When is Tyler coming?\""
+            },
+            {
+              "ja": "{一月|いちがつ}{四日|よっか}の{夜|よる}、{家|いえ}でごはんを{食|た}べませんか。{六時|ろくじ}ごろです。{父|ちち}と{母|はは}も{来|き}ます。",
+              "en": "Would you like to have dinner at our place on the evening of January 4? Around six. My father and mother are coming, too."
+            },
+            {
+              "ja": "{大人|おとな}はお{酒|さけ}を{飲|の}みます。{子|こ}どもはジュースです。バーボン、{一本|いっぽん}お{願|ねが}いしますね！",
+              "en": "The grown-ups will drink. The kids get juice. One bottle of bourbon, please!"
+            },
+            {
+              "ja": "じゃあ、{東京|とうきょう}で！",
+              "en": "See you in Tokyo, then!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "ごはんは{何日|なんにち}ですか。",
+              "en": "Which day is the dinner?",
+              "options": [
+                {
+                  "text": "{一月|いちがつ}{四日|よっか}",
+                  "verdict": "right",
+                  "why": "「{一月|いちがつ}{四日|よっか}の{夜|よる}、{家|いえ}でごはんを{食|た}べませんか」."
+                },
+                {
+                  "text": "{一月|いちがつ}{一日|ついたち}",
+                  "verdict": "wrong",
+                  "why": "New Year's Day is when the card arrives, not the dinner."
+                },
+                {
+                  "text": "{一月|いちがつ}{七日|なのか}",
+                  "verdict": "wrong",
+                  "why": "七 is in the card (七才, the girl's age), but not as a date."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{子|こ}どもたちは、{毎日|まいにち}{何|なん}と{言|い}いますか。",
+              "en": "What do the kids say every day?",
+              "options": [
+                {
+                  "text": "「タイラーさんは、いつ{来|き}ますか。」",
+                  "verdict": "right",
+                  "why": "That's the line they say 毎日."
+                },
+                {
+                  "text": "「タイラーさん、こんにちは。」",
+                  "verdict": "wrong",
+                  "why": "Not in the card."
+                },
+                {
+                  "text": "「バーボンをお{願|ねが}いします。」",
+                  "verdict": "different",
+                  "why": "Bourbon is the parents' joke at the end, not what the kids say."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{誰|だれ}がお{酒|さけ}を{飲|の}みますか。",
+              "en": "Who will be drinking?",
+              "options": [
+                {
+                  "text": "{大人|おとな}",
+                  "verdict": "right",
+                  "why": "「{大人|おとな}はお{酒|さけ}を{飲|の}みます」."
+                },
+                {
+                  "text": "{子|こ}ども",
+                  "verdict": "wrong",
+                  "why": "The kids get juice: {子|こ}どもはジュースです."
+                },
+                {
+                  "text": "{男|おとこ}の{子|こ}",
+                  "verdict": "wrong",
+                  "why": "He's five. Juice for him."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r036-dawn-recording",
+          "title": "{夜明|よあ}けの{録音|ろくおん}",
+          "titleEn": "Recording at dawn",
+          "kind": "Travel story",
+          "tiers": [
+            "master",
+            "guru"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{夜明|よあ}けの{前|まえ}に、{一人|ひとり}で{出|で}かけました。カバンの{中|なか}は、{録音|ろくおん}の{道具|どうぐ}です。",
+              "en": "Before dawn, I went out on my own. My bag was full of recording gear."
+            },
+            {
+              "ja": "{海|うみ}の{近|ちか}くの{道|みち}を{歩|ある}きました。{二|ふた}つ{目|め}の{角|かど}を{右|みぎ}に{曲|ま}がりました。",
+              "en": "I walked along the road near the sea. I turned right at the second corner."
+            },
+            {
+              "ja": "いい{場所|ばしょ}を{見付|みつ}けました。{辺|あた}りには{誰|だれ}もいません。{鳥|とり}の{声|こえ}だけがします。",
+              "en": "I found a good spot. There was nobody around. Only the sound of birds."
+            },
+            {
+              "ja": "マイクを{出|だ}しました。そして、{小声|こごえ}で{言|い}いました。「{一月|いちがつ}{五日|いつか}、{朝|あさ}{六時|ろくじ}。」{録音|ろくおん}の{前|まえ}に、{必|かなら}ずこう{言|い}います。",
+              "en": "I took out the mic. Then I said quietly, \"January 5, 6 a.m.\" I always say this before I record."
+            },
+            {
+              "ja": "{間|ま}もなく、{空|そら}が{明|あか}るくなりました。{海|うみ}が{光|ひか}っています。あれ？{後|うし}ろで{何|なに}か{音|おと}がします。",
+              "en": "Soon the sky grew light. The sea is shining. Huh? There's some sound behind me."
+            },
+            {
+              "ja": "{小|ちい}さい{猫|ねこ}でした。{猫|ねこ}の{声|こえ}も{録音|ろくおん}に{入|はい}りました。やっぱり、{朝|あさ}の{録音|ろくおん}はいいです。",
+              "en": "It was a small cat. Its voice got into the recording too. Morning recordings really are the best."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{録音|ろくおん}の{前|まえ}に、{必|かなら}ず{何|なに}をしますか。",
+              "en": "What does he always do before recording?",
+              "options": [
+                {
+                  "text": "{日|ひ}にちと{時間|じかん}を{小声|こごえ}で{言|い}います",
+                  "verdict": "right",
+                  "why": "「{一月|いちがつ}{五日|いつか}、{朝|あさ}{六時|ろくじ}」 in a low voice, and 「{必|かなら}ずこう{言|い}います」."
+                },
+                {
+                  "text": "{写真|しゃしん}を{撮|と}ります",
+                  "verdict": "wrong",
+                  "why": "Not in this story."
+                },
+                {
+                  "text": "{猫|ねこ}を{見付|みつ}けます",
+                  "verdict": "wrong",
+                  "why": "The cat was a surprise, not a routine."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{後|うし}ろの{音|おと}は、{何|なん}でしたか。",
+              "en": "What was the sound behind him?",
+              "options": [
+                {
+                  "text": "{猫|ねこ}",
+                  "verdict": "right",
+                  "why": "「{小|ちい}さい{猫|ねこ}でした」."
+                },
+                {
+                  "text": "{鳥|とり}",
+                  "verdict": "wrong",
+                  "why": "Birds were singing earlier, but the sound behind him was a cat."
+                },
+                {
+                  "text": "{人|ひと}",
+                  "verdict": "wrong",
+                  "why": "{辺|あた}りには{誰|だれ}もいません: nobody was around."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「あれ？」は、ここでどんな{気持|きも}ちですか。",
+              "en": "What feeling does あれ？ show here?",
+              "options": [
+                {
+                  "text": "Surprise: something unexpected",
+                  "verdict": "right",
+                  "why": "あれ？ is the little \"huh?\" when something doesn't match what you expected: a sound where there should be silence."
+                },
+                {
+                  "text": "Agreement",
+                  "verdict": "wrong",
+                  "why": "Agreement would be そうですね or うん. あれ？ is puzzlement."
+                },
+                {
+                  "text": "Saying goodbye",
+                  "verdict": "wrong",
+                  "why": "Nothing to do with leaving. It's a reaction to the sound."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-12-14",
       "readings": [
         {

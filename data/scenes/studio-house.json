@@ -1,0 +1,200 @@
+{
+  "id": "studio-house",
+  "title": "スタジオの{家|いえ}で",
+  "titleEn": "Settling into the studio house",
+  "situation": "Your first hour at the residency: the room, the key, the trash, and whether you can make sound at night.",
+  "when": "2026-12-27",
+  "register": [
+    "The staff will be warm and a bit casual with you. Stay in です/ます; it's never wrong.",
+    "Most house rules come as 〜てくださいね. You only need to understand them and say わかりました."
+  ],
+  "tiers": {
+    "survival": {
+      "requires": [],
+      "dialogue": [
+        {
+          "who": "them",
+          "ja": "ここがタイラーさんの{部屋|へや}です。",
+          "en": "This is your room."
+        },
+        {
+          "who": "me",
+          "ja": "ありがとうございます。いい{部屋|へや}ですね。",
+          "en": "Thank you. It's a lovely room.",
+          "note": "ね shares the feeling; it invites them to agree."
+        },
+        {
+          "who": "me",
+          "ja": "すみません、Wi-Fiのパスワードは{何|なん}ですか。",
+          "en": "Excuse me, what's the Wi-Fi password?",
+          "note": "は makes the password the topic (Lesson 1)."
+        },
+        {
+          "who": "them",
+          "ja": "{冷蔵庫|れいぞうこ}の{横|よこ}に{書|か}いてありますよ。",
+          "en": "It's written next to the fridge."
+        },
+        {
+          "who": "me",
+          "ja": "ゴミはどこですか。",
+          "en": "Where does the trash go?"
+        },
+        {
+          "who": "them",
+          "ja": "{台所|だいどころ}の{外|そと}です。{燃|も}えるゴミは{月曜日|げつようび}と{木曜日|もくようび}です。",
+          "en": "Outside the kitchen. Burnable trash goes out on Mondays and Thursdays."
+        },
+        {
+          "who": "me",
+          "ja": "わかりました。{鍵|かぎ}はこれですか。",
+          "en": "Got it. Is this the key?"
+        },
+        {
+          "who": "them",
+          "ja": "はい。{出|で}かけるときは、{閉|し}めてくださいね。",
+          "en": "Yes. Please lock up when you go out.",
+          "note": "出かける (your leech) is going out on an errand or outing."
+        }
+      ],
+      "phrases": [
+        {
+          "ja": "{台所|だいどころ}を{使|つか}ってもいいですか。",
+          "en": "May I use the kitchen?"
+        },
+        {
+          "ja": "{近|ちか}くにコンビニはありますか。",
+          "en": "Is there a convenience store nearby?"
+        }
+      ]
+    },
+    "natural": {
+      "requires": [
+        "02-ni-de",
+        "03-te-iru",
+        "04-in-transitive",
+        "05-potential"
+      ],
+      "dialogue": [
+        {
+          "who": "me",
+          "ja": "{夜|よる}も、スタジオで{音|おと}を{出|だ}せますか。",
+          "en": "Can I make sound in the studio at night, too?",
+          "note": "出せる is 出す's potential (Lesson 5); making sound is an action, so the studio takes で (Lesson 2)."
+        },
+        {
+          "who": "them",
+          "ja": "{十時|じゅうじ}までなら{大丈夫|だいじょうぶ}ですよ。",
+          "en": "Until ten is fine."
+        },
+        {
+          "who": "me",
+          "ja": "あれ？{台所|だいどころ}の{電気|でんき}が{点|つ}きません。",
+          "en": "Huh? The kitchen light won't come on.",
+          "note": "点く is the light coming on by itself (が). You switching it on would be 電気を点ける (Lesson 4)."
+        },
+        {
+          "who": "them",
+          "ja": "あ、スイッチは{入|い}り{口|ぐち}の{横|よこ}ですよ。",
+          "en": "Oh, the switch is next to the entrance."
+        },
+        {
+          "who": "me",
+          "ja": "あ、{点|つ}きました。ありがとうございます。",
+          "en": "Oh, it's on. Thank you."
+        },
+        {
+          "who": "me",
+          "ja": "{明日|あした}の{朝|あさ}、{海|うみ}で{録音|ろくおん}します。{海|うみ}まで{歩|ある}いて{行|い}けますか。",
+          "en": "Tomorrow morning I'm recording at the sea. Can I walk there?",
+          "note": "行ける = can go (Lesson 5). 海まで = as far as the sea."
+        },
+        {
+          "who": "them",
+          "ja": "ええ、{十分|じゅっぷん}ぐらいですよ。{今|いま}は{風|かぜ}が{強|つよ}いから、{気|き}をつけてね。",
+          "en": "Sure, it's about ten minutes. The wind's strong right now, so be careful."
+        },
+        {
+          "who": "me",
+          "ja": "えっと、{窓|まど}が{開|あ}いていますね。{閉|し}めましょうか。",
+          "en": "Um, the window's open. Shall I close it?",
+          "note": "開いています is the state (が + 開く + ている, Lesson 3). 閉める is you doing it, with を understood (Lesson 4)."
+        },
+        {
+          "who": "them",
+          "ja": "あ、お{願|ねが}いします。",
+          "en": "Oh, yes please."
+        }
+      ],
+      "phrases": [
+        {
+          "ja": "{洗濯機|せんたくき}は{使|つか}えますか。",
+          "en": "Can I use the washing machine?",
+          "note": "使える is 使う's potential (Lesson 5)."
+        },
+        {
+          "ja": "シャワーのお{湯|ゆ}が{出|で}ません。",
+          "en": "No hot water is coming out of the shower.",
+          "note": "The water comes out on its own: が + 出る (Lesson 4)."
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {
+      "id": "kagi",
+      "ja": "{鍵|かぎ}",
+      "en": "key; lock",
+      "note": "鍵を閉める = lock the door."
+    },
+    {
+      "id": "gomi",
+      "ja": "ゴミ",
+      "en": "trash, garbage",
+      "note": "Sorted by day: 燃えるゴミ is burnable trash."
+    },
+    {
+      "id": "daidokoro",
+      "ja": "{台所|だいどころ}",
+      "en": "kitchen"
+    },
+    {
+      "id": "tsukau",
+      "ja": "{使|つか}う",
+      "en": "to use",
+      "note": "使えますか = can I use it?"
+    },
+    {
+      "id": "shimeru",
+      "ja": "{閉|し}める",
+      "en": "to close, to shut (something)",
+      "note": "The を-verb. The が-verb is 閉まる."
+    },
+    {
+      "id": "tsuku",
+      "ja": "{点|つ}く",
+      "en": "(a light) to come on",
+      "note": "が-verb partner of 点ける (turn on)."
+    },
+    {
+      "id": "rokuon",
+      "ja": "{録音|ろくおん}",
+      "en": "recording",
+      "note": "録音する = to record."
+    },
+    {
+      "id": "daijoubu",
+      "ja": "{大丈夫|だいじょうぶ}",
+      "en": "fine, OK"
+    },
+    {
+      "id": "sentakuki",
+      "ja": "{洗濯機|せんたくき}",
+      "en": "washing machine"
+    },
+    {
+      "id": "oyu",
+      "ja": "お{湯|ゆ}",
+      "en": "hot water"
+    }
+  ]
+}

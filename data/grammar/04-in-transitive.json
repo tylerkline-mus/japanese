@@ -927,6 +927,106 @@
         ]
       ],
       "why": "見付かる is intransitive, so the stamp takes が: \"the stamp isn't turning up.\" It's the everyday way to say you can't find something, and it doesn't put the blame on you."
+    },
+    {
+      "id": "it40",
+      "type": "choice",
+      "scene": "Field recording at the sea. A car drives by and ruins the take.",
+      "prompt": "すみません、ちょっと{録音|ろくおん}を＿＿。{車|くるま}の{音|おと}が{入|はい}りました。",
+      "en": "Sorry, I'm going to stop the recording for a moment. The sound of a car got in.",
+      "options": [
+        {
+          "text": "{止|と}めます",
+          "verdict": "right",
+          "why": "録音 has を, so you're the one stopping it: the を-verb 止める. Notice the second sentence: 車の音が入りました uses the が-verb 入る, because the sound got in by itself."
+        },
+        {
+          "text": "{止|と}まります",
+          "verdict": "wrong",
+          "why": "止まる is \"it stops\" on its own, with が (電車が止まります). With 録音を you need someone doing it: 止める."
+        },
+        {
+          "text": "{止|と}めてください",
+          "verdict": "different",
+          "why": "Grammatical, but it asks someone else to stop it: \"please stop the recording.\" Here you're the one recording."
+        }
+      ]
+    },
+    {
+      "id": "it41",
+      "type": "choice",
+      "scene": "Listening back on headphones.",
+      "prompt": "あ、マイクに{風|かぜ}の{音|おと}が＿＿ね。",
+      "en": "Ah, there's wind noise getting into the mic.",
+      "options": [
+        {
+          "text": "{入|はい}っています",
+          "verdict": "right",
+          "why": "風の音 has が, and nobody is putting it there on purpose: the が-verb 入る. With ている it's the state: the noise is in the recording."
+        },
+        {
+          "text": "{入|い}れています",
+          "verdict": "wrong",
+          "why": "入れる is putting something in on purpose, with を (マイクを箱に入れます). With が and no one doing it, it doesn't fit."
+        },
+        {
+          "text": "{出|で}ています",
+          "verdict": "different",
+          "why": "出ている is \"coming out\": the wind noise would be coming *out* of something, like a speaker. Into the mic is 入る."
+        }
+      ]
+    },
+    {
+      "id": "it42",
+      "type": "choice",
+      "scene": "The driver opens the trunk at the station.",
+      "prompt": "スーツケースを{車|くるま}に＿＿ね。",
+      "en": "I'll put your suitcase in the car, OK?",
+      "options": [
+        {
+          "text": "{入|い}れます",
+          "verdict": "right",
+          "why": "スーツケース has を and the driver is the one doing it: the を-verb 入れる (put something in). 車に is where it goes."
+        },
+        {
+          "text": "{入|はい}ります",
+          "verdict": "wrong",
+          "why": "入る is going in by yourself, with が (部屋に入ります). A suitcase with を needs someone putting it in: 入れる."
+        },
+        {
+          "text": "{出|だ}します",
+          "verdict": "wrong",
+          "why": "出す is taking something out. And out of the car would be 車から, not 車に."
+        }
+      ]
+    },
+    {
+      "id": "it43",
+      "type": "build",
+      "scene": "Checking the day's recording.",
+      "en": "The sound of the wind got into the recording.",
+      "tiles": [
+        "{録音|ろくおん}に",
+        "{風|かぜ}の{音|おと}",
+        "が",
+        "を",
+        "{入|はい}りました"
+      ],
+      "answers": [
+        [
+          "{録音|ろくおん}に",
+          "{風|かぜ}の{音|おと}",
+          "が",
+          "{入|はい}りました"
+        ],
+        [
+          "{風|かぜ}の{音|おと}",
+          "が",
+          "{録音|ろくおん}に",
+          "{入|はい}りました"
+        ]
+      ],
+      "why": "Nobody put the wind in on purpose; it just got in. That's the が-verb 入る, so the sound takes が. を would need the を-verb 入れる (someone putting it in)."
     }
   ]
 }

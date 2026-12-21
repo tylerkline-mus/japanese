@@ -43,6 +43,10 @@
     {
       "id": "exhibition",
       "file": "exhibition.json"
+    },
+    {
+      "id": "studio-house",
+      "file": "studio-house.json"
     }
   ]
 }

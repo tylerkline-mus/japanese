@@ -1025,6 +1025,112 @@
         ]
       ],
       "why": "Buying is an action, so the airport is its stage: で. 空港に would point at the airport as a destination or as where something exists."
+    },
+    {
+      "id": "nd47",
+      "type": "choice",
+      "scene": "The staff member explains how you'll get from the station.",
+      "prompt": "{駅|えき}から{車|くるま}＿スタジオまで{行|い}きます。",
+      "en": "We'll go from the station to the studio by car.",
+      "options": [
+        {
+          "text": "で",
+          "verdict": "right",
+          "why": "で marks the means: how you go. 車で, 電車で, バスで: by car, by train, by bus."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "車に is the car as a target: what you get *into* (車に乗ります). It can't say *how* you travel, so 車にスタジオまで行きます doesn't work."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を would make the car the object of 行く. You don't \"go the car.\""
+        }
+      ]
+    },
+    {
+      "id": "nd48",
+      "type": "choice",
+      "scene": "Your plan for the first morning at the residency.",
+      "prompt": "{明日|あした}の{朝|あさ}、{海|うみ}＿{風|かぜ}の{音|おと}を{録音|ろくおん}します。",
+      "en": "Tomorrow morning I'll record the sound of the wind at the sea.",
+      "options": [
+        {
+          "text": "で",
+          "verdict": "right",
+          "why": "Recording is an action, so the sea is its stage: で. 録音 (ろくおん, recording) is a new word, and you'll use it every day there."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "に points at a destination or where something simply is. 海に行きます works; 海に録音します doesn't, because recording isn't going anywhere."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "The sound already has を. A second を on 海 would make the sea the thing you record, and two を objects in one clause sounds broken."
+        }
+      ]
+    },
+    {
+      "id": "nd49",
+      "type": "choice",
+      "scene": "The driver opens the back door for you.",
+      "prompt": "どうぞ、{車|くるま}＿{乗|の}ってください。",
+      "en": "Go ahead, please get in the car.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "乗る takes に for what you get on or into: 電車に乗る, 車に乗る. Think of it as the target you climb onto."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "車で is the means (by car). 車で乗ってください would mean something like \"get on by means of the car,\" which makes no sense."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "乗る doesn't take an object with を. 車を乗ってください is a common learner mistake; Japanese says 車に乗る."
+        }
+      ]
+    },
+    {
+      "id": "nd50",
+      "type": "build",
+      "scene": "Telling the staff what you'll be doing at the residency.",
+      "en": "Every morning I'll record sounds at the sea.",
+      "tiles": [
+        "{毎朝|まいあさ}",
+        "{海|うみ}",
+        "で",
+        "に",
+        "{音|おと}",
+        "を",
+        "{録音|ろくおん}します"
+      ],
+      "answers": [
+        [
+          "{毎朝|まいあさ}",
+          "{海|うみ}",
+          "で",
+          "{音|おと}",
+          "を",
+          "{録音|ろくおん}します"
+        ],
+        [
+          "{海|うみ}",
+          "で",
+          "{毎朝|まいあさ}",
+          "{音|おと}",
+          "を",
+          "{録音|ろくおん}します"
+        ]
+      ],
+      "why": "Recording happens *at* the sea, so 海で. 海に would point at the sea as a place you go to or a place something exists in. Time words like 毎朝 can move around; the particles stay glued to their nouns."
     }
   ]
 }

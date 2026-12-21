@@ -873,6 +873,109 @@
         ]
       ],
       "why": "行く → 行ける (can go). 歩いて = on foot; the te-form says how. まで = as far as: \"can I get as far as the station on foot?\" 駅を would be the space you walk through, not where you're going."
+    },
+    {
+      "id": "pt37",
+      "type": "choice",
+      "scene": "Asking the staff on your first day.",
+      "prompt": "すみません、この{部屋|へや}で{録音|ろくおん}＿＿か。",
+      "en": "Excuse me, can I record in this room?",
+      "options": [
+        {
+          "text": "できます",
+          "verdict": "right",
+          "why": "録音する is a する verb, and the potential of する is できる: 録音できます."
+        },
+        {
+          "text": "されます",
+          "verdict": "wrong",
+          "why": "される is the passive or honorific form of する, not the potential. 録音されますか would mean \"is it (being) recorded?\""
+        },
+        {
+          "text": "します",
+          "verdict": "different",
+          "why": "録音しますか asks about a plan: \"are you going to record here?\" It doesn't ask if it's allowed or possible."
+        }
+      ]
+    },
+    {
+      "id": "pt38",
+      "type": "choice",
+      "scene": "Your first morning at the residency, window open.",
+      "prompt": "{朝|あさ}は、{鳥|とり}の{声|こえ}がよく＿＿。",
+      "en": "In the morning you can really hear the birds.",
+      "options": [
+        {
+          "text": "{聞|き}こえます",
+          "verdict": "right",
+          "why": "The sound reaches your ears whether you try or not. That's 聞こえる, with が on what you hear."
+        },
+        {
+          "text": "{聞|き}けます",
+          "verdict": "different",
+          "why": "聞ける is the potential of 聞く: you *can* listen to it, as an option (このアプリで聞けます). Birdsong just reaching you is 聞こえる."
+        },
+        {
+          "text": "{聞|き}きます",
+          "verdict": "different",
+          "why": "聞きます is \"I listen (to it)\" as an action you choose. It also wouldn't take が."
+        }
+      ]
+    },
+    {
+      "id": "pt39",
+      "type": "choice",
+      "scene": "At your exhibition, someone asks whether you'll speak.",
+      "prompt": "{少|すこ}しなら、{日本語|にほんご}で{自己紹介|じこしょうかい}が＿＿。",
+      "en": "I can do a short self-introduction in Japanese.",
+      "options": [
+        {
+          "text": "できます",
+          "verdict": "right",
+          "why": "自己紹介 (じこしょうかい, self-introduction) is a する noun, so \"can do it\" is 自己紹介ができます. Note the が: what you can do usually takes が with potentials."
+        },
+        {
+          "text": "します",
+          "verdict": "different",
+          "why": "自己紹介をします is \"I'll introduce myself,\" a plan rather than an ability. It also takes を, not が."
+        },
+        {
+          "text": "{分|わ}かります",
+          "verdict": "wrong",
+          "why": "分かる is understanding. You don't \"understand\" an introduction you're giving yourself."
+        }
+      ]
+    },
+    {
+      "id": "pt40",
+      "type": "build",
+      "scene": "Showing a friend the view from your room.",
+      "en": "You can see the sea from the studio.",
+      "tiles": [
+        "スタジオ",
+        "から",
+        "{海|うみ}",
+        "が",
+        "を",
+        "{見|み}えます"
+      ],
+      "answers": [
+        [
+          "スタジオ",
+          "から",
+          "{海|うみ}",
+          "が",
+          "{見|み}えます"
+        ],
+        [
+          "{海|うみ}",
+          "が",
+          "スタジオ",
+          "から",
+          "{見|み}えます"
+        ]
+      ],
+      "why": "見える is \"be visible\": the view comes to you, so what you see takes が. を would need an action verb like 見ます (I look at it)."
     }
   ]
 }

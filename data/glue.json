@@ -1307,6 +1307,63 @@
       ],
       "listen": "Between friends and family all the time, often as a soft うんうん while someone else is talking.",
       "note": "With people you've just met, use はい or ええ. Its opposite is ううん: two beats with a dip in the middle means \"no.\""
+    },
+    {
+      "id": "tabun",
+      "ja": "たぶん",
+      "family": "soft",
+      "does": "Hedges a guess: \"probably,\" so you can say what you think without promising it.",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«たぶん»、{明日|あした}は{雨|あめ}です。",
+          "en": "It'll probably rain tomorrow."
+        },
+        {
+          "ja": "「{何時|なんじ}に{着|つ}きますか。」「«たぶん»{六時|ろくじ}ごろです。」",
+          "en": "\"What time will you arrive?\" \"Probably around six.\""
+        }
+      ],
+      "listen": "Everywhere, often at the start of an answer while someone is still thinking.",
+      "note": "Often paired with でしょう or と思います at the end: たぶん大丈夫だと思います."
+    },
+    {
+      "id": "yoshi",
+      "ja": "よし",
+      "family": "react",
+      "does": "Psychs yourself up or marks a decision: \"right,\" \"OK, let's do this.\"",
+      "register": "casual",
+      "examples": [
+        {
+          "ja": "«よし»、{録音|ろくおん}を{始|はじ}めよう。",
+          "en": "Right, let's start recording."
+        },
+        {
+          "ja": "«よし»、{今日|きょう}はラーメンにしよう。",
+          "en": "OK, ramen it is today."
+        }
+      ],
+      "listen": "People talking to themselves before starting something, and coaches or friends getting a group going.",
+      "note": "Mostly said to yourself or among friends. It's a good one for thinking out loud in Japanese."
+    },
+    {
+      "id": "zenzen",
+      "ja": "ぜんぜん",
+      "family": "react",
+      "does": "Waves away an apology or worry: \"not at all,\" \"no problem.\"",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "「{遅|おそ}くなってすみません。」「いえいえ、«ぜんぜん»！」",
+          "en": "\"Sorry I'm late.\" \"No, not at all!\""
+        },
+        {
+          "ja": "「{寒|さむ}くないですか。」「«ぜんぜん»{大丈夫|だいじょうぶ}です。」",
+          "en": "\"Aren't you cold?\" \"I'm totally fine.\""
+        }
+      ],
+      "listen": "Whenever someone apologizes or checks you're OK, and very often as ぜんぜん大丈夫.",
+      "note": "Textbooks pair it with negatives (ぜんぜん分かりません, not at all); in speech it also means \"totally\" in ぜんぜん大丈夫."
     }
   ]
 }

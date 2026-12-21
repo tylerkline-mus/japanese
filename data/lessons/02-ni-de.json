@@ -97,6 +97,17 @@
         "en": "I work in Tokyo."
       },
       "why": "Both are ている about a place, but the verbs are different kinds. **住む is about being located somewhere** (where you live is where you are), so it takes に, like いる and ある. **働く is an activity**, and the city is where it happens, so で. It's the line in a self-introduction where people mix them up most."
+    },
+    {
+      "a": {
+        "ja": "{車|くるま}で{駅|えき}に{行|い}きます。",
+        "en": "I'm going to the station by car."
+      },
+      "b": {
+        "ja": "{駅|えき}で{車|くるま}に{乗|の}ります。",
+        "en": "I'll get in the car at the station."
+      },
+      "why": "**Both particles land on both nouns, with different jobs.** 車で = the means (by car); 車に = the thing you get into (乗る always takes に). 駅に = where you're heading; 駅で = where the getting-in happens. Ask each noun one question: is it the target, or the stage/tool? Target → に. Stage or tool → で."
     }
   ],
   "exercises": [

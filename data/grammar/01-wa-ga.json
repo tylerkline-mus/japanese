@@ -905,6 +905,50 @@
         ]
       ],
       "why": "九州は sets the topic: \"as for Kyushu, it's my first time.\" 九州が初めてです would single Kyushu out, as if answering \"Which place is new to you?\" 初めて (first time) is a new word worth having ready."
+    },
+    {
+      "id": "wg43",
+      "type": "choice",
+      "scene": "The studio staff came to pick you up. Several cars are parked outside the station.",
+      "prompt": "「どの{車|くるま}ですか。」「あの{白|しろ}い{車|くるま}＿{私|わたし}のです。」",
+      "en": "\"Which car is it?\" \"That white one is mine.\"",
+      "options": [
+        {
+          "text": "が",
+          "verdict": "right",
+          "why": "どの asks *which one*, and the answer is the new information. The answer to a question word takes が: あの白い車が (that one, not the others)."
+        },
+        {
+          "text": "は",
+          "verdict": "different",
+          "why": "あの白い車は私のです is grammatical, but は makes the white car a topic you're commenting on (\"as for that white car, it's mine\"), maybe in contrast to the others. It doesn't really answer どの."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を marks the object of an action. です has no object."
+        }
+      ]
+    },
+    {
+      "id": "wg44",
+      "type": "build",
+      "scene": "Your first walk down to the sea near the studio.",
+      "en": "The sea here is beautiful, isn't it.",
+      "tiles": [
+        "ここの{海|うみ}",
+        "は",
+        "が",
+        "きれいですね"
+      ],
+      "answers": [
+        [
+          "ここの{海|うみ}",
+          "は",
+          "きれいですね"
+        ]
+      ],
+      "why": "You're commenting on something already in front of both of you, so it's the topic: は. ここの海がきれいですね would single the sea out (\"it's the sea here that's beautiful\"), which only fits if someone asked what's beautiful."
     }
   ]
 }

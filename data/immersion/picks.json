@@ -1,6 +1,240 @@
 {
   "weeks": [
     {
+      "week": "2026-12-21",
+      "note": "Last week before the flight: three short Teppei episodes (a café find, ramen, hobby lessons), Teppei and Noriko's year-end goodbye, and four minutes of real NHK radio.",
+      "picks": [
+        {
+          "id": "w2026-12-21-1",
+          "title": "#1633「けっこういいカフェを見つけた話！」",
+          "url": "http://nihongoconteppei.com/2026/12/21/1633%e3%80%8c%e3%81%91%e3%81%a3%e3%81%93%e3%81%86%e3%81%84%e3%81%84%e3%82%ab%e3%83%95%e3%82%a7%e3%82%92%e8%a6%8b%e3%81%a4%e3%81%91%e3%81%9f%e8%a9%b1%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Teppei on finding a surprisingly good café. You'll be hunting for one of your own in Itoshima in two weeks, and it's six minutes long.",
+          "connection": "Ties to Lesson 4: 見つける (I found it, を) vs 見つかる (it turned up, が). The title already uses the を-verb.",
+          "listenFor": "Every time you hear 見つけ… or 見つか…, ask: did someone find it (を + 見つける), or did it turn up (が + 見つかる)? Bonus: catch けっこう and notice it means \"pretty (good)\" here.",
+          "prep": [
+            {
+              "ja": "{見付|みつ}ける",
+              "en": "to find"
+            },
+            {
+              "ja": "カフェ",
+              "en": "café"
+            },
+            {
+              "ja": "けっこう",
+              "en": "quite, pretty (good)"
+            },
+            {
+              "ja": "{場所|ばしょ}",
+              "en": "place, spot"
+            },
+            {
+              "ja": "{近|ちか}く",
+              "en": "nearby"
+            },
+            {
+              "ja": "{静|しず}か",
+              "en": "quiet"
+            },
+            {
+              "ja": "コーヒー",
+              "en": "coffee"
+            }
+          ],
+          "tags": [
+            "food",
+            "daily life",
+            "learner"
+          ],
+          "fromArchive": "3241bfe290e7"
+        },
+        {
+          "id": "w2026-12-21-2",
+          "title": "#1630「うまいラーメンを食べてきた！」",
+          "url": "http://nihongoconteppei.com/2026/12/15/1630%e3%80%8c%e3%81%86%e3%81%be%e3%81%84%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e3%82%92%e9%a3%9f%e3%81%b9%e3%81%a6%e3%81%8d%e3%81%9f%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "A short ramen story. Ramen on your own will probably be your first meal in Tokyo, and food talk is easy to follow because you can picture it.",
+          "connection": "Ties to the trip: your first night in Tokyo (and last week's reading) is ramen alone at a small counter.",
+          "listenFor": "Every で after a place: what happened there (eating, waiting in line)? Every に: where did he go?",
+          "prep": [
+            {
+              "ja": "ラーメン",
+              "en": "ramen"
+            },
+            {
+              "ja": "うまい",
+              "en": "tasty (casual)"
+            },
+            {
+              "ja": "{店|みせ}",
+              "en": "shop, restaurant"
+            },
+            {
+              "ja": "{並|なら}ぶ",
+              "en": "to line up"
+            },
+            {
+              "ja": "スープ",
+              "en": "soup, broth"
+            },
+            {
+              "ja": "{一人|ひとり}",
+              "en": "one person, alone"
+            },
+            {
+              "ja": "{食|た}べる",
+              "en": "to eat"
+            }
+          ],
+          "tags": [
+            "food",
+            "learner"
+          ],
+          "fromArchive": "d0f22a88fa13"
+        },
+        {
+          "id": "w2026-12-21-3",
+          "title": "#1632「習い事について！」",
+          "url": "http://nihongoconteppei.com/2026/12/19/1632%e3%80%8c%e7%bf%92%e3%81%84%e4%ba%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Teppei on 習い事, the after-school lessons Japanese kids take (piano is a classic). When people hear you're a composer, this is the vocabulary they'll reach for.",
+          "connection": "Ties to Lesson 5: talk about lessons is full of できる and potential forms (ひける, できるようになった).",
+          "listenFor": "Catch every できる or 〜える/〜られる form. For each one: who can (or couldn't) do what?",
+          "prep": [
+            {
+              "ja": "{習|なら}い{事|ごと}",
+              "en": "lessons, extracurriculars"
+            },
+            {
+              "ja": "{習|なら}う",
+              "en": "to take lessons, to learn"
+            },
+            {
+              "ja": "ピアノ",
+              "en": "piano"
+            },
+            {
+              "ja": "{音楽|おんがく}",
+              "en": "music"
+            },
+            {
+              "ja": "{先生|せんせい}",
+              "en": "teacher"
+            },
+            {
+              "ja": "{子|こ}ども",
+              "en": "child"
+            },
+            {
+              "ja": "{練習|れんしゅう}",
+              "en": "practice"
+            }
+          ],
+          "tags": [
+            "music",
+            "learner"
+          ],
+          "fromArchive": "9e1858fe7541"
+        },
+        {
+          "id": "w2026-12-21-4",
+          "title": "#654「今年最後！みなさん、今年もありがとうございました！！」",
+          "url": "https://teppeinorikojapanese.com/2026/12/17/654%e3%80%8c%e4%bb%8a%e5%b9%b4%e6%9c%80%e5%be%8c%ef%bc%81%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%80%81%e4%bb%8a%e5%b9%b4%e3%82%82%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%86%e3%81%94%e3%81%96/",
+          "type": "listen",
+          "source": "Japanese with Teppei and Noriko",
+          "minutes": 25,
+          "level": 2,
+          "why": "Their last episode of the year: two people looking back at the year at natural speed. Year-end talk is exactly what you'll hear from the 29th to the 31st.",
+          "connection": "Ties to the お正月 scene: 今年もありがとうございました and よいお年を are what you'll hear in every shop and at every door that week.",
+          "listenFor": "Every 〜ています or 〜てる: still going on, or a state left behind? And catch how they close: listen for よいお年を or 来年もよろしく.",
+          "prep": [
+            {
+              "ja": "{今年|ことし}",
+              "en": "this year"
+            },
+            {
+              "ja": "{最後|さいご}",
+              "en": "last, final"
+            },
+            {
+              "ja": "{来年|らいねん}",
+              "en": "next year"
+            },
+            {
+              "ja": "{一年|いちねん}",
+              "en": "one year"
+            },
+            {
+              "ja": "よいお{年|とし}を",
+              "en": "have a good New Year"
+            },
+            {
+              "ja": "{思|おも}う",
+              "en": "to think"
+            }
+          ],
+          "tags": [
+            "new year",
+            "conversation",
+            "learner"
+          ],
+          "fromArchive": "91f8001ac3ca"
+        },
+        {
+          "id": "w2026-12-21-5",
+          "title": "20261217 「ラッコ４頭がアラスカから大阪へ その背景は？」",
+          "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/c0cfb43acef62ba85a0462759421a865_64k.mp3",
+          "type": "listen",
+          "source": "ワールドリポート（NHKラジオ マイあさ！）",
+          "minutes": 4,
+          "level": 4,
+          "why": "Four minutes of real NHK radio on four sea otters flown from Alaska to an aquarium in Osaka. A concrete, picturable story: good for following native speed without catching every word.",
+          "listenFor": "Don't chase every word. Catch each place name (アラスカ, 大阪) and the particle after it: から (from), に or へ (to), or で (where something happens).",
+          "prep": [
+            {
+              "ja": "ラッコ",
+              "en": "sea otter"
+            },
+            {
+              "ja": "アラスカ",
+              "en": "Alaska"
+            },
+            {
+              "ja": "{大阪|おおさか}",
+              "en": "Osaka"
+            },
+            {
+              "ja": "{水族館|すいぞくかん}",
+              "en": "aquarium"
+            },
+            {
+              "ja": "{海|うみ}",
+              "en": "sea"
+            },
+            {
+              "ja": "{運|はこ}ぶ",
+              "en": "to carry, to transport"
+            }
+          ],
+          "tags": [
+            "news",
+            "native"
+          ],
+          "fromArchive": "a41ac75fa62e"
+        }
+      ]
+    },
+    {
       "week": "2026-12-14",
       "note": "Warm-up for landing: two short ones on liking things and listening stamina, Teppei on music, a winter-food chat at natural speed, and four minutes of NHK on travel in Japan.",
       "picks": [

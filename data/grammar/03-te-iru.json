@@ -889,6 +889,102 @@
         ]
       ],
       "why": "着く is a change (arrive). 〜ている gives the result: you arrived and you're here now. Arriving is about a destination, so 東京に, not 東京で."
+    },
+    {
+      "id": "ti39",
+      "type": "choice",
+      "scene": "The staff member knocks and asks what you're up to.",
+      "prompt": "「{今|いま}、{何|なに}をしていますか。」「{海|うみ}の{音|おと}を＿＿。」",
+      "en": "\"What are you doing right now?\" \"I'm recording the sound of the sea.\"",
+      "options": [
+        {
+          "text": "{録音|ろくおん}しています",
+          "verdict": "right",
+          "why": "The question is about right now, and the recording is in progress: action verb + ている."
+        },
+        {
+          "text": "{録音|ろくおん}します",
+          "verdict": "different",
+          "why": "Plain ます is a plan or a habit: \"I'll record it\" or \"I record it (regularly).\" It doesn't say it's happening right now."
+        },
+        {
+          "text": "{録音|ろくおん}しました",
+          "verdict": "different",
+          "why": "ました says it's finished: \"I recorded it.\" Fine if you're done, but they asked what you're doing now."
+        }
+      ]
+    },
+    {
+      "id": "ti40",
+      "type": "choice",
+      "scene": "You come back into your room and feel a draft.",
+      "prompt": "あ、{窓|まど}が＿＿。{寒|さむ}いですね。",
+      "en": "Oh, the window's open. It's cold, isn't it.",
+      "options": [
+        {
+          "text": "{開|あ}いています",
+          "verdict": "right",
+          "why": "窓 has が, so it's the \"it happens\" verb 開く. 開く + ている = the state the change left behind: it's open now."
+        },
+        {
+          "text": "{開|あ}けています",
+          "verdict": "wrong",
+          "why": "開ける needs someone doing it to the window with を (窓を開けています: someone is opening it, or keeping it open). With が it doesn't fit."
+        },
+        {
+          "text": "{開|あ}きます",
+          "verdict": "different",
+          "why": "Plain 開きます points at the change itself: \"it opens\" or \"it will open.\" You're looking at a window that's already open."
+        }
+      ]
+    },
+    {
+      "id": "ti41",
+      "type": "choice",
+      "scene": "The staff member mentions a café nearby.",
+      "prompt": "「この{近|ちか}くのカフェ、{知|し}っていますか。」「いいえ、＿＿。」",
+      "en": "\"Do you know the café near here?\" \"No, I don't.\"",
+      "options": [
+        {
+          "text": "{知|し}りません",
+          "verdict": "right",
+          "why": "知る is odd: \"I know\" is 知っています, but \"I don't know\" is plain 知りません. Knowing is a state you got into (ている); not knowing is just not having done it."
+        },
+        {
+          "text": "{知|し}っていません",
+          "verdict": "wrong",
+          "why": "This is the trap. It looks like the natural negative of 知っています, but Japanese doesn't say it. Use 知りません."
+        },
+        {
+          "text": "{分|わ}かりません",
+          "verdict": "different",
+          "why": "分かりません is \"I don't understand\" or \"I can't tell.\" To say you've never heard of the café, it's 知りません."
+        }
+      ]
+    },
+    {
+      "id": "ti42",
+      "type": "build",
+      "scene": "On the phone with a friend, wind roaring in the background.",
+      "en": "Right now I'm recording the sound of the wind.",
+      "tiles": [
+        "{今|いま}",
+        "{風|かぜ}の{音|おと}",
+        "を",
+        "{録音|ろくおん}して",
+        "います",
+        "いました"
+      ],
+      "answers": [
+        [
+          "{今|いま}",
+          "{風|かぜ}の{音|おと}",
+          "を",
+          "{録音|ろくおん}して",
+          "います"
+        ]
+      ],
+      "why": "In progress right now = て-form + います. いました would put it in the past (\"I was recording\"), which clashes with 今."
     }
   ]
 }
