@@ -1,5 +1,43 @@
 [
  {
+  "id": "77d7296befd4",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月21日午前11時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/2c02f4b0297e8fa2e2612affa75ea7d0_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/2c02f4b0297e8fa2e2612affa75ea7d0_64k.mp3",
+  "date": "2026-12-21T02:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-21T02:43:56.729Z"
+ },
+ {
+  "id": "e0cf79819096",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月21日午前10時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/c811fbf21b75294b5f360a1127ef12aa_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/c811fbf21b75294b5f360a1127ef12aa_64k.mp3",
+  "date": "2026-12-21T01:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-21T02:43:56.729Z"
+ },
+ {
   "id": "3241bfe290e7",
   "source": "teppei-beginner",
   "sourceName": "Nihongo con Teppei (beginner)",
