@@ -1,5 +1,62 @@
 [
  {
+  "id": "92295a59575c",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月23日午前02時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/666ffe02688239628382e1dd32122e14_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/666ffe02688239628382e1dd32122e14_64k.mp3",
+  "date": "2026-12-22T17:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-22T17:16:13.753Z"
+ },
+ {
+  "id": "171fd0f46bab",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月23日午前01時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/bc8722ba934f14bc5cfc45f82e0bc9d5_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/bc8722ba934f14bc5cfc45f82e0bc9d5_64k.mp3",
+  "date": "2026-12-22T16:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-22T17:16:13.753Z"
+ },
+ {
+  "id": "3209b61cc91f",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261222 「フランス・パリのノートルダム大聖堂に新たなステンドグラス」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/b6752bf4db18c400c00d472660663100_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/b6752bf4db18c400c00d472660663100_64k.mp3",
+  "date": "2026-12-22T03:00:00.000Z",
+  "minutes": 6,
+  "summary": "リポート：宮本 淳（ヨーロッパ総局 カメラマン） キャスター：上野 速人",
+  "added": "2026-12-22T17:16:13.621Z"
+ },
+ {
   "id": "5a8e5b5bb069",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
@@ -129,6 +186,25 @@
   "minutes": 5,
   "summary": "リポート：味田村 太郎（アジア総局） キャスター：上野 速人",
   "added": "2026-12-21T19:34:08.651Z"
+ },
+ {
+  "id": "6467bc8f83a2",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261221 「漫画大国日本の新たな戦略」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/1e1863d6767e318c0b1712c9a135a72b_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/1e1863d6767e318c0b1712c9a135a72b_64k.mp3",
+  "date": "2026-12-21T03:00:00.000Z",
+  "minutes": 5,
+  "summary": "リポート：味田村 太郎（アジア総局） キャスター：上野 速人",
+  "added": "2026-12-22T17:16:13.621Z"
  },
  {
   "id": "77d7296befd4",
