@@ -1,5 +1,62 @@
 [
  {
+  "id": "9412006ee147",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "NHKやさしいことばニュース 2026年12月23日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/16b169fbc76adcb4fd6f892244fb504e_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/16b169fbc76adcb4fd6f892244fb504e_64k.mp3",
+  "date": "2026-12-23T10:35:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-23T10:59:03.429Z"
+ },
+ {
+  "id": "97219a794a61",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース NHKきょうのニュース 2026年12月23日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/4c4f3932c75800311b51d4f9b427a364_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/4c4f3932c75800311b51d4f9b427a364_64k.mp3",
+  "date": "2026-12-23T10:30:00.000Z",
+  "minutes": 30,
+  "summary": "【主なニュース】▽京成電鉄 押上線脱線 手前のトンネルで脱線していた可能性 ▽衆院定数削減法案 この後本会議で採決 きょう成立する見通しに ▽沖縄の少女暴行事件で在日米軍撤退に危機感 外交文書公開 など",
+  "added": "2026-12-23T10:59:03.429Z"
+ },
+ {
+  "id": "ddb1121344ca",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261223 「台湾を舞台に山を登る挑戦をしている日本人」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/856547858767cce504d430d8d7eae0fa_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/856547858767cce504d430d8d7eae0fa_64k.mp3",
+  "date": "2026-12-23T03:00:00.000Z",
+  "minutes": 5,
+  "summary": "リポート：海津 悠紀（台北支局 カメラマン） キャスター：上野 速人",
+  "added": "2026-12-23T10:59:03.203Z"
+ },
+ {
   "id": "615c5ebd96b9",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
