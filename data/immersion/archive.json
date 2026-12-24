@@ -1,5 +1,62 @@
 [
  {
+  "id": "9f17f7e3e7b2",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2026年12月24日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/eed77beefdcefa5484a1b099f1139a68_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/eed77beefdcefa5484a1b099f1139a68_64k.mp3",
+  "date": "2026-12-24T03:15:00.000Z",
+  "minutes": 15,
+  "summary": "▽京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く ▽全国の競輪が中止 不正アクセスで個人情報漏えいか ▽名古屋 1億2000万円強奪 タクシー降りた直後に襲われたか ▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2026-12-24T03:44:08.879Z"
+ },
+ {
+  "id": "4acb69635292",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261224 「イエメン外相インタビュー 現地情勢は？」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/6e8034c458d382130e82006ccc8fae23_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/6e8034c458d382130e82006ccc8fae23_64k.mp3",
+  "date": "2026-12-24T03:00:00.000Z",
+  "minutes": 4,
+  "summary": "リポート：蜘手 美鶴（国際部） キャスター：上野 速人",
+  "added": "2026-12-24T03:44:08.642Z"
+ },
+ {
+  "id": "db02f4af6c62",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月24日午前11時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/bf34d986c37707fa6f5adafe5a9138dc_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/bf34d986c37707fa6f5adafe5a9138dc_64k.mp3",
+  "date": "2026-12-24T02:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-24T03:44:08.879Z"
+ },
+ {
   "id": "d448ebd7fde3",
   "source": "teppei-beginner",
   "sourceName": "Nihongo con Teppei (beginner)",
