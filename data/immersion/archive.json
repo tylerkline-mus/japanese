@@ -1,5 +1,43 @@
 [
  {
+  "id": "12cef975dea8",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "NHKやさしいことばニュース 2026年12月24日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/ad6796f79e8860f60dce0a3e01c70fb9_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/ad6796f79e8860f60dce0a3e01c70fb9_64k.mp3",
+  "date": "2026-12-24T10:35:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-24T10:58:31.880Z"
+ },
+ {
+  "id": "c9e1a9edf2c5",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース NHKきょうのニュース 2026年12月24日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/dc22a995b0190c9e549204ffc800ac12_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/dc22a995b0190c9e549204ffc800ac12_64k.mp3",
+  "date": "2026-12-24T10:30:00.000Z",
+  "minutes": 30,
+  "summary": "【主なニュース】 ▽京成電鉄脱線 台車が車体から外れかかった状態 不具合調査 ▽名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか ▽あさって26日～27日 日本海側中心に大雪見込み 交通影響確認を",
+  "added": "2026-12-24T10:58:31.880Z"
+ },
+ {
   "id": "9f17f7e3e7b2",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
