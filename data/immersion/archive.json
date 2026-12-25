@@ -1,5 +1,43 @@
 [
  {
+  "id": "e1af36bc6e48",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "NHKやさしいことばニュース 2026年12月25日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/8279e6a0fbf44fb0005a6f4fd64c91f3_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/8279e6a0fbf44fb0005a6f4fd64c91f3_64k.mp3",
+  "date": "2026-12-25T10:35:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-25T11:09:19.138Z"
+ },
+ {
+  "id": "1fae747de889",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース NHKきょうのニュース 2026年12月25日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/250ef2cf29d5c7423c53de90c82e3225_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/250ef2cf29d5c7423c53de90c82e3225_64k.mp3",
+  "date": "2026-12-25T10:30:00.000Z",
+  "minutes": 30,
+  "summary": "【主なニュース】 ▽陸自隊員死亡事件 「私的訓練」後に貸し会議室を予約か ▽小泉防衛相会見 隊員の死亡事案 公務内外問わず直接報告を指示 ▽マイナポータル不正アクセス 約30万人分 情報漏えいか",
+  "added": "2026-12-25T11:09:19.138Z"
+ },
+ {
   "id": "342b789514ce",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
