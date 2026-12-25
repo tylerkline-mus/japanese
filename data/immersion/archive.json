@@ -1,5 +1,62 @@
 [
  {
+  "id": "342b789514ce",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2026年12月25日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/9be18380c8a0a71d51a84ed862a1ad49_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/9be18380c8a0a71d51a84ed862a1ad49_64k.mp3",
+  "date": "2026-12-25T03:15:00.000Z",
+  "minutes": 15,
+  "summary": "▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2026-12-25T03:26:06.270Z"
+ },
+ {
+  "id": "e705b3e4e875",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261225 「ゴダイゴがつなぐ日本とネパールの絆」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/b38c7f539e0ac66435dd4e048d689053_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/b38c7f539e0ac66435dd4e048d689053_64k.mp3",
+  "date": "2026-12-25T03:00:00.000Z",
+  "minutes": 5,
+  "summary": "リポート：野村 祐介（ニューデリー支局） キャスター：眞下 貴／上野 速人",
+  "added": "2026-12-25T03:26:06.052Z"
+ },
+ {
+  "id": "544c38ddaff2",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 「来年度予算案 閣議決定」関連 2026年12月25日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/fe90b1f9ed0e3bf123930b471dc52b8b_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/fe90b1f9ed0e3bf123930b471dc52b8b_64k.mp3",
+  "date": "2026-12-25T02:54:00.000Z",
+  "minutes": 24,
+  "summary": "",
+  "added": "2026-12-25T03:26:06.270Z"
+ },
+ {
   "id": "e3647d50891e",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
