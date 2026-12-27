@@ -1,5 +1,43 @@
 [
  {
+  "id": "576fc36d973f",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月27日午前08時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/80379d032a644741ebb863c4910cea1c_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/80379d032a644741ebb863c4910cea1c_64k.mp3",
+  "date": "2026-12-26T23:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-27T00:09:25.222Z"
+ },
+ {
+  "id": "995fcd32f252",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "マイあさ! 午前7時のNHKニュース 2026年12月27日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/1eca935564468dec6aab67c54faa9375_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/1eca935564468dec6aab67c54faa9375_64k.mp3",
+  "date": "2026-12-26T22:15:00.000Z",
+  "minutes": 15,
+  "summary": "",
+  "added": "2026-12-27T00:09:25.222Z"
+ },
+ {
   "id": "a97c478e8b72",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
