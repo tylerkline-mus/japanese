@@ -1,5 +1,80 @@
 [
  {
+  "id": "35a899ba3c10",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2026年12月28日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/20d3cdae84414eb2605e18796730e4ff_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/20d3cdae84414eb2605e18796730e4ff_64k.mp3",
+  "date": "2026-12-28T03:15:00.000Z",
+  "minutes": 15,
+  "summary": "▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2026-12-28T03:25:10.099Z"
+ },
+ {
+  "id": "8314e30b5dfc",
+  "source": "nhk-world-report",
+  "sourceName": "ワールドリポート（NHKラジオ マイあさ！）",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "20261228 「日中関係 中国の対日姿勢と今後の見通し」",
+  "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/c32b2438bd625ae7d231b58397ecbe7a_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/F519/podcast/audio/c32b2438bd625ae7d231b58397ecbe7a_64k.mp3",
+  "date": "2026-12-28T03:00:00.000Z",
+  "minutes": 5,
+  "summary": "リポート：為井 貴規（中国総局） キャスター：上野 速人",
+  "added": "2026-12-28T03:25:09.858Z"
+ },
+ {
+  "id": "09bffd7a6940",
+  "source": "yuyu",
+  "sourceName": "YUYUの日本語Podcast",
+  "type": "listen",
+  "level": 2,
+  "tags": [
+   "learner",
+   "culture"
+  ],
+  "title": "Vol.514 【フリートーク】クリスマス・年末の出来事とか (Japanese Radio for Listening practice)",
+  "url": "https://podcasters.spotify.com/pod/show/yuyunihongo/episodes/Vol-514--Japanese-Radio-for-Listening-practice-e3v6qd8",
+  "audio": "https://anchor.fm/s/cda85d4/podcast/play/132392808/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F018368f9-4599-e7b3-e7d9-1f7e12f57511.mp3",
+  "date": "2026-12-28T02:22:45.000Z",
+  "minutes": 55,
+  "summary": "💰Patreonのサポート(人´∀`)ｱﾘｶﾞﾄｰ♪ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠…",
+  "added": "2026-12-28T03:25:07.676Z"
+ },
+ {
+  "id": "6b933efe3b60",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2026年12月28日午前11時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/f8cb5ede8f6f00f345d75dba37f4b3dc_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/f8cb5ede8f6f00f345d75dba37f4b3dc_64k.mp3",
+  "date": "2026-12-28T02:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2026-12-28T03:25:10.099Z"
+ },
+ {
   "id": "507c8ed14616",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
