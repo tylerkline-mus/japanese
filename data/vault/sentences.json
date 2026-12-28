@@ -2069,6 +2069,168 @@
         "ja": "{彼|かれ}は«{大学|だいがく}»で{音楽|おんがく}を{教|おし}えています。",
         "en": "He teaches music at a university."
       }
+    ],
+    "力いっぱい": [
+      {
+        "ja": "{重|おも}いスーツケースを、«{力|ちから}いっぱい»{上|あ}げました。",
+        "en": "I lifted the heavy suitcase with all my strength."
+      }
+    ],
+    "九日": [
+      {
+        "ja": "{一月|いちがつ}«{九日|ここのか}»に、{友達|ともだち}と{会|あ}います。",
+        "en": "I'm meeting a friend on January 9."
+      }
+    ],
+    "水中": [
+      {
+        "ja": "このマイクで、«{水中|すいちゅう}»の{音|おと}も{録音|ろくおん}できます。",
+        "en": "With this mic I can record underwater sound, too."
+      }
+    ],
+    "目玉": [
+      {
+        "ja": "この{魚|さかな}が、{今日|きょう}の«{目玉|めだま}»です。",
+        "en": "This fish is today's star item."
+      }
+    ],
+    "お母さん": [
+      {
+        "ja": "{友達|ともだち}の«お{母|かあ}さん»は、{料理|りょうり}がとても{上手|じょうず}です。",
+        "en": "My friend's mother is a really good cook."
+      }
+    ],
+    "お父さん": [
+      {
+        "ja": "{友達|ともだち}の«お{父|とう}さん»と、バーボンを{飲|の}みました。",
+        "en": "I drank bourbon with my friend's father."
+      }
+    ],
+    "テレビ": [
+      {
+        "ja": "{大晦日|おおみそか}の{夜|よる}は、みんなで«テレビ»を{見|み}ます。",
+        "en": "On New Year's Eve, everyone watches TV together."
+      }
+    ],
+    "一万": [
+      {
+        "ja": "すみません、«{一万|いちまん}»{円|えん}で{大丈夫|だいじょうぶ}ですか。",
+        "en": "Excuse me, is a 10,000-yen bill OK?"
+      }
+    ],
+    "分": [
+      {
+        "ja": "あと{五|ご}«{分|ふん}»で、{電車|でんしゃ}が{来|き}ます。",
+        "en": "The train comes in five minutes."
+      }
+    ],
+    "戸": [
+      {
+        "ja": "«{戸|と}»を{閉|し}めてください。{風|かぜ}が{入|はい}ります。",
+        "en": "Please close the door. The wind is getting in."
+      }
+    ],
+    "父": [
+      {
+        "ja": "「«{父|ちち}»の{店|みせ}です」と、{友達|ともだち}が{言|い}いました。",
+        "en": "\"This is my dad's shop,\" my friend said."
+      }
+    ],
+    "母": [
+      {
+        "ja": "「これは«{母|はは}»の{料理|りょうり}です」と、{友達|ともだち}が{言|い}いました。",
+        "en": "\"This is my mom's cooking,\" my friend said."
+      }
+    ],
+    "少年": [
+      {
+        "ja": "«{少年|しょうねん}»が{一人|ひとり}で、{海|うみ}を{見|み}ていました。",
+        "en": "A boy was looking at the sea by himself."
+      }
+    ],
+    "百": [
+      {
+        "ja": "おみくじは、{一回|いっかい}«{百|ひゃく}»{円|えん}です。",
+        "en": "A fortune costs 100 yen a go."
+      }
+    ],
+    "兄弟": [
+      {
+        "ja": "«{兄弟|きょうだい}»はいますか。",
+        "en": "Do you have any brothers or sisters?"
+      }
+    ],
+    "学生": [
+      {
+        "ja": "{私|わたし}は、{今|いま}も{日本語|にほんご}の«{学生|がくせい}»です。",
+        "en": "I'm still a student of Japanese."
+      }
+    ],
+    "妹": [
+      {
+        "ja": "「«{妹|いもうと}»と{二人|ふたり}で{来|き}ました」と、{女|おんな}の{人|ひと}が{言|い}いました。",
+        "en": "\"I came with my little sister,\" the woman said."
+      }
+    ],
+    "年下": [
+      {
+        "ja": "その{人|ひと}は、{私|わたし}より{三|みっ}つ«{年下|としした}»です。",
+        "en": "That person is three years younger than me."
+      }
+    ],
+    "手首": [
+      {
+        "ja": "{右|みぎ}の«{手首|てくび}»が、{少|すこ}し{痛|いた}いです。",
+        "en": "My right wrist hurts a little."
+      }
+    ],
+    "足首": [
+      {
+        "ja": "{長|なが}い{道|みち}を{歩|ある}いて、«{足首|あしくび}»が{痛|いた}いです。",
+        "en": "I walked a long road and my ankle hurts."
+      }
+    ],
+    "足す": [
+      {
+        "ja": "お{湯|ゆ}を{少|すこ}し«{足|た}し»てください。",
+        "en": "Please add a little hot water."
+      }
+    ],
+    "代わる": [
+      {
+        "ja": "{少|すこ}し{休|やす}みましょう。{運転|うんてん}、«{代|か}わり»ましょうか。",
+        "en": "Let's take a short break. Shall I take over the driving?"
+      }
+    ],
+    "大きく": [
+      {
+        "ja": "すみません、もう{少|すこ}し«{大|おお}きく»{書|か}いてください。",
+        "en": "Excuse me, could you write it a little bigger?"
+      }
+    ],
+    "弱点": [
+      {
+        "ja": "{私|わたし}の«{弱点|じゃくてん}»は、{聞|き}くことです。",
+        "en": "My weak point is listening."
+      }
+    ],
+    "円い": [
+      {
+        "ja": "«{円|まる}い»テーブルで、みんなでごはんを{食|た}べました。",
+        "en": "We all ate together at a round table."
+      }
+    ],
+    "走り回る": [
+      {
+        "ja": "{子|こ}どもたちが、{神社|じんじゃ}で«{走|はし}り{回|まわ}って»います。",
+        "en": "Kids are running around at the shrine."
+      }
+    ],
+    "地上": [
+      {
+        "ja": "«{地上|ちじょう}»に{出|で}て、{右|みぎ}に{曲|ま}がってください。",
+        "en": "Go up to street level and turn right."
+      }
     ]
   }
 }

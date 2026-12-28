@@ -1,0 +1,216 @@
+{
+  "id": "konbini",
+  "title": "コンビニで",
+  "titleEn": "At the convenience store",
+  "situation": "Your first counter in Japan: paying for a bento and a drink, and the four quick questions the clerk always asks. Over New Year it's also where the ATM is.",
+  "when": "2026-12-29",
+  "register": [
+    "Clerks speak fast, formal shop Japanese (お箸はおつけしますか). You don't need to copy it: catch the key noun (箸, 袋, 温め…) and answer はい／いいえ plus お願いします or 大丈夫です.",
+    "大丈夫です is the polite \"no thanks\" here. It's softer than いいえ alone."
+  ],
+  "tiers": {
+    "survival": {
+      "requires": [],
+      "dialogue": [
+        {
+          "who": "them",
+          "ja": "いらっしゃいませ。",
+          "en": "Welcome."
+        },
+        {
+          "who": "them",
+          "ja": "お{弁当|べんとう}、{温|あたた}めますか。",
+          "en": "Shall I heat up your bento?",
+          "note": "You'll hear this for anything microwavable. Listen for 温め."
+        },
+        {
+          "who": "me",
+          "ja": "はい、お{願|ねが}いします。",
+          "en": "Yes, please."
+        },
+        {
+          "who": "them",
+          "ja": "お{箸|はし}はおつけしますか。",
+          "en": "Would you like chopsticks?"
+        },
+        {
+          "who": "me",
+          "ja": "はい、お{願|ねが}いします。",
+          "en": "Yes, please."
+        },
+        {
+          "who": "them",
+          "ja": "{袋|ふくろ}はご{利用|りよう}ですか。",
+          "en": "Do you need a bag?",
+          "note": "Bags cost a few yen. ご利用ですか = will you use one?"
+        },
+        {
+          "who": "me",
+          "ja": "いいえ、{大丈夫|だいじょうぶ}です。",
+          "en": "No, I'm fine.",
+          "note": "The polite way to turn something down."
+        },
+        {
+          "who": "them",
+          "ja": "ポイントカードはお{持|も}ちですか。",
+          "en": "Do you have a point card?"
+        },
+        {
+          "who": "me",
+          "ja": "いいえ、ありません。",
+          "en": "No, I don't."
+        },
+        {
+          "who": "them",
+          "ja": "{七百|ななひゃく}{二十円|にじゅうえん}です。",
+          "en": "That's 720 yen."
+        },
+        {
+          "who": "me",
+          "ja": "カードでお{願|ねが}いします。",
+          "en": "By card, please.",
+          "note": "で marks the means: you pay *with* a card."
+        }
+      ],
+      "phrases": [
+        {
+          "ja": "すみません、{電池|でんち}はどこですか。",
+          "en": "Excuse me, where are the batteries?",
+          "note": "電池 is a WaniKani word you know. Handy for a field recorder."
+        },
+        {
+          "ja": "トイレを{借|か}りてもいいですか。",
+          "en": "May I use the restroom?",
+          "note": "Literally \"may I borrow the toilet\": that's how it's said."
+        }
+      ]
+    },
+    "natural": {
+      "requires": [
+        "02-ni-de",
+        "04-in-transitive",
+        "05-potential"
+      ],
+      "dialogue": [
+        {
+          "who": "me",
+          "ja": "すみません、ここでSuicaは{使|つか}えますか。",
+          "en": "Excuse me, can I use Suica here?",
+          "note": "使える is 使う's potential (Lesson 5). Using is an action, so ここ takes で (Lesson 2)."
+        },
+        {
+          "who": "them",
+          "ja": "はい、{使|つか}えますよ。",
+          "en": "Yes, you can."
+        },
+        {
+          "who": "me",
+          "ja": "{袋|ふくろ}はいいです。カバンに{入|い}れます。",
+          "en": "I don't need a bag. I'll put it in my backpack.",
+          "note": "入れる is you putting something in: the を-verb (Lesson 4). カバンに is where it goes (Lesson 2). いいです here means \"I'm good without it.\""
+        },
+        {
+          "who": "them",
+          "ja": "ありがとうございます。",
+          "en": "Thank you."
+        },
+        {
+          "who": "me",
+          "ja": "あの、ここでお{金|かね}が{下|お}ろせますか。",
+          "en": "Um, can I withdraw money here?",
+          "note": "下ろせる is 下ろす's potential (Lesson 5). Over New Year, banks close and the convenience store ATM is the one that works."
+        },
+        {
+          "who": "them",
+          "ja": "はい、ATMは{奥|おく}にありますよ。",
+          "en": "Yes, the ATM is at the back."
+        },
+        {
+          "who": "me",
+          "ja": "あれ？カードが{出|で}ません。",
+          "en": "Huh? My card won't come out.",
+          "note": "The card comes out on its own, so it's が + 出る (Lesson 4). 出す would be you pulling it out."
+        },
+        {
+          "who": "them",
+          "ja": "あ、ちょっと{待|ま}ってくださいね。…はい、{出|で}ましたよ。",
+          "en": "Oh, just a moment… there, it's out."
+        },
+        {
+          "who": "me",
+          "ja": "よかった。ありがとうございます。",
+          "en": "Phew. Thank you.",
+          "note": "よかった is relief: \"oh good.\""
+        }
+      ],
+      "phrases": [
+        {
+          "ja": "これ、{温|あたた}めてもらえますか。",
+          "en": "Could you heat this up for me?",
+          "note": "Bring it up yourself if they forget to ask."
+        },
+        {
+          "ja": "{近|ちか}くにATMはありますか。",
+          "en": "Is there an ATM nearby?",
+          "note": "に: where something is (Lesson 2)."
+        }
+      ]
+    }
+  },
+  "vocab": [
+    {
+      "id": "atatameru",
+      "ja": "{温|あたた}める",
+      "en": "to heat up, to warm",
+      "note": "温めますか = shall I heat it up?"
+    },
+    {
+      "id": "bentou",
+      "ja": "お{弁当|べんとう}",
+      "en": "boxed meal, bento"
+    },
+    {
+      "id": "hashi",
+      "ja": "お{箸|はし}",
+      "en": "chopsticks"
+    },
+    {
+      "id": "fukuro",
+      "ja": "{袋|ふくろ}",
+      "en": "bag (plastic or paper)"
+    },
+    {
+      "id": "pointokaado",
+      "ja": "ポイントカード",
+      "en": "store point card"
+    },
+    {
+      "id": "daijoubu",
+      "ja": "{大丈夫|だいじょうぶ}",
+      "en": "fine, OK; no thanks",
+      "note": "At a counter, 大丈夫です = I'm fine without it."
+    },
+    {
+      "id": "tsukau",
+      "ja": "{使|つか}う",
+      "en": "to use",
+      "note": "使えますか = can I use it?"
+    },
+    {
+      "id": "orosu",
+      "ja": "{下|お}ろす",
+      "en": "to withdraw (money)",
+      "note": "お金を下ろす. Same kanji as 下, read お."
+    },
+    {
+      "id": "oku",
+      "ja": "{奥|おく}",
+      "en": "the back, the inside (of a room or shop)"
+    },
+    {
+      "id": "kariru",
+      "ja": "{借|か}りる",
+      "en": "to borrow"
+    }
+  ]
+}

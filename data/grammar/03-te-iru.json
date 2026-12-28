@@ -985,6 +985,77 @@
         ]
       ],
       "why": "In progress right now = て-form + います. いました would put it in the past (\"I was recording\"), which clashes with 今."
+    },
+    {
+      "id": "ti43",
+      "type": "choice",
+      "scene": "January 1st, at the gate of a famous shrine.",
+      "prompt": "うわ、{今日|きょう}はとても＿ね。",
+      "en": "Wow, it's really crowded today.",
+      "options": [
+        {
+          "text": "{混|こ}んでいます",
+          "verdict": "right",
+          "why": "混む is the moment a place *gets* crowded. With ている it's the state that results: it got crowded and it's still that way. That's what you see in front of you."
+        },
+        {
+          "text": "{混|こ}みます",
+          "verdict": "different",
+          "why": "混みます is a habit or a forecast: 元日はいつも混みます (it always gets crowded on New Year's Day). It doesn't describe the crowd you're standing in."
+        },
+        {
+          "text": "{混|こ}みました",
+          "verdict": "wrong",
+          "why": "混みました only reports that it *became* crowded at some point. Looking at a crowd that's still there, Japanese uses the lasting state: 混んでいます."
+        }
+      ]
+    },
+    {
+      "id": "ti44",
+      "type": "choice",
+      "scene": "Jet lag, first night in Tokyo. You text a friend.",
+      "prompt": "{夜|よる}の{三時|さんじ}です。でも、まだ＿。",
+      "en": "It's three in the morning. But I'm still awake.",
+      "options": [
+        {
+          "text": "{起|お}きています",
+          "verdict": "right",
+          "why": "起きる is the moment of waking up or getting up. 起きている is the state after that moment: being awake. まだ (still) goes with that ongoing state."
+        },
+        {
+          "text": "{起|お}きます",
+          "verdict": "different",
+          "why": "起きます is the action, now or later: \"I'll get up\" or \"I get up.\" With まだ it doesn't mean \"still awake.\""
+        },
+        {
+          "text": "{起|お}きました",
+          "verdict": "different",
+          "why": "起きました is \"I woke up / I got up.\" At 3 a.m. it would mean the jet lag just woke you, not that you've been awake all along."
+        }
+      ]
+    },
+    {
+      "id": "ti45",
+      "type": "build",
+      "scene": "Looking out the studio window on a gray morning.",
+      "en": "It's raining outside.",
+      "tiles": [
+        "{外|そと}は",
+        "{雨|あめ}",
+        "が",
+        "を",
+        "{降|ふ}っています",
+        "{降|ふ}ります"
+      ],
+      "answers": [
+        [
+          "{外|そと}は",
+          "{雨|あめ}",
+          "が",
+          "{降|ふ}っています"
+        ]
+      ],
+      "why": "降る (to fall, of rain or snow) is a が-verb: the rain falls by itself. Right now, in front of you, it's the ongoing action: **降っています**. 雨が降ります is a forecast or a habit (it'll rain / it rains a lot here)."
     }
   ]
 }

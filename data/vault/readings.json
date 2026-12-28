@@ -1,6 +1,353 @@
 {
   "weeks": [
     {
+      "week": "2026-12-28",
+      "readings": [
+        {
+          "id": "r037-new-years-eve",
+          "title": "{大晦日|おおみそか}の{夜|よる}",
+          "titleEn": "New Year's Eve",
+          "kind": "Diary",
+          "tiers": [
+            "burned"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{十二月|じゅうにがつ}{三十一日|さんじゅういちにち}。{今年|ことし}{最後|さいご}の{日|ひ}です。{東京|とうきょう}は{天気|てんき}がいいです。でも、{外|そと}は{風|かぜ}が{強|つよ}いです。",
+              "en": "December 31. The last day of the year. The weather in Tokyo is nice. But outside, the wind is strong."
+            },
+            {
+              "ja": "{夕方|ゆうがた}、{小|ちい}さい{店|みせ}でそばを{食|た}べました。{店|みせ}の{人|ひと}が{言|い}いました。「{年越|としこ}しそばですね。」",
+              "en": "In the evening I ate soba at a small shop. The man at the shop said, \"Year-crossing soba, right?\""
+            },
+            {
+              "ja": "{夜|よる}の{十一時|じゅういちじ}、お{寺|てら}に{行|い}きました。{人|ひと}が{多|おお}いです。{大人|おとな}も{子|こ}どもも、{犬|いぬ}もいます。",
+              "en": "At eleven at night I went to a temple. There were lots of people. Grown-ups, kids, even dogs."
+            },
+            {
+              "ja": "{十二時|じゅうにじ}に、{大|おお}きい{音|おと}がしました。ゴーン…。{鐘|かね}の{音|おと}です。{全部|ぜんぶ}で{百八回|ひゃくはちかい}です。",
+              "en": "At midnight there was a big sound. Gooong… The temple bell. A hundred and eight times in all."
+            },
+            {
+              "ja": "となりの{男|おとこ}の{人|ひと}が{言|い}いました。「へえ、マイクですか。すごいですね。」「はい。{鐘|かね}の{音|おと}は、{大切|たいせつ}な{音|おと}ですから。」",
+              "en": "The man next to me said, \"Oh, a microphone? That's great.\" \"Yes. The sound of the bell is an important sound.\""
+            },
+            {
+              "ja": "{外|そと}は{暗|くら}いです。でも、{人々|ひとびと}の{声|こえ}は{明|あか}るいです。じゃあ、また{来年|らいねん}！",
+              "en": "It's dark outside. But people's voices are bright. Well then, see you next year!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{夕方|ゆうがた}、{何|なに}を{食|た}べましたか。",
+              "en": "What did he eat in the evening?",
+              "options": [
+                {
+                  "text": "そば",
+                  "verdict": "right",
+                  "why": "「{小|ちい}さい{店|みせ}でそばを{食|た}べました」. Soba on New Year's Eve is 年越しそば."
+                },
+                {
+                  "text": "ラーメン",
+                  "verdict": "wrong",
+                  "why": "No ramen in this diary. It was soba."
+                },
+                {
+                  "text": "{肉|にく}",
+                  "verdict": "wrong",
+                  "why": "Not in the diary."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{鐘|かね}の{音|おと}は、{全部|ぜんぶ}で{何回|なんかい}ですか。",
+              "en": "How many times does the bell ring in all?",
+              "options": [
+                {
+                  "text": "{百八回|ひゃくはちかい}",
+                  "verdict": "right",
+                  "why": "「{全部|ぜんぶ}で{百八回|ひゃくはちかい}です」. 108 rings, one for each worldly desire in Buddhist tradition."
+                },
+                {
+                  "text": "{十二回|じゅうにかい}",
+                  "verdict": "wrong",
+                  "why": "十二 is the time it started (十二時), not the number of rings."
+                },
+                {
+                  "text": "{八回|はちかい}",
+                  "verdict": "wrong",
+                  "why": "Close: 百八回 is a hundred and eight."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「へえ」は、ここでどんな{気持|きも}ちですか。",
+              "en": "What feeling does へえ show here?",
+              "options": [
+                {
+                  "text": "Interested, a little surprised",
+                  "verdict": "right",
+                  "why": "へえ is the sound of finding something interesting: here, a man with a microphone at a temple."
+                },
+                {
+                  "text": "Annoyed",
+                  "verdict": "wrong",
+                  "why": "He follows it with すごいですね. That's admiration, not annoyance."
+                },
+                {
+                  "text": "He didn't understand",
+                  "verdict": "wrong",
+                  "why": "Not understanding would be something like え？ or すみません、もう一度. へえ means the news landed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r038-hatsumode-call",
+          "title": "{明日|あした}、{初詣|はつもうで}に{行|い}きませんか",
+          "titleEn": "Want to go to the New Year shrine visit tomorrow?",
+          "kind": "Short dialogue",
+          "tiers": [
+            "enlightened"
+          ],
+          "paragraphs": [
+            {
+              "ja": "「もしもし、タイラーさん？{明日|あした}、{初詣|はつもうで}に{行|い}きませんか。」",
+              "en": "\"Hello, Tyler? Would you like to go to the New Year shrine visit tomorrow?\""
+            },
+            {
+              "ja": "「いいですね！どこに{行|い}きますか。」「{近|ちか}くの{神社|じんじゃ}です。{有名|ゆうめい}な{名所|めいしょ}ですよ。」",
+              "en": "\"Sounds great! Where are we going?\" \"A shrine nearby. It's a famous spot.\""
+            },
+            {
+              "ja": "「でも、{人|ひと}がとても{多|おお}いです。{十時|じゅうじ}に{駅|えき}の{北口|きたぐち}で{会|あ}いましょう。」「えっと、{北口|きたぐち}ですね。わかりました。」",
+              "en": "\"But it gets really crowded. Let's meet at the north exit of the station at ten.\" \"Um, the north exit. Got it.\""
+            },
+            {
+              "ja": "「{神社|じんじゃ}の{前|まえ}の{通|とお}りに、{店|みせ}がたくさんあります。{食|た}べ{物|もの}を{売|う}っています。」",
+              "en": "\"There are lots of stalls on the street in front of the shrine. They sell food.\""
+            },
+            {
+              "ja": "「やった！おやつを{買|か}います。」「ははは。おみくじも{買|か}いましょう。」",
+              "en": "\"Yay! I'll buy snacks.\" \"Ha ha. Let's get fortunes, too.\""
+            },
+            {
+              "ja": "「{楽|たの}しみです。じゃあ、{明日|あした}！」「はい、{明日|あした}！」",
+              "en": "\"I'm looking forward to it. See you tomorrow, then!\" \"Yes, see you tomorrow!\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{二人|ふたり}は、どこで{会|あ}いますか。",
+              "en": "Where are the two of them meeting?",
+              "options": [
+                {
+                  "text": "{駅|えき}の{北口|きたぐち}",
+                  "verdict": "right",
+                  "why": "「{十時|じゅうじ}に{駅|えき}の{北口|きたぐち}で{会|あ}いましょう」."
+                },
+                {
+                  "text": "{神社|じんじゃ}の{前|まえ}",
+                  "verdict": "wrong",
+                  "why": "The stalls are in front of the shrine, but they meet at the station first."
+                },
+                {
+                  "text": "{店|みせ}の{中|なか}",
+                  "verdict": "wrong",
+                  "why": "Not in the dialogue."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{神社|じんじゃ}の{前|まえ}の{通|とお}りに、{何|なに}がありますか。",
+              "en": "What's on the street in front of the shrine?",
+              "options": [
+                {
+                  "text": "{食|た}べ{物|もの}の{店|みせ}",
+                  "verdict": "right",
+                  "why": "「{店|みせ}がたくさんあります。{食|た}べ{物|もの}を{売|う}っています」."
+                },
+                {
+                  "text": "{交番|こうばん}",
+                  "verdict": "wrong",
+                  "why": "No police box in this dialogue."
+                },
+                {
+                  "text": "{海|うみ}",
+                  "verdict": "wrong",
+                  "why": "Not mentioned."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "「{楽|たの}しみです」は、どういう{意味|いみ}ですか。",
+              "en": "What does 楽しみです mean?",
+              "options": [
+                {
+                  "text": "I'm looking forward to it.",
+                  "verdict": "right",
+                  "why": "楽しみ is something fun that's still ahead. 楽しみです = I can't wait."
+                },
+                {
+                  "text": "It was fun.",
+                  "verdict": "wrong",
+                  "why": "That would be 楽しかったです (past). The visit hasn't happened yet."
+                },
+                {
+                  "text": "It's easy.",
+                  "verdict": "wrong",
+                  "why": "楽 alone can mean easy, but 楽しみ is about looking forward to something."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r039-down-to-kyushu",
+          "title": "{九州|きゅうしゅう}へ",
+          "titleEn": "Down to Kyushu",
+          "kind": "Travel story",
+          "tiers": [
+            "master",
+            "guru"
+          ],
+          "paragraphs": [
+            {
+              "ja": "{一月|いちがつ}。{東京|とうきょう}から{九州|きゅうしゅう}に{来|き}ました。{電車|でんしゃ}の{窓|まど}から、{大|おお}きい{山|やま}が{見|み}えました。",
+              "en": "January. I came from Tokyo to Kyushu. From the train window I could see big mountains."
+            },
+            {
+              "ja": "{間|ま}もなく、{電車|でんしゃ}は{小|ちい}さい{駅|えき}に{着|つ}きます。{辺|あた}りは{田|た}んぼと{海|うみ}だけです。",
+              "en": "Soon the train arrives at a small station. All around there's nothing but rice fields and the sea."
+            },
+            {
+              "ja": "{駅|えき}の{前|まえ}で、{年上|としうえ}の{男|おとこ}の{人|ひと}が{待|ま}っていました。スタジオの{人|ひと}です。「ようこそ！{車|くるま}はあっちです。」",
+              "en": "An older man was waiting in front of the station. He was from the studio. \"Welcome! The car's over there.\""
+            },
+            {
+              "ja": "{車|くるま}で{西|にし}へ{行|い}きました。{道|みち}は{何回|なんかい}も{曲|ま}がります。{後|うし}ろの{席|せき}から、{海|うみ}と{鳥|とり}が{見|み}えました。",
+              "en": "We drove west. The road curved again and again. From the back seat I could see the sea and birds."
+            },
+            {
+              "ja": "{夕方|ゆうがた}、スタジオで{食事|しょくじ}をしました。{和食|わしょく}です。{名物|めいぶつ}の{魚|さかな}は、とてもおいしかったです。",
+              "en": "In the evening we had a meal at the studio. Japanese food. The local fish was delicious."
+            },
+            {
+              "ja": "{夜|よる}、{外|そと}に{出|で}ました。{空|そら}に{星|ほし}がたくさん{見|み}えます。{東京|とうきょう}とは、ぜんぜん{違|ちが}います。やっぱり、{来|き}てよかった。",
+              "en": "At night I went outside. I could see lots of stars. It's completely different from Tokyo. I'm glad I came after all."
+            }
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "type": "choice",
+              "prompt": "{駅|えき}の{辺|あた}りに、{何|なに}がありますか。",
+              "en": "What's around the station?",
+              "options": [
+                {
+                  "text": "{田|た}んぼと{海|うみ}",
+                  "verdict": "right",
+                  "why": "「{辺|あた}りは{田|た}んぼと{海|うみ}だけです」."
+                },
+                {
+                  "text": "{大|おお}きい{店|みせ}",
+                  "verdict": "wrong",
+                  "why": "The point is that there's nothing else: only fields and sea."
+                },
+                {
+                  "text": "{山|やま}だけ",
+                  "verdict": "wrong",
+                  "why": "The mountains were seen from the train window, earlier."
+                }
+              ]
+            },
+            {
+              "id": "q2",
+              "type": "choice",
+              "prompt": "{駅|えき}で{待|ま}っていたのは、だれですか。",
+              "en": "Who was waiting at the station?",
+              "options": [
+                {
+                  "text": "スタジオの{人|ひと}",
+                  "verdict": "right",
+                  "why": "「{年上|としうえ}の{男|おとこ}の{人|ひと}が{待|ま}っていました。スタジオの{人|ひと}です」."
+                },
+                {
+                  "text": "{友達|ともだち}の{子|こ}ども",
+                  "verdict": "wrong",
+                  "why": "Not in this story."
+                },
+                {
+                  "text": "{駅|えき}の{人|ひと}",
+                  "verdict": "wrong",
+                  "why": "He was waiting in front of the station, but he's from the studio."
+                }
+              ]
+            },
+            {
+              "id": "q3",
+              "type": "choice",
+              "prompt": "{東京|とうきょう}と{何|なに}が{違|ちが}いますか。",
+              "en": "What's different from Tokyo?",
+              "options": [
+                {
+                  "text": "{星|ほし}がたくさん{見|み}える",
+                  "verdict": "right",
+                  "why": "「{空|そら}に{星|ほし}がたくさん{見|み}えます。{東京|とうきょう}とは、ぜんぜん{違|ちが}います」."
+                },
+                {
+                  "text": "{魚|さかな}がおいしくない",
+                  "verdict": "wrong",
+                  "why": "The opposite: the fish was delicious."
+                },
+                {
+                  "text": "{人|ひと}が{多|おお}い",
+                  "verdict": "wrong",
+                  "why": "Nothing about crowds here. Around the station it's only fields and sea."
+                }
+              ]
+            },
+            {
+              "id": "q4",
+              "type": "choice",
+              "prompt": "「やっぱり、{来|き}てよかった」の「やっぱり」は？",
+              "en": "What's やっぱり doing in the last line?",
+              "options": [
+                {
+                  "text": "\"After all\": it confirms what he hoped",
+                  "verdict": "right",
+                  "why": "やっぱり says the result matches what he expected or hoped: coming here really was the right call."
+                },
+                {
+                  "text": "\"Suddenly\"",
+                  "verdict": "wrong",
+                  "why": "Nothing sudden. やっぱり looks back at an expectation."
+                },
+                {
+                  "text": "\"Maybe\"",
+                  "verdict": "wrong",
+                  "why": "That would be たぶん or かも. やっぱり sounds sure."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-12-21",
       "readings": [
         {

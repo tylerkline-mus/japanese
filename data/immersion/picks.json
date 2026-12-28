@@ -1,6 +1,243 @@
 {
   "weeks": [
     {
+      "week": "2026-12-28",
+      "note": "Travel week: two short Teppei episodes and the easy news to download for the plane, a Japanese band's story from NHK, and this morning's 現代の音楽.",
+      "picks": [
+        {
+          "id": "w2026-12-28-1",
+          "title": "#1631「お腹がいっぱいだ〜！」",
+          "url": "http://nihongoconteppei.com/2026/12/18/1631%e3%80%8c%e3%81%8a%e8%85%b9%e3%81%8c%e3%81%84%e3%81%a3%e3%81%b1%e3%81%84%e3%81%a0%e3%80%9c%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Teppei on eating too much. New Year in Japan is a week of food at other people's tables, and this is the phrase you'll need when they offer you more.",
+          "connection": "Ties to the trip: New Year meals and dinner at a friend's family home, where お腹がいっぱいです is how you politely stop.",
+          "listenFor": "Each time you hear 食べ…, catch the ending: 食べられる／食べられない (can or can't eat, Lesson 5) or a plain 食べた? Bonus: count the いっぱい.",
+          "prep": [
+            {
+              "ja": "お{腹|なか}",
+              "en": "stomach, belly"
+            },
+            {
+              "ja": "いっぱい",
+              "en": "full"
+            },
+            {
+              "ja": "{食|た}べ{過|す}ぎる",
+              "en": "to overeat"
+            },
+            {
+              "ja": "{食|た}べる",
+              "en": "to eat"
+            },
+            {
+              "ja": "{少|すこ}し",
+              "en": "a little"
+            },
+            {
+              "ja": "{夜|よる}",
+              "en": "night, evening"
+            }
+          ],
+          "tags": [
+            "food",
+            "learner"
+          ],
+          "fromArchive": "7104cf8999ee"
+        },
+        {
+          "id": "w2026-12-28-2",
+          "title": "#1634「月曜日の雨について！」",
+          "url": "http://nihongoconteppei.com/2026/12/22/1634%e3%80%8c%e6%9c%88%e6%9b%9c%e6%97%a5%e3%81%ae%e9%9b%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%81%e3%80%8d/",
+          "type": "listen",
+          "source": "Nihongo con Teppei (beginner)",
+          "minutes": 6,
+          "level": 1,
+          "why": "Teppei on rainy Mondays. Winter on the Itoshima coast is gray and wet, and the weather is the easiest small talk you'll have every day.",
+          "connection": "Ties to Lesson 3: 雨が降っています is the ongoing state you'll say looking out the studio window (this week's new build drill).",
+          "listenFor": "Every 降…: is it 降っている (raining right now), 降る (it rains / it will rain) or 降った (it rained)? Say which in your head.",
+          "prep": [
+            {
+              "ja": "{雨|あめ}",
+              "en": "rain"
+            },
+            {
+              "ja": "{降|ふ}る",
+              "en": "to fall (rain, snow)"
+            },
+            {
+              "ja": "{月曜日|げつようび}",
+              "en": "Monday"
+            },
+            {
+              "ja": "{天気|てんき}",
+              "en": "weather"
+            },
+            {
+              "ja": "{気分|きぶん}",
+              "en": "mood, feeling"
+            },
+            {
+              "ja": "{傘|かさ}",
+              "en": "umbrella"
+            },
+            {
+              "ja": "{嫌|いや}",
+              "en": "unpleasant, not wanted"
+            }
+          ],
+          "tags": [
+            "weather",
+            "daily life",
+            "learner"
+          ],
+          "fromArchive": "e0f7d7a2df65"
+        },
+        {
+          "id": "w2026-12-28-3",
+          "title": "NHKやさしいことばニュース 2026年12月25日",
+          "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/8279e6a0fbf44fb0005a6f4fd64c91f3_64k.mp3",
+          "type": "listen",
+          "source": "NHKやさしいことばニュース",
+          "minutes": 5,
+          "level": 2,
+          "why": "Five minutes of news read slowly in simple words. There are no subtitles to lean on, which makes it a good first step off them.",
+          "listenFor": "Don't chase every word. Catch each place followed by で and ask what happened there. Then catch any できる or 〜られる: what became possible?",
+          "prep": [
+            {
+              "ja": "ニュース",
+              "en": "news"
+            },
+            {
+              "ja": "{去年|きょねん}",
+              "en": "last year"
+            },
+            {
+              "ja": "{人々|ひとびと}",
+              "en": "people"
+            },
+            {
+              "ja": "{多|おお}い",
+              "en": "many, a lot"
+            },
+            {
+              "ja": "{政府|せいふ}",
+              "en": "government"
+            },
+            {
+              "ja": "{発表|はっぴょう}",
+              "en": "announcement"
+            }
+          ],
+          "tags": [
+            "news",
+            "NHK",
+            "easy"
+          ],
+          "fromArchive": "e1af36bc6e48"
+        },
+        {
+          "id": "w2026-12-28-4",
+          "title": "20261225 「ゴダイゴがつなぐ日本とネパールの絆」",
+          "url": "https://www.nhk.or.jp/s-media/F519/podcast/audio/b38c7f539e0ac66435dd4e048d689053_64k.mp3",
+          "type": "listen",
+          "source": "ワールドリポート（NHKラジオ マイあさ！）",
+          "minutes": 5,
+          "level": 4,
+          "why": "A five-minute NHK report on how the Japanese band Godiego connects Japan and Nepal. Real news speed, but about music, so the vocabulary is yours.",
+          "connection": "Ties to your world: talk about a band, songs and an audience, the same words people will use about your concerts in February.",
+          "listenFor": "Each time you hear 曲, 歌 or 音楽, catch the verb after it. Is it a potential (歌える, 聞ける, Lesson 5) or a plain verb (歌う, 聞く)?",
+          "prep": [
+            {
+              "ja": "バンド",
+              "en": "band"
+            },
+            {
+              "ja": "{曲|きょく}",
+              "en": "piece of music, song"
+            },
+            {
+              "ja": "{歌|うた}",
+              "en": "song"
+            },
+            {
+              "ja": "{音楽|おんがく}",
+              "en": "music"
+            },
+            {
+              "ja": "ネパール",
+              "en": "Nepal"
+            },
+            {
+              "ja": "{絆|きずな}",
+              "en": "bond, ties"
+            },
+            {
+              "ja": "{有名|ゆうめい}",
+              "en": "famous"
+            }
+          ],
+          "tags": [
+            "music",
+            "news",
+            "native",
+            "NHK"
+          ],
+          "fromArchive": "e705b3e4e875"
+        },
+        {
+          "id": "w2026-12-28-5",
+          "title": "現代の音楽「最近の公演から アンサンブル・ノマド第88回定期演奏会（2）」",
+          "url": "https://ebravo.jp/archives/219643",
+          "type": "listen",
+          "source": "NHK-FM 現代の音楽",
+          "minutes": 50,
+          "level": 4,
+          "why": "This morning's episode (Dec 27): the second half of an Ensemble Nomad subscription concert, hosted by Miyuki Shiraishi. The link is the New Year program listing; play the episode on NHK らじる★らじる 聞き逃し, which usually keeps it for a week and may only work once you're in Japan.",
+          "connection": "Ties to your work: a contemporary ensemble program, the kind of concert you'll be part of in February.",
+          "listenFor": "Skip the music and listen only to the host between pieces. Each time she says where or when something was played (〜で演奏されました, 〜で初演), catch the で and the place before it.",
+          "prep": [
+            {
+              "ja": "{演奏会|えんそうかい}",
+              "en": "concert"
+            },
+            {
+              "ja": "{演奏|えんそう}",
+              "en": "performance"
+            },
+            {
+              "ja": "{作曲|さっきょく}",
+              "en": "composition"
+            },
+            {
+              "ja": "{作品|さくひん}",
+              "en": "work, piece"
+            },
+            {
+              "ja": "{初演|しょえん}",
+              "en": "premiere"
+            },
+            {
+              "ja": "{楽器|がっき}",
+              "en": "instrument"
+            },
+            {
+              "ja": "{曲|きょく}",
+              "en": "piece of music"
+            }
+          ],
+          "tags": [
+            "music",
+            "composers",
+            "native",
+            "NHK"
+          ]
+        }
+      ]
+    },
+    {
       "week": "2026-12-21",
       "note": "Last week before the flight: three short Teppei episodes (a café find, ramen, hobby lessons), Teppei and Noriko's year-end goodbye, and four minutes of real NHK radio.",
       "picks": [

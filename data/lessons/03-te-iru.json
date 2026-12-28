@@ -97,6 +97,17 @@
         "en": "The shop closes at six."
       },
       "why": "**Same verb, two different moments.** 閉まる is a change: open → shut. Plain 閉まります points at the change itself, the time it happens or will happen. 閉まっています is the state the change left behind: it's shut right now. Over New Year you'll mostly need the second: あ、閉まっていますね."
+    },
+    {
+      "a": {
+        "ja": "{元日|がんじつ}は{神社|じんじゃ}が{混|こ}みます。",
+        "en": "Shrines get crowded on New Year's Day."
+      },
+      "b": {
+        "ja": "{今|いま}、{神社|じんじゃ}が{混|こ}んでいます。",
+        "en": "The shrine is crowded right now."
+      },
+      "why": "**混む is the change, 混んでいる is the state.** Like 閉まる and 開く, 混む names the moment a place fills up, so the plain form is a habit or a forecast (it gets crowded). To describe the crowd in front of you, use the state that's left after the change: 混んでいます. The same goes for 空く (to empty out): 空いています = there's room."
     }
   ],
   "exercises": [

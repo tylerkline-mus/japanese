@@ -1131,6 +1131,76 @@
         ]
       ],
       "why": "Recording happens *at* the sea, so 海で. 海に would point at the sea as a place you go to or a place something exists in. Time words like 毎朝 can move around; the particles stay glued to their nouns."
+    },
+    {
+      "id": "nd51",
+      "type": "choice",
+      "scene": "Your friend asks how the long flight was.",
+      "prompt": "{飛行機|ひこうき}の{中|なか}＿{映画|えいが}を{三|みっ}つ{見|み}ました。",
+      "en": "I watched three movies on the plane.",
+      "options": [
+        {
+          "text": "で",
+          "verdict": "right",
+          "why": "Watching is an action, so the place where it happens takes **で**: inside the plane is the stage for the watching."
+        },
+        {
+          "text": "に",
+          "verdict": "wrong",
+          "why": "に marks where something *is* or where it's headed. 飛行機の中にいました works (I was on the plane), but an action like 見る needs で."
+        },
+        {
+          "text": "を",
+          "verdict": "wrong",
+          "why": "を already belongs to 映画 (what you watched). 飛行機の中を would mean moving through the plane, like walking down the aisle."
+        }
+      ]
+    },
+    {
+      "id": "nd52",
+      "type": "choice",
+      "scene": "New Year's Day. Your friend calls: where are you?",
+      "prompt": "{今|いま}、{神社|じんじゃ}の{入|い}り{口|ぐち}＿います。",
+      "en": "I'm at the shrine entrance right now.",
+      "options": [
+        {
+          "text": "に",
+          "verdict": "right",
+          "why": "いる is about existing somewhere, not doing something. Where a person or thing simply **is** takes **に**."
+        },
+        {
+          "text": "で",
+          "verdict": "wrong",
+          "why": "で marks the place where an action happens. いる isn't an action, so 入り口でいます sounds broken. Add an action and で fits: 入り口で待っています."
+        },
+        {
+          "text": "へ",
+          "verdict": "wrong",
+          "why": "へ is a direction you're moving toward. You've already arrived, so there's no direction left."
+        }
+      ]
+    },
+    {
+      "id": "nd53",
+      "type": "build",
+      "scene": "Telling your friend where you'll be in the crowd.",
+      "en": "I'll be waiting at the shrine entrance.",
+      "tiles": [
+        "{神社|じんじゃ}の",
+        "{入|い}り{口|ぐち}",
+        "で",
+        "に",
+        "{待|ま}っています"
+      ],
+      "answers": [
+        [
+          "{神社|じんじゃ}の",
+          "{入|い}り{口|ぐち}",
+          "で",
+          "{待|ま}っています"
+        ]
+      ],
+      "why": "Same place as 入り口にいます, but now you're *doing* something there: waiting. Doing takes **で**. Being takes に. The noun stays the same and the verb decides the particle."
     }
   ]
 }

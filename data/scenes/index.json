@@ -47,6 +47,10 @@
     {
       "id": "studio-house",
       "file": "studio-house.json"
+    },
+    {
+      "id": "konbini",
+      "file": "konbini.json"
     }
   ]
 }

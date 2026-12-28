@@ -1364,6 +1364,63 @@
       ],
       "listen": "Whenever someone apologizes or checks you're OK, and very often as ぜんぜん大丈夫.",
       "note": "Textbooks pair it with negatives (ぜんぜん分かりません, not at all); in speech it also means \"totally\" in ぜんぜん大丈夫."
+    },
+    {
+      "id": "eeh",
+      "ja": "えー",
+      "family": "react",
+      "does": "Surprise, disbelief or mild disappointment: \"What? No way!\" or \"Aww.\"",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«えー»、もう{閉|し}まっていますか。",
+          "en": "Aww, it's already closed?"
+        },
+        {
+          "ja": "«えーっ»、{本当|ほんとう}ですか。",
+          "en": "What, really?"
+        }
+      ],
+      "listen": "Variety TV, friends hearing news, anyone told a shop is closed or a train is cancelled.",
+      "note": "Rising and sharp (えっ／えーっ) is surprise; long and falling (えー…) is disappointment. Not the same as ええ, which means yes."
+    },
+    {
+      "id": "nantoka",
+      "ja": "なんとか",
+      "family": "soft",
+      "does": "\"Somehow\": you managed it, but only just, or you hope it'll work out.",
+      "register": "both",
+      "examples": [
+        {
+          "ja": "«なんとか»{東京|とうきょう}に{着|つ}きました。",
+          "en": "I somehow made it to Tokyo."
+        },
+        {
+          "ja": "{日本語|にほんご}は、«なんとか»{大丈夫|だいじょうぶ}です。",
+          "en": "My Japanese is OK, more or less."
+        }
+      ],
+      "listen": "People describing how a trip, a deadline or a problem turned out.",
+      "note": "なんとかなる = it'll work out somehow. A modest way to say you're coping."
+    },
+    {
+      "id": "okagesamade",
+      "ja": "おかげさまで",
+      "family": "react",
+      "does": "The polite reply when someone asks how you are or how something went: \"I'm well, thanks.\"",
+      "register": "polite",
+      "examples": [
+        {
+          "ja": "«おかげさまで»、{元気|げんき}です。",
+          "en": "I'm doing well, thank you."
+        },
+        {
+          "ja": "はい、«おかげさまで»。",
+          "en": "Yes, it went well, thanks."
+        }
+      ],
+      "listen": "New Year greetings, after お元気ですか, and when someone asks how your concert or trip went.",
+      "note": "It thanks the other person even if they did nothing. That's normal: it's simply how \"I'm doing well\" sounds politely."
     }
   ]
 }

@@ -1027,6 +1027,83 @@
         ]
       ],
       "why": "Nobody put the wind in on purpose; it just got in. That's the が-verb 入る, so the sound takes が. を would need the を-verb 入れる (someone putting it in)."
+    },
+    {
+      "id": "it44",
+      "type": "choice",
+      "scene": "At a stall outside the shrine, pointing at a charm behind the glass.",
+      "prompt": "すみません、その{赤|あか}いのを＿ください。",
+      "en": "Excuse me, could you show me the red one?",
+      "options": [
+        {
+          "text": "{見|み}せて",
+          "verdict": "right",
+          "why": "見せる (your leech) is *making someone see*: showing. You want the stall keeper to do that for you, so 見せてください = please show me."
+        },
+        {
+          "text": "{見|み}て",
+          "verdict": "different",
+          "why": "見てください asks the stall keeper to *look at* the red one themselves. Grammatical, but they already know what it looks like."
+        },
+        {
+          "text": "{見|み}えて",
+          "verdict": "wrong",
+          "why": "見える is \"be visible\" and takes が. It isn't something you can ask a person to do."
+        }
+      ]
+    },
+    {
+      "id": "it45",
+      "type": "choice",
+      "scene": "Telling the front desk your plan for the flight south.",
+      "prompt": "{明日|あした}は{朝|あさ}{六時|ろくじ}にホテルを＿。",
+      "en": "Tomorrow I'll leave the hotel at six in the morning.",
+      "options": [
+        {
+          "text": "{出|で}ます",
+          "verdict": "right",
+          "why": "出る is leaving a place yourself. The place you leave takes **を**: ホテルを出ます, 家を出ます. No one else is moved, so it's the が-type verb 出る, not 出す."
+        },
+        {
+          "text": "{出|で}かけます",
+          "verdict": "wrong",
+          "why": "出かける (your leech) is heading out somewhere, on an outing or an errand. It doesn't take the place you leave with を. 出かけます alone works: 明日は六時に出かけます."
+        },
+        {
+          "text": "{出|だ}します",
+          "verdict": "wrong",
+          "why": "出す is taking *something* out: ゴミを出します (put the trash out). ホテルを出します would be carrying the hotel out."
+        }
+      ]
+    },
+    {
+      "id": "it46",
+      "type": "build",
+      "scene": "Dawn on New Year's Day, by the water.",
+      "en": "The sun came up over the sea.",
+      "tiles": [
+        "{海|うみ}から",
+        "{日|ひ}",
+        "が",
+        "を",
+        "{出|で}ました",
+        "{出|だ}しました"
+      ],
+      "answers": [
+        [
+          "{海|うみ}から",
+          "{日|ひ}",
+          "が",
+          "{出|で}ました"
+        ],
+        [
+          "{日|ひ}",
+          "が",
+          "{海|うみ}から",
+          "{出|で}ました"
+        ]
+      ],
+      "why": "Nobody pushes the sun up: it comes out on its own. That's the が-verb **出る**. 出しました would need someone taking the sun out with を. The first sunrise of the year (初日の出) uses the same verb."
     }
   ]
 }

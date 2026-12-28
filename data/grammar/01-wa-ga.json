@@ -949,6 +949,64 @@
         ]
       ],
       "why": "You're commenting on something already in front of both of you, so it's the topic: は. ここの海がきれいですね would single the sea out (\"it's the sea here that's beautiful\"), which only fits if someone asked what's beautiful."
+    },
+    {
+      "id": "wg45",
+      "type": "choice",
+      "scene": "New Year's Day. A friend's neighbor greets you.",
+      "prompt": "あけましておめでとうございます。{今年|ことし}＿よろしくお{願|ねが}いします。",
+      "en": "Happy New Year. I hope we'll keep getting along this year, too.",
+      "options": [
+        {
+          "text": "も",
+          "verdict": "right",
+          "why": "も is \"also, too\": this year **as well as** last year. That's the whole greeting: you hope the good relationship carries on. も replaces は or が here."
+        },
+        {
+          "text": "は",
+          "verdict": "different",
+          "why": "今年は makes this year a contrast topic: \"*this* year, anyway, please be good to me,\" as if last year didn't go well. Grammatical, but it sounds pointed."
+        },
+        {
+          "text": "が",
+          "verdict": "wrong",
+          "why": "が would make 今年 the subject doing something. A year can't be the one who よろしくお願いします."
+        }
+      ]
+    },
+    {
+      "id": "wg46",
+      "type": "build",
+      "scene": "A plate of homemade soba appears at your friend's table.",
+      "en": "Who made this soba?",
+      "tiles": [
+        "{誰|だれ}",
+        "が",
+        "は",
+        "この",
+        "そば",
+        "を",
+        "{作|つく}りましたか"
+      ],
+      "answers": [
+        [
+          "{誰|だれ}",
+          "が",
+          "この",
+          "そば",
+          "を",
+          "{作|つく}りましたか"
+        ],
+        [
+          "この",
+          "そば",
+          "は",
+          "{誰|だれ}",
+          "が",
+          "{作|つく}りましたか"
+        ]
+      ],
+      "why": "A question word can never be the topic, because you don't know what it is yet: 誰 always takes **が**. You *can* make the soba the topic first (このそばは), then ask 誰が. That's the second answer, and it's very natural."
     }
   ]
 }

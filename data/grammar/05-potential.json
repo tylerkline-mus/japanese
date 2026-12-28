@@ -976,6 +976,79 @@
         ]
       ],
       "why": "見える is \"be visible\": the view comes to you, so what you see takes が. を would need an action verb like 見ます (I look at it)."
+    },
+    {
+      "id": "pt41",
+      "type": "choice",
+      "scene": "On the platform at the airport.",
+      "prompt": "この{電車|でんしゃ}で、{東京|とうきょう}{駅|えき}まで＿か。",
+      "en": "Can I get to Tokyo Station on this train?",
+      "options": [
+        {
+          "text": "{行|い}けます",
+          "verdict": "right",
+          "why": "行ける is 行く's potential: \"can go.\" You're asking whether this train makes it possible to get there."
+        },
+        {
+          "text": "{行|い}きます",
+          "verdict": "different",
+          "why": "この電車で東京駅まで行きますか is also natural, but it asks something else: \"Does this train go to Tokyo Station?\" or \"Are you going there by this train?\""
+        },
+        {
+          "text": "{行|い}かれます",
+          "verdict": "wrong",
+          "why": "行かれる is the honorific or passive form of 行く. You'd hear it about someone else, never about your own ability."
+        }
+      ]
+    },
+    {
+      "id": "pt42",
+      "type": "choice",
+      "scene": "Midnight, New Year's Eve, near a temple. You hold your recorder up.",
+      "prompt": "あ、{鐘|かね}の{音|おと}が＿！",
+      "en": "Oh, I can hear the bell!",
+      "options": [
+        {
+          "text": "{聞|き}こえます",
+          "verdict": "right",
+          "why": "聞こえる is sound reaching you whether you try or not, so the sound takes が. A bell ringing across the neighborhood is exactly that."
+        },
+        {
+          "text": "{聞|き}けます",
+          "verdict": "different",
+          "why": "聞ける is the potential of 聞く: having the chance or ability to listen. ここで鐘の音が聞けます = you can (get to) hear the bell here, like a recommendation. It's not about the sound reaching you right now."
+        },
+        {
+          "text": "{聞|き}きます",
+          "verdict": "wrong",
+          "why": "聞きます is the plain action, \"I (will) listen,\" and it takes を. It doesn't fit an exclamation that the sound has just reached you."
+        }
+      ]
+    },
+    {
+      "id": "pt43",
+      "type": "build",
+      "scene": "A friend worries about you traveling alone in January.",
+      "en": "I can take the train by myself.",
+      "tiles": [
+        "{一人|ひとり}で",
+        "{電車|でんしゃ}に",
+        "{電車|でんしゃ}を",
+        "{乗|の}れます"
+      ],
+      "answers": [
+        [
+          "{一人|ひとり}で",
+          "{電車|でんしゃ}に",
+          "{乗|の}れます"
+        ],
+        [
+          "{電車|でんしゃ}に",
+          "{一人|ひとり}で",
+          "{乗|の}れます"
+        ]
+      ],
+      "why": "乗る takes **に** (you get *onto* the train) and its potential 乗れる keeps that に. 一人で is \"by myself\": で marks the means or the way you do something."
     }
   ]
 }
