@@ -1,5 +1,43 @@
 [
  {
+  "id": "457553b74108",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 正午のNHKニュース 2027年1月1日",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/46d16428331956797fe28579e616c176_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/46d16428331956797fe28579e616c176_64k.mp3",
+  "date": "2027-01-01T03:10:00.000Z",
+  "minutes": 10,
+  "summary": "▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます",
+  "added": "2027-01-01T03:18:08.096Z"
+ },
+ {
+  "id": "c0d6c1d0c6dd",
+  "source": "nhk-radio-news",
+  "sourceName": "NHKラジオニュース",
+  "type": "listen",
+  "level": 4,
+  "tags": [
+   "native",
+   "news",
+   "NHK"
+  ],
+  "title": "ニュース 2027年01月01日午前11時00分",
+  "url": "https://www.nhk.or.jp/s-media/news/podcast/audio/d1c5d0eaa6013d7e07cc49842ba6d157_64k.mp3",
+  "audio": "https://www.nhk.or.jp/s-media/news/podcast/audio/d1c5d0eaa6013d7e07cc49842ba6d157_64k.mp3",
+  "date": "2027-01-01T02:05:00.000Z",
+  "minutes": 5,
+  "summary": "",
+  "added": "2027-01-01T03:18:08.096Z"
+ },
+ {
   "id": "f9ef56037793",
   "source": "nhk-radio-news",
   "sourceName": "NHKラジオニュース",
