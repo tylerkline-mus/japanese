@@ -2,36 +2,36 @@
  "teppei-beginner": {
   "feedUrl": "http://nihongoconteppei.com/feed/podcast",
   "name": "Nihongo con Teppei (beginner)",
-  "checked": "2027-01-01T20:33:18.588Z"
+  "checked": "2027-01-02T01:43:04.104Z"
  },
  "yuyu": {
   "feedUrl": "https://anchor.fm/s/cda85d4/podcast/rss",
   "name": "YUYUの日本語Podcast",
-  "checked": "2027-01-01T20:33:19.792Z"
+  "checked": "2027-01-02T01:43:05.378Z"
  },
  "noriko-stories": {
   "feedUrl": "https://anchor.fm/s/81109d44/podcast/rss",
   "name": "Nihongo Short Story by Noriko",
-  "checked": "2027-01-01T20:33:19.932Z"
+  "checked": "2027-01-02T01:43:05.549Z"
  },
  "teppei-noriko": {
   "feedUrl": "https://teppeinorikojapanese.com/feed/podcast/",
   "name": "Japanese with Teppei and Noriko",
-  "checked": "2027-01-01T20:33:19.953Z"
+  "checked": "2027-01-02T01:43:05.578Z"
  },
  "imari": {
   "feedUrl": "https://anchor.fm/s/9c6a1d40/podcast/rss",
   "name": "Japanese Real Conversation (Imari Radio)",
-  "checked": "2027-01-01T20:33:20.960Z"
+  "checked": "2027-01-02T01:43:06.861Z"
  },
  "nhk-world-report": {
   "feedUrl": "https://www.nhk.or.jp/s-media/F519/podcast/list/v1/all.xml",
   "name": "ワールドリポート（NHKラジオ マイあさ！）",
-  "checked": "2027-01-01T20:33:20.983Z"
+  "checked": "2027-01-02T01:43:06.892Z"
  },
  "nhk-radio-news": {
   "feedUrl": "https://www.nhk.or.jp/s-media/news/podcast/list/v1/all.xml",
   "name": "NHKラジオニュース",
-  "checked": "2027-01-01T20:33:21.998Z"
+  "checked": "2027-01-02T01:43:07.349Z"
  }
 }
